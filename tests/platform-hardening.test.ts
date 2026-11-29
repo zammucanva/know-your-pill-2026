@@ -123,7 +123,9 @@ describe("hardening — learning-chain deep links (source pins)", () => {
   test("/interactions prefills the selection from ?drug= (registry-validated)", () => {
     const src = read(INTERACTIONS_PAGE);
     expect(src).toContain('get("drug")');
-    expect(src).toContain("drugs.some((d) => d.slug === param)");
+    // Validated against the generated catalog (pinned to the registry in
+    // tests/lazy-drug-loading.test.ts), so unknown slugs are still ignored.
+    expect(src).toContain("isKnownDrugSlug(param)");
   });
 
   test("the drug page interactions section links into the checker preselected", () => {
@@ -445,17 +447,15 @@ describe("hardening — generated client artifacts match the canonical registrie
     expect(src).not.toMatch(/from "@\/lib\/kyp\/data\/drugs\/index"/);
   });
 
-  test("only the five data-engine client surfaces import the registry", () => {
+  test("only the three data-engine client surfaces import the registry", () => {
     // The full 145-monograph registry may ship to the browser ONLY on
     // the surfaces whose client-side engines genuinely need full drug
-    // records: /quiz, /quiz/custom, /compare, /interactions,
-    // /study/review. Every browsing surface (home, /drugs, /learn,
+    // records: /quiz, /quiz/custom, /study/review (/compare and
+    // /interactions load chosen drugs on demand). Every browsing surface (home, /drugs, /learn,
     // /study hub, drug pages, class pages, search) must stay clean.
     const allowed = new Set([
       "src/app/quiz/page.tsx",
       "src/app/quiz/custom/page.tsx",
-      "src/app/compare/page.tsx",
-      "src/app/interactions/page.tsx",
       "src/app/study/review/page.tsx",
       // lib modules consumed by those client pages:
       "src/lib/kyp/custom-test/engine.ts",
@@ -569,8 +569,6 @@ describe("hardening — generated client artifacts match the canonical registrie
       "src/components/kyp/sections/study/continue-studying.tsx",
       "src/components/kyp/sections/study/study-next-panel.tsx",
       "src/app/quiz/page.tsx",
-      "src/app/compare/page.tsx",
-      "src/app/interactions/page.tsx",
       "src/app/study/review/page.tsx",
       "src/app/study/mistakes/page.tsx",
       "src/app/study/analytics/page.tsx",
