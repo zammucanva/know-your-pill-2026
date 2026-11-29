@@ -33,6 +33,7 @@ import { mkdirSync, writeFileSync } from "fs";
 import { resolve, dirname } from "path";
 import { searchIndex, searchTypeLabels } from "../src/lib/kyp/data/search-index";
 import { drugs } from "../src/lib/kyp/data/drugs/index";
+import { drugTaxonomyClasses } from "../src/lib/kyp/data/drug-taxonomy";
 
 const REPO = resolve(dirname(process.argv[1] ?? "."), "..");
 
@@ -137,4 +138,38 @@ export const COURSE_STATS: Record<string, CourseStatsEntry> =`,
 
 console.log(
   `generated: ${searchIndex.length} search entries, ${drugs.length} course stats`
+);
+
+// ─── 3. Drug picker catalog ──────────────────────────────────────────────────
+
+const DRUG_CATALOG = drugTaxonomyClasses.map((cls) => ({
+  id: cls.id,
+  label: cls.label,
+  fullName: cls.fullName,
+  medications: cls.medications.map((m) => ({ slug: m.slug, genericName: m.genericName })),
+}));
+
+writeGenerated(
+  "src/lib/kyp/data/drug-catalog-generated.ts",
+  `/**
+ * GENERATED FILE — do not edit by hand.
+ *
+ * Names and classes only, for the medication pickers on /compare and
+ * /interactions. Full records are loaded per drug (see ../use-drugs.ts), so
+ * these pages no longer ship the whole registry to the browser.
+ *
+ * Drift protection: tests/lazy-drug-loading.test.ts asserts this matches the
+ * live registry — regenerate with \`bun scripts/gen-client-data.ts\`.
+ */
+
+export interface DrugCatalogClass {
+  id: string;
+  label: string;
+  fullName: string;
+  medications: { slug: string; genericName: string }[];
+}
+
+export const DRUG_CATALOG: DrugCatalogClass[] =`,
+  JSON.stringify(DRUG_CATALOG, null, 2) +
+    `;\n\nexport const DRUG_SLUGS: string[] = DRUG_CATALOG.flatMap((c) => c.medications.map((m) => m.slug));\n`
 );

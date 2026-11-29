@@ -11,8 +11,8 @@ import { Container } from "@/components/kyp/ui/container";
 import { Section } from "@/components/kyp/ui/section";
 import { Reveal } from "@/components/kyp/ui/reveal";
 import { cn } from "@/lib/utils";
-import { drugs } from "@/lib/kyp/data/drugs/index";
-import { drugTaxonomyClasses } from "@/lib/kyp/data/drug-taxonomy";
+import { DRUG_CATALOG } from "@/lib/kyp/data/drug-catalog-generated";
+import { useDrugs } from "@/lib/kyp/use-drugs";
 import type { Drug } from "@/lib/kyp/data/types";
 
 /**
@@ -184,9 +184,9 @@ export default function ComparePage() {
     });
   };
 
-  const selectedDrugs = selected
-    .map((slug) => drugs.find((d) => d.slug === slug))
-    .filter((d): d is Drug => Boolean(d));
+  // Full records load on demand; empty until every selected one is here.
+  const selectedLoad = useDrugs(selected);
+  const selectedDrugs = selectedLoad.drugs;
 
   const enough = selectedDrugs.length >= MIN_SELECTION;
   const rows = enough ? buildRows(selectedDrugs) : [];
@@ -237,7 +237,7 @@ export default function ComparePage() {
                 <p className="text-overline text-muted-foreground mb-3">
                   Choose {MIN_SELECTION}–{MAX_SELECTION} medications
                 </p>
-                {drugTaxonomyClasses.map((cls) => (
+                {DRUG_CATALOG.map((cls) => (
                   <div key={cls.id} className="mb-5">
                     <p className="mb-2 text-xs font-semibold text-muted-foreground/70">
                       {cls.fullName}
@@ -276,6 +276,19 @@ export default function ComparePage() {
                       ? "One more to go: pick at least two."
                       : `${selected.length} selected${selected.length < MAX_SELECTION ? " You can add one more" : ""}.`}
                 </p>
+                {selectedLoad.loading && selected.length > 0 && (
+                  <p className="mt-2 text-xs text-muted-foreground" role="status">
+                    Loading medication details…
+                  </p>
+                )}
+                {selectedLoad.failed && (
+                  <p className="mt-2 text-xs text-emergency" role="alert">
+                    A medication could not be loaded, so the comparison is not shown.{" "}
+                    <button type="button" onClick={selectedLoad.retry} className="font-semibold underline">
+                      Try again
+                    </button>
+                  </p>
+                )}
               </div>
             </Reveal>
 

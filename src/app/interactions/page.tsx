@@ -17,9 +17,8 @@ import { Container } from "@/components/kyp/ui/container";
 import { Section } from "@/components/kyp/ui/section";
 import { Reveal } from "@/components/kyp/ui/reveal";
 import { cn } from "@/lib/utils";
-import { drugs } from "@/lib/kyp/data/drugs/index";
-import { drugTaxonomyClasses } from "@/lib/kyp/data/drug-taxonomy";
-import type { Drug } from "@/lib/kyp/data/types";
+import { DRUG_CATALOG } from "@/lib/kyp/data/drug-catalog-generated";
+import { isKnownDrugSlug, useDrugs } from "@/lib/kyp/use-drugs";
 import {
   checkInteractions,
   SEVERITY_LABEL,
@@ -150,7 +149,7 @@ export default function InteractionsPage() {
   // is required for static export.
   React.useEffect(() => {
     const param = new URLSearchParams(window.location.search).get("drug");
-    if (param && drugs.some((d) => d.slug === param)) {
+    if (param && isKnownDrugSlug(param)) {
       setSelected((prev) => (prev.includes(param) ? prev : [...prev, param]));
     }
   }, []);
@@ -165,13 +164,10 @@ export default function InteractionsPage() {
 
   const clearAll = () => setSelected([]);
 
-  const selectedDrugs = React.useMemo(
-    () =>
-      selected
-        .map((slug) => drugs.find((d) => d.slug === slug))
-        .filter((d): d is Drug => Boolean(d)),
-    [selected]
-  );
+  // Full records load on demand. The list stays EMPTY until every selected
+  // medication has loaded, so a partial selection is never reported as clear.
+  const selectedLoad = useDrugs(selected);
+  const selectedDrugs = selectedLoad.drugs;
 
   const enough = selectedDrugs.length >= MIN_SELECTION;
 
@@ -296,7 +292,20 @@ export default function InteractionsPage() {
                     </button>
                   )}
                 </div>
-                {drugTaxonomyClasses.map((cls) => (
+                {selectedLoad.loading && selected.length > 0 && (
+                  <p className="mt-2 text-xs text-muted-foreground" role="status">
+                    Loading medication details…
+                  </p>
+                )}
+                {selectedLoad.failed && (
+                  <p className="mt-2 text-xs text-emergency" role="alert">
+                    A medication could not be loaded, so results are not shown.{" "}
+                    <button type="button" onClick={selectedLoad.retry} className="font-semibold underline">
+                      Try again
+                    </button>
+                  </p>
+                )}
+                {DRUG_CATALOG.map((cls) => (
                   <div key={cls.id} className="mb-5">
                     <p className="mb-2 text-xs font-semibold text-muted-foreground/70">
                       {cls.fullName}
