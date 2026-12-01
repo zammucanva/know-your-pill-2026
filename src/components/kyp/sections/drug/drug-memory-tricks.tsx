@@ -1,4 +1,5 @@
 import { Lightbulb } from "lucide-react";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { Container } from "@/components/kyp/ui/container";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
@@ -41,12 +42,12 @@ export function DrugMemoryTricks({ drug }: DrugMemoryTricksProps) {
 
                 <div className="mt-3 rounded-lg border border-neural/20 bg-neural-soft/30 p-3">
                   <p className="font-serif text-base font-semibold text-brand-ink leading-snug">
-                    {trick.trick}
+                    <EntityText text={trick.trick} />
                   </p>
                 </div>
 
                 <p className="mt-3 text-body-sm text-muted-foreground leading-relaxed">
-                  {trick.remembers}
+                  <EntityText text={trick.remembers} />
                 </p>
               </CardBody>
             </CardPrimitive>

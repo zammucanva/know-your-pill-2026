@@ -1,0 +1,7 @@
+[
+  { "url": "https://www.nhs.uk/medicines/amitriptyline/", "checkedOn": "2026-12-01", "result": "confirmed dead (HTTP 404 in a browser)" },
+  { "url": "https://smokefree.gov/quit-smoking/medicines", "checkedOn": "2026-12-01", "result": "confirmed dead (HTTP 404 in a browser)" },
+  { "url": "https://www.rcpsych.ac.uk/mental-health/mental-health-conditions/obsessive-compulsive-disorder-ocd", "checkedOn": "2026-12-01", "result": "confirmed dead (HTTP 404 in a browser)" },
+  { "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fda-drug-safety-communication-abnormal-heart-rhythms-associated-high-doses-celexa-citalopram", "checkedOn": "2026-12-01", "result": "confirmed dead (HTTP 404 in a browser)" },
+  { "url": "https://www.fda.gov/drugs/drug-safety-and-availability/medication-guides", "checkedOn": "2026-12-01", "result": "works in a browser; moved to /drugs/fdas-labeling-resources-human-prescription-drugs/patient-labeling-resources" }
+]

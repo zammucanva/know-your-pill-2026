@@ -51,6 +51,7 @@ export const EXPLODE_LAYOUT: Record<string, ExplodeLayoutEntry> = {
   muscular:       { direction: [0, 0, 0],  distance: 0.00 }, // per-part shader
   integumentary:  { direction: [0, 0, 0],  distance: 0.00 },
   connective:     { direction: [0, 0, 0],  distance: 0.00 }, // small loose fragments, moving them just scatters shards
+  attachments:    { direction: [0, 0, 0],  distance: 0.00 }, // patches stay on their bones
   cardiac:        { direction: [-1, 0, 0], distance: 0.06 },
   respiratory:    { direction: [0, 0, 1],  distance: 0.05 },
   arterial:       { direction: [1, 0, 0],  distance: 0.08 },

@@ -16,6 +16,8 @@ import re
 import struct
 import sys
 
+from clean_manifest import clean
+
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", ".."))
 MODELS = os.path.join(ROOT, "public", "models")
 args = sys.argv[1:]
@@ -165,6 +167,7 @@ def main():
                  "cardiovascular, nervous, respiratory, digestive, endocrine, reproductive and lymphatic systems; "
                  "BodyParts3D for urinary, sensory organs and body surface)",
     }
+    clean(manifest)
     with open(os.path.join(MODELS, MANIFEST), "w", encoding="utf-8", newline="\n") as f:
         json.dump(manifest, f, separators=(",", ":"))
     mb = sum(c["gzipBytes"] for c in chunks) / 1e6

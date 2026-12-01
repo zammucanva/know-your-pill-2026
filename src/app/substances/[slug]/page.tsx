@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -89,7 +90,7 @@ export default async function SubstancePage({ params }: PageProps) {
             </div>
             <h1 className="mt-3 text-display text-foreground">{substance.disorderName}</h1>
             <p className="mt-3 max-w-2xl text-base text-foreground/80 leading-relaxed">{substance.tagline}</p>
-            <p className="mt-2 max-w-2xl text-sm text-muted-foreground leading-relaxed">{substance.summary}</p>
+            <p className="mt-2 max-w-2xl text-sm text-muted-foreground leading-relaxed"><EntityText text={substance.summary} /></p>
             {/* Hero artwork — routes through imgPath() so the
                 GitHub Pages basePath is prepended. */}
             {substance.artwork && (
@@ -107,7 +108,7 @@ export default async function SubstancePage({ params }: PageProps) {
           <Section id="overview">
             <Container>
               <SectionHeader eyebrow="Overview" title={substance.overview.title} tone="brand" />
-              <p className="mt-4 text-sm text-muted-foreground">{substance.overview.description}</p>
+              <p className="mt-4 text-sm text-muted-foreground"><EntityText text={substance.overview.description} /></p>
 
               {substance.overview.keyConcepts && (
                 <div className="mt-4 flex flex-wrap gap-2">
@@ -122,7 +123,7 @@ export default async function SubstancePage({ params }: PageProps) {
                   {substance.overview.mechanisms.map((m, i) => (
                     <div key={i} className="rounded-lg border border-border/50 p-4">
                       <p className="text-sm font-semibold text-foreground">{m.title}</p>
-                      <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{m.description}</p>
+                      <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={m.description} /></p>
                     </div>
                   ))}
                 </div>
@@ -242,7 +243,7 @@ export default async function SubstancePage({ params }: PageProps) {
                   <div key={i} className="rounded-lg border border-border/50 p-4">
                     <p className="text-sm font-semibold text-foreground">{p.name}</p>
                     <span className="mt-1 inline-block rounded-full border border-brand/30 bg-brand-soft/40 px-2 py-0.5 text-[0.65rem] font-medium text-brand">{p.thc}</span>
-                    <p className="mt-2 text-xs text-muted-foreground leading-relaxed">{p.description}</p>
+                    <p className="mt-2 text-xs text-muted-foreground leading-relaxed"><EntityText text={p.description} /></p>
                   </div>
                 ))}
               </div>
@@ -255,12 +256,12 @@ export default async function SubstancePage({ params }: PageProps) {
           <Section id="neurobiology">
             <Container>
               <SectionHeader eyebrow="Neurobiology" title="How It Works in the Brain" tone="neural" />
-              <p className="mt-4 text-sm text-foreground/90">{substance.neurobiology.summary}</p>
+              <p className="mt-4 text-sm text-foreground/90"><EntityText text={substance.neurobiology.summary} /></p>
               <div className="mt-6 grid gap-3 sm:grid-cols-3">
                 {substance.neurobiology.mechanisms.map((m, i) => (
                   <div key={i} className="rounded-lg border border-border/50 p-4">
                     <p className="text-sm font-semibold text-foreground">{m.title}</p>
-                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{m.description}</p>
+                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={m.description} /></p>
                   </div>
                 ))}
               </div>
@@ -315,7 +316,7 @@ export default async function SubstancePage({ params }: PageProps) {
           <Section id="intoxication" className="bg-muted/20">
             <Container>
               <SectionHeader eyebrow="Intoxication" title="Acute Intoxication" tone="emergency" />
-              <p className="mt-4 text-sm text-foreground/90">{substance.intoxication.summary}</p>
+              <p className="mt-4 text-sm text-foreground/90"><EntityText text={substance.intoxication.summary} /></p>
               <div className="mt-6 grid gap-4 sm:grid-cols-2">
                 <div>
                   <p className="text-overline text-muted-foreground">Clinical Features</p>
@@ -334,7 +335,7 @@ export default async function SubstancePage({ params }: PageProps) {
                     <ul className="mt-2 space-y-2">
                       {substance.intoxication.mechanisms.map((m, i) => (
                         <li key={i} className="text-xs text-muted-foreground leading-relaxed">
-                          {m}
+                          <EntityText text={m} />
                         </li>
                       ))}
                     </ul>
@@ -378,7 +379,7 @@ export default async function SubstancePage({ params }: PageProps) {
                 {substance.perceptualDisturbances.map((p, i) => (
                   <div key={i} className="rounded-lg border border-border/50 p-4">
                     <p className="text-sm font-semibold text-foreground">{p.title}</p>
-                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{p.description}</p>
+                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={p.description} /></p>
                     {p.example && (
                       <p className="mt-2 text-xs italic text-foreground/70 border-l-2 border-brand/40 pl-2">{p.example}</p>
                     )}
@@ -394,7 +395,7 @@ export default async function SubstancePage({ params }: PageProps) {
           <Section id="withdrawal">
             <Container>
               <SectionHeader eyebrow="Withdrawal" title="Withdrawal Syndrome" tone="emergency" />
-              <p className="mt-4 text-sm text-foreground/90">{substance.withdrawal.summary}</p>
+              <p className="mt-4 text-sm text-foreground/90"><EntityText text={substance.withdrawal.summary} /></p>
               <div className="mt-6 space-y-3">
                 {substance.withdrawal.phases.map((phase, i) => (
                   <div key={i} className="rounded-lg border border-border/50 p-4">
@@ -402,7 +403,7 @@ export default async function SubstancePage({ params }: PageProps) {
                       <p className="text-sm font-semibold text-foreground">{phase.phase}</p>
                       {phase.timing && <span className="font-mono text-xs text-brand">{phase.timing}</span>}
                     </div>
-                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{phase.symptoms}</p>
+                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={phase.symptoms} /></p>
                   </div>
                 ))}
               </div>
@@ -411,7 +412,7 @@ export default async function SubstancePage({ params }: PageProps) {
                   <Callout variant="warning" title="Withdrawal Mechanisms">
                     <ul className="space-y-1.5 mt-2">
                       {substance.withdrawal.mechanisms.map((m, i) => (
-                        <li key={i} className="text-xs text-foreground/80">{m}</li>
+                        <li key={i} className="text-xs text-foreground/80"><EntityText text={m} /></li>
                       ))}
                     </ul>
                   </Callout>
@@ -453,7 +454,7 @@ export default async function SubstancePage({ params }: PageProps) {
                 {substance.complications.map((c, i) => (
                   <div key={i} className="rounded-lg border border-border/50 p-4">
                     <p className="text-sm font-semibold text-foreground">{c.name}</p>
-                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{c.description}</p>
+                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={c.description} /></p>
                   </div>
                 ))}
               </div>
@@ -597,7 +598,7 @@ export default async function SubstancePage({ params }: PageProps) {
 
                   <div className="mt-4">
                     <Callout variant="danger" title="Emergency Action. What to Do">
-                      <p className="text-xs text-foreground/80">{substance.overdoseEmergency.mechanism.emergencyAction}</p>
+                      <p className="text-xs text-foreground/80"><EntityText text={substance.overdoseEmergency.mechanism.emergencyAction} /></p>
                     </Callout>
                   </div>
                 </div>
@@ -611,7 +612,7 @@ export default async function SubstancePage({ params }: PageProps) {
           <Section id="treatment">
             <Container>
               <SectionHeader eyebrow="Treatment" title="Treatment & Detoxification" tone="brand" />
-              <p className="mt-4 text-sm text-foreground/90">{substance.treatment.summary}</p>
+              <p className="mt-4 text-sm text-foreground/90"><EntityText text={substance.treatment.summary} /></p>
 
               {/* Detox steps */}
               {substance.treatment.detoxificationSteps && (
@@ -623,7 +624,7 @@ export default async function SubstancePage({ params }: PageProps) {
                         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand text-primary-foreground font-mono text-xs font-bold">{i + 1}</span>
                         <div>
                           <p className="text-sm font-medium text-foreground">{step.title}</p>
-                          <p className="text-xs text-muted-foreground">{step.description}</p>
+                          <p className="text-xs text-muted-foreground"><EntityText text={step.description} /></p>
                         </div>
                       </div>
                     ))}
@@ -635,7 +636,7 @@ export default async function SubstancePage({ params }: PageProps) {
               {substance.treatment.detoxificationProtocol && (
                 <div className="mt-6">
                   <Callout variant="info" title={substance.treatment.detoxificationProtocol.title}>
-                    <p className="text-xs text-foreground/80">{substance.treatment.detoxificationProtocol.description}</p>
+                    <p className="text-xs text-foreground/80"><EntityText text={substance.treatment.detoxificationProtocol.description} /></p>
                     {substance.treatment.detoxificationProtocol.keyPoints && (
                       <ul className="mt-2 space-y-1">
                         {substance.treatment.detoxificationProtocol.keyPoints.map((kp, i) => (
@@ -670,7 +671,7 @@ export default async function SubstancePage({ params }: PageProps) {
                             <span className="shrink-0 rounded-full border border-brand/30 bg-brand-soft/40 px-2 py-0.5 text-[0.65rem] font-medium text-brand">{med.mechanism}</span>
                           )}
                         </div>
-                        <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{med.description}</p>
+                        <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={med.description} /></p>
 
                         {med.mechanismFlow && med.mechanismFlow.length > 0 && (
                           <div className="mt-3">
@@ -730,7 +731,7 @@ export default async function SubstancePage({ params }: PageProps) {
                         {med.notes && (
                           <div className="mt-3">
                             <Callout variant="danger" title="Contraindications">
-                              <p className="text-xs text-foreground/80">{med.notes}</p>
+                              <p className="text-xs text-foreground/80"><EntityText text={med.notes} /></p>
                             </Callout>
                           </div>
                         )}
@@ -748,7 +749,7 @@ export default async function SubstancePage({ params }: PageProps) {
                     {substance.treatment.psychosocial.map((p, i) => (
                       <div key={i} className="rounded-lg border border-border/50 p-4">
                         <p className="text-sm font-semibold text-foreground">{p.name}</p>
-                        <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{p.description}</p>
+                        <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={p.description} /></p>
                       </div>
                     ))}
                   </div>
@@ -763,7 +764,7 @@ export default async function SubstancePage({ params }: PageProps) {
                     {substance.treatment.recovery.map((r, i) => (
                       <div key={i} className="rounded-lg border border-border/50 p-4">
                         <p className="text-sm font-semibold text-foreground">{r.title}</p>
-                        <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{r.description}</p>
+                        <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={r.description} /></p>
                       </div>
                     ))}
                   </div>
@@ -785,7 +786,7 @@ export default async function SubstancePage({ params }: PageProps) {
                   <h3 className="text-h3">{substance.treatment.maintenance.cardTitle}</h3>
                   <span className="text-xs text-muted-foreground">{substance.treatment.maintenance.cardTagline}</span>
                 </div>
-                <p className="mt-2 text-xs text-muted-foreground leading-relaxed">{substance.treatment.maintenance.summary}</p>
+                <p className="mt-2 text-xs text-muted-foreground leading-relaxed"><EntityText text={substance.treatment.maintenance.summary} /></p>
 
                 <div className="mt-4">
                   <p className="text-overline text-muted-foreground">Benefits</p>
@@ -802,7 +803,7 @@ export default async function SubstancePage({ params }: PageProps) {
                 {substance.treatment.maintenance.alternatives && (
                   <div className="mt-4">
                     <p className="text-overline text-muted-foreground">{substance.treatment.maintenance.alternatives.title}</p>
-                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{substance.treatment.maintenance.alternatives.description}</p>
+                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={substance.treatment.maintenance.alternatives.description} /></p>
                   </div>
                 )}
 
@@ -833,7 +834,7 @@ export default async function SubstancePage({ params }: PageProps) {
                             <span className="shrink-0 rounded-full border border-brand/30 bg-brand-soft/40 px-2 py-0.5 text-[0.65rem] font-medium text-brand">{med.mechanism}</span>
                           )}
                         </div>
-                        <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{med.description}</p>
+                        <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={med.description} /></p>
                       </div>
                     ))}
                   </div>
@@ -875,7 +876,7 @@ export default async function SubstancePage({ params }: PageProps) {
                   <h3 className="text-h3">{substance.naloxoneInfo.cardTitle}</h3>
                   <span className="text-xs text-muted-foreground">{substance.naloxoneInfo.cardTagline}</span>
                 </div>
-                <p className="mt-2 text-xs text-muted-foreground leading-relaxed">{substance.naloxoneInfo.summary}</p>
+                <p className="mt-2 text-xs text-muted-foreground leading-relaxed"><EntityText text={substance.naloxoneInfo.summary} /></p>
 
                 <div className="mt-4">
                   <p className="text-overline text-muted-foreground">Pharmacology</p>
@@ -891,7 +892,7 @@ export default async function SubstancePage({ params }: PageProps) {
 
                 <div className="mt-4">
                   <Callout variant="danger" title="Dosing & Administration">
-                    <p className="text-xs text-foreground/80">{substance.naloxoneInfo.dosingAndAdministration}</p>
+                    <p className="text-xs text-foreground/80"><EntityText text={substance.naloxoneInfo.dosingAndAdministration} /></p>
                   </Callout>
                 </div>
               </div>

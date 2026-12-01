@@ -21,7 +21,8 @@ export type SystemId =
   | "reproductive"
   | "lymphatic"
   | "integumentary"
-  | "connective";
+  | "connective"
+  | "attachments";
 
 export interface AnatomicalSystem {
   id: SystemId;
