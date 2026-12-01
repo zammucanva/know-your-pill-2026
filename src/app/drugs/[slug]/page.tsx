@@ -13,6 +13,7 @@ import { StickyLearningNav, LearningProgress } from "@/components/kyp/ui/sticky-
 import { GuidedLearningToggle } from "@/components/kyp/ui/guided-learning-toggle";
 import { GuidedLearningVisibility } from "@/components/kyp/ui/guided-learning-visibility";
 import { MicroQuiz } from "@/components/kyp/ui/micro-quiz";
+import { inCourseQuizzes } from "@/lib/kyp/in-course-quizzes";
 import { Checkpoint } from "@/components/kyp/ui/checkpoint";
 import { ActiveRecallSection } from "@/components/kyp/ui/active-recall";
 import { LessonProgress } from "@/components/kyp/ui/lesson-progress";
@@ -173,23 +174,13 @@ export default async function DrugPage({ params }: PageProps) {
   // non-clickable "coming soon" items instead of dead links.
   const builtDrugSlugs = getAllDrugSlugs();
 
-  // Quizzes that actually render in this course template — only these
-  // can ever be answered in-course, so only these count towards a
-  // full quiz pass (best score never inflates from unreachable data).
-  const QUIZ_RENDER_SECTIONS = new Set([
-    "mechanism",
-    "timeline",
-    "side-effects",
-    "monitoring",
-    "contraindications",
-    "evidence-practice",
-  ]);
-  const renderedQuizCount = quizzes.filter((q) =>
-    QUIZ_RENDER_SECTIONS.has(q.afterSectionId)
-  ).length;
+  // Only the quizzes this template shows can be answered in-course, so only
+  // these count towards a full quiz pass (see lib/kyp/in-course-quizzes).
+  const shownQuizzes = inCourseQuizzes(quizzes);
+  const renderedQuizCount = shownQuizzes.size;
 
   // Helper: find quiz that should appear after a given section
-  const quizAfter = (sectionId: string) => quizzes.find((q) => q.afterSectionId === sectionId);
+  const quizAfter = (sectionId: string) => shownQuizzes.get(sectionId);
 
   return (
     <div className="flex min-h-screen flex-col">
