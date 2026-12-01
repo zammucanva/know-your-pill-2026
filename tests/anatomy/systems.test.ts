@@ -24,11 +24,12 @@ const VALID_SYSTEM_IDS: SystemId[] = [
   "lymphatic",
   "integumentary",
   "connective",
+  "attachments",
 ];
 
 describe("systems — registry integrity", () => {
-  it("defines exactly 15 anatomical systems", () => {
-    expect(systems).toHaveLength(15);
+  it("defines the 15 anatomical systems and the muscle attachment layer", () => {
+    expect(systems).toHaveLength(16);
   });
 
   it("has unique ids", () => {
