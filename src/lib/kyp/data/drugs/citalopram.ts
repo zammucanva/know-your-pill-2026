@@ -979,7 +979,6 @@ export const citalopram: Drug = {
     brands: [
       { name: "Cilift", manufacturer: "Cipla", strengths: "10mg, 20mg, 40mg", note: "Among the most commonly prescribed citalopram brands in India" },
       { name: "Citopam", manufacturer: "Sun Pharma", strengths: "10mg, 20mg, 40mg" },
-      { name: "Cital", manufacturer: "Intas", strengths: "10mg, 20mg, 40mg" },
       { name: "Recital", manufacturer: "Lupin", strengths: "10mg, 20mg, 40mg" },
     ],
     typicalDoses:
@@ -999,14 +998,14 @@ export const citalopram: Drug = {
       note: "Widely available across India but progressively being replaced by escitalopram in formularies. Included in the essential medicines list of some state governments. Available through District Mental Health Programme (DMHP) centres in many states. Generic citalopram is commonly stocked in Jan Aushadhi Kendras.",
     },
     costCategory: "low",
-    costNote: "Generic citalopram is inexpensive in India (approximately ₹2–4 per 20mg tablet). Branded versions (Cilift, Citopam, Cital, Recital) cost ₹3–7 per tablet. Slightly cheaper than escitalopram, which is one reason it is still prescribed in cost-sensitive settings. Jan Aushadhi generic versions are the most affordable.",
+    costNote: "Generic citalopram is inexpensive in India (approximately ₹2–4 per 20mg tablet). Branded versions (Cilift, Citopam, Recital) cost ₹3–7 per tablet. Slightly cheaper than escitalopram, which is one reason it is still prescribed in cost-sensitive settings. Jan Aushadhi generic versions are the most affordable.",
     monitoring:
       "In Indian government hospitals, monitoring is primarily clinical (symptom-based) due to resource constraints. PHQ-9 is used in tertiary centres and DMHP clinics. Serum sodium monitoring in elderly is recommended but practice varies. ECG for baseline QTc is STRONGLY recommended before starting citalopram, especially in elderly, cardiac patients, or those on other QTc-prolonging drugs, but is often skipped in busy government OPDs, which is itself a safety concern. In patients on omeprazole/esomeprazole or known CYP2C19 poor metabolisers, dose must not exceed 20mg/day. Follow-up schedule: 2 weeks (tolerability + ECG if symptomatic), 4 weeks (early response), 6 weeks (dose escalation decision, but capped at 40mg/20mg), 12 weeks (full response assessment). In private practice, monitoring aligns more closely with international guidelines, with baseline and serial ECGs more common.",
     patientCounselling: [
       "Take once daily, morning or evening: your doctor will tell you which. Take with food to reduce nausea.",
       "It may take 4–6 weeks to feel the full benefit. Don't stop early just because you don't feel better yet.",
       "Do NOT stop suddenly: your doctor will help you reduce the dose gradually over several weeks.",
-      "Generic versions (Cilift, Citopam, Cital, Recital) are equally effective. Jan Aushadhi generic citalopram is a good affordable option.",
+      "Generic versions (Cilift, Citopam, Recital) are equally effective. Jan Aushadhi generic citalopram is a good affordable option.",
       "There is a STRICT dose cap: 40mg for most adults, 20mg if you are over 60, have liver problems, or take stomach medicines like omeprazole. Never take more than prescribed.",
       "Tell EVERY doctor, dentist, and pharmacist that you take citalopram, many common medicines (some antibiotics, antipsychotics, heart medicines) can interact with it and affect your heart rhythm.",
       "Seek emergency help if you feel palpitations, fainting, or near-fainting: these could indicate a heart rhythm problem. An ECG may be needed.",
@@ -1799,7 +1798,7 @@ export const citalopram: Drug = {
     },
     {
       question: "List the Indian brands of citalopram and the Schedule H status. Is Jan Aushadhi generic citalopram available?",
-      answer: "Indian brands: Cilift (Cipla), Citopam (Sun Pharma), Cital (Intas), Recital (Lupin). Schedule H (prescription-only). Jan Aushadhi generic citalopram IS available in 10mg, 20mg, and 40mg tablets, among the most affordable antidepressant options in India (₹2–4 per tablet). However, Jan Aushadhi escitalopram (slightly higher cost but better safety) is increasingly preferred.",
+      answer: "Indian brands: Cilift (Cipla), Citopam (Sun Pharma), Recital (Lupin). Schedule H (prescription-only). Jan Aushadhi generic citalopram IS available in 10mg, 20mg, and 40mg tablets, among the most affordable antidepressant options in India (₹2–4 per tablet). However, Jan Aushadhi escitalopram (slightly higher cost but better safety) is increasingly preferred.",
       topic: "Indian Context",
     },
     {
@@ -1869,7 +1868,7 @@ export const citalopram: Drug = {
       title: "Indian Context",
       description: "How is it actually used in Indian hospitals, and why is it being replaced by escitalopram?",
       sectionIds: ["indian-clinical", "decision-path", "common-mistakes"],
-      checkpoint: "You know the Indian brands (Cilift, Citopam, Cital, Recital), the omeprazole prescribing pitfall, the common mistakes interns make, and when NOT to choose citalopram.",
+      checkpoint: "You know the Indian brands (Cilift, Citopam, Recital), the omeprazole prescribing pitfall, the common mistakes interns make, and when NOT to choose citalopram.",
     },
     {
       number: 5,

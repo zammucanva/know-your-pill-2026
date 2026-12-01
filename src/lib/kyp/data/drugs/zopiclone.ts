@@ -16,7 +16,7 @@ export const zopiclone: Drug = {
   /* ---- Identity ---- */
   slug: "zopiclone",
   genericName: "Zopiclone",
-  brandNames: ["Imovane", "Zopicon / Zopi (India)"],
+  brandNames: ["Imovane", "Zopicon (India)"],
   drugClass: "non-benzodiazepine-hypnotic",
   drugClassLabel: "Z-Drug",
   drugClassFullName: "Non-Benzodiazepine Hypnotic (Z-Drug)",

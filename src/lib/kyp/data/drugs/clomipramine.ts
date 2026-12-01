@@ -1149,8 +1149,6 @@ export const clomipramine: Drug = {
       { name: "Anafranil", manufacturer: "Novartis", strengths: "10mg, 25mg, 50mg, 75mg", note: "Originator brand; among the most prescribed clomipramine brands in India" },
       { name: "Clofranil", manufacturer: "Sun Pharma", strengths: "10mg, 25mg, 50mg, 75mg" },
       { name: "Clonil", manufacturer: "Intas", strengths: "10mg, 25mg, 50mg, 75mg" },
-      { name: "Clopram", manufacturer: "Cipla", strengths: "10mg, 25mg, 50mg, 75mg" },
-      { name: "Oxamine", manufacturer: "Torrent", strengths: "25mg, 50mg, 75mg" },
     ],
     typicalDoses:
       "OCD (primary indication): start 25mg OD, titrate by 25mg every 3-5 days to 100-150mg/day in divided doses; max 250mg/day. Depression (second-line): 75-150mg/day in divided doses. Cataplexy (narcolepsy): 25-75mg OD. Premature ejaculation (off-label): 25-50mg OD or PRN 4-6 hours before intercourse. In Indian government hospitals, dose escalation is slower (every 5-7 days) and the maximum OCD dose is often capped at 200mg/day due to seizure risk and monitoring constraints. Maximum: 250mg/day for OCD.",
@@ -1169,7 +1167,7 @@ export const clomipramine: Drug = {
       note: "Available in most urban private pharmacies and tertiary hospital pharmacies. Less commonly stocked in rural primary care settings compared to amitriptyline. NOT commonly available in Jan Aushadhi Kendras. Available through DMHP in some states for OCD/ depression but not consistently stocked.",
     },
     costCategory: "moderate",
-    costNote: "Clomipramine is moderately priced in India: branded versions (Anafranil, Clofranil, Clonil, Clopram) cost approximately ₹3-8 per 25mg tablet; the 75mg tablet costs ₹8-15. Cost varies by manufacturer and region. Higher than amitriptyline (₹0.5-2) but cheaper than high-dose SSRI therapy for OCD.",
+    costNote: "Clomipramine is moderately priced in India: branded versions (Anafranil, Clofranil, Clonil) cost approximately ₹3-8 per 25mg tablet; the 75mg tablet costs ₹8-15. Cost varies by manufacturer and region. Higher than amitriptyline (₹0.5-2) but cheaper than high-dose SSRI therapy for OCD.",
     monitoring:
       "In Indian government hospitals, monitoring is primarily clinical: symptom-based assessment (Y-BOCS for OCD), BP, HR, weight. ECG is recommended before starting in patients >50 years, with cardiac history, or at higher OCD doses (>150mg/day), and after dose escalation. Serum clomipramine + desmethylclomipramine levels are used in tertiary centres for refractory OCD (target total 150-300 ng/mL). Seizure history is critical: clomipramine lowers seizure threshold more than other TCAs. Y-BOCS at baseline, 4, 8, 12 weeks. Follow-up: weekly during titration, then every 2-4 weeks. In private practice, ECG and serum levels are more commonly used.",
     patientCounselling: [
@@ -1518,7 +1516,7 @@ export const clomipramine: Drug = {
   /* Jan Aushadhi availability */
   janAushadhi: {
     available: false,
-    note: "NOT commonly available at Jan Aushadhi Kendras in India. Clomipramine is a moderate-cost drug and not on the Jan Aushadhi essential list. Patients needing clomipramine for OCD must purchase from private pharmacies (branded versions: Anafranil, Clofranil, Clonil, Clopram). Cost can be a barrier for low-income patients.",
+    note: "NOT commonly available at Jan Aushadhi Kendras in India. Clomipramine is a moderate-cost drug and not on the Jan Aushadhi essential list. Patients needing clomipramine for OCD must purchase from private pharmacies (branded versions: Anafranil, Clofranil, Clonil). Cost can be a barrier for low-income patients.",
   },
 
   /* Restructured evidence sources — International vs Indian */
@@ -2056,7 +2054,7 @@ export const clomipramine: Drug = {
       title: "Indian Context",
       description: "How is it actually used in Indian hospitals?",
       sectionIds: ["indian-clinical", "decision-path", "common-mistakes"],
-      checkpoint: "You know the Indian brands (Anafranil, Clofranil, Clonil, Clopram), the cost considerations vs high-dose SSRIs, the fluvoxamine interaction warning, and when NOT to choose clomipramine.",
+      checkpoint: "You know the Indian brands (Anafranil, Clofranil, Clonil), the cost considerations vs high-dose SSRIs, the fluvoxamine interaction warning, and when NOT to choose clomipramine.",
     },
     {
       number: 5,

@@ -1,0 +1,2677 @@
+{
+ "checkedOn": "2026-12-01",
+ "source": "RxNorm",
+ "total": 390,
+ "counts": {
+  "not-found": 233,
+  "confirmed": 149,
+  "different-ingredient": 2,
+  "contains-others": 6
+ },
+ "results": [
+  {
+   "brand": "Acamprosat",
+   "slug": "acamprosate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Campral",
+   "slug": "acamprosate",
+   "status": "confirmed",
+   "ingredients": [
+    "acamprosate"
+   ]
+  },
+  {
+   "brand": "Valdoxan",
+   "slug": "agomelatine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Alprax",
+   "slug": "alprazolam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Restyl",
+   "slug": "alprazolam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Xanax",
+   "slug": "alprazolam",
+   "status": "confirmed",
+   "ingredients": [
+    "alprazolam"
+   ]
+  },
+  {
+   "brand": "Xanax XR",
+   "slug": "alprazolam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Solian",
+   "slug": "amisulpride",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Sulpitac",
+   "slug": "amisulpride",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Amitone",
+   "slug": "amitriptyline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Elavil",
+   "slug": "amitriptyline",
+   "status": "confirmed",
+   "ingredients": [
+    "amitriptyline"
+   ]
+  },
+  {
+   "brand": "Endep",
+   "slug": "amitriptyline",
+   "status": "confirmed",
+   "ingredients": [
+    "amitriptyline"
+   ]
+  },
+  {
+   "brand": "Sarotena",
+   "slug": "amitriptyline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Tryptomer",
+   "slug": "amitriptyline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Tryptomer SR",
+   "slug": "amitriptyline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Asendin",
+   "slug": "amoxapine",
+   "status": "confirmed",
+   "ingredients": [
+    "amoxapine"
+   ]
+  },
+  {
+   "brand": "Adderall",
+   "slug": "amphetamine",
+   "status": "confirmed",
+   "ingredients": [
+    "amphetamine",
+    "dextroamphetamine"
+   ]
+  },
+  {
+   "brand": "Adderall XR",
+   "slug": "amphetamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Mydayis",
+   "slug": "amphetamine",
+   "status": "confirmed",
+   "ingredients": [
+    "amphetamine",
+    "dextroamphetamine"
+   ]
+  },
+  {
+   "brand": "Abilify",
+   "slug": "aripiprazole",
+   "status": "confirmed",
+   "ingredients": [
+    "aripiprazole"
+   ]
+  },
+  {
+   "brand": "Abilify Asimtufii",
+   "slug": "aripiprazole",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Abilify Maintena",
+   "slug": "aripiprazole",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Apzeco",
+   "slug": "aripiprazole",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Arip MT",
+   "slug": "aripiprazole",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Aristada",
+   "slug": "aripiprazole",
+   "status": "different-ingredient",
+   "ingredients": [
+    "aripiprazole lauroxil"
+   ]
+  },
+  {
+   "brand": "Attentrol",
+   "slug": "aripiprazole",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Nuvigil",
+   "slug": "armodafinil",
+   "status": "confirmed",
+   "ingredients": [
+    "armodafinil"
+   ]
+  },
+  {
+   "brand": "Asenlap",
+   "slug": "asenapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Espiride",
+   "slug": "asenapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Saphris",
+   "slug": "asenapine",
+   "status": "confirmed",
+   "ingredients": [
+    "asenapine"
+   ]
+  },
+  {
+   "brand": "Secuado",
+   "slug": "asenapine",
+   "status": "confirmed",
+   "ingredients": [
+    "asenapine"
+   ]
+  },
+  {
+   "brand": "Attentin",
+   "slug": "atomoxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Strattera",
+   "slug": "atomoxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "atomoxetine"
+   ]
+  },
+  {
+   "brand": "Tomoxetin",
+   "slug": "atomoxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "atomoxetine"
+   ]
+  },
+  {
+   "brand": "Benztrop",
+   "slug": "benztropine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Cogentin",
+   "slug": "benztropine",
+   "status": "confirmed",
+   "ingredients": [
+    "benztropine"
+   ]
+  },
+  {
+   "brand": "Lonasen",
+   "slug": "blonanserin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Rexulti",
+   "slug": "brexpiprazole",
+   "status": "confirmed",
+   "ingredients": [
+    "brexpiprazole"
+   ]
+  },
+  {
+   "brand": "Bunavail",
+   "slug": "buprenorphine",
+   "status": "contains-others",
+   "ingredients": [
+    "buprenorphine",
+    "naloxone"
+   ]
+  },
+  {
+   "brand": "Buprenorphine sublingual",
+   "slug": "buprenorphine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Buprigesic",
+   "slug": "buprenorphine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Suboxone",
+   "slug": "buprenorphine",
+   "status": "contains-others",
+   "ingredients": [
+    "buprenorphine",
+    "naloxone"
+   ]
+  },
+  {
+   "brand": "Subutex",
+   "slug": "buprenorphine",
+   "status": "confirmed",
+   "ingredients": [
+    "buprenorphine"
+   ]
+  },
+  {
+   "brand": "Zubsolv",
+   "slug": "buprenorphine",
+   "status": "contains-others",
+   "ingredients": [
+    "buprenorphine",
+    "naloxone"
+   ]
+  },
+  {
+   "brand": "Aplenzin",
+   "slug": "bupropion",
+   "status": "confirmed",
+   "ingredients": [
+    "bupropion"
+   ]
+  },
+  {
+   "brand": "Bupron",
+   "slug": "bupropion",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Wellbutrin",
+   "slug": "bupropion",
+   "status": "confirmed",
+   "ingredients": [
+    "bupropion"
+   ]
+  },
+  {
+   "brand": "Wellbutrin SR",
+   "slug": "bupropion",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Wellbutrin XL",
+   "slug": "bupropion",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zyban",
+   "slug": "bupropion",
+   "status": "confirmed",
+   "ingredients": [
+    "bupropion"
+   ]
+  },
+  {
+   "brand": "Anxipar",
+   "slug": "buspirone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Buspar",
+   "slug": "buspirone",
+   "status": "confirmed",
+   "ingredients": [
+    "buspirone"
+   ]
+  },
+  {
+   "brand": "Buspin",
+   "slug": "buspirone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Axona",
+   "slug": "caprylidene",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Mazetol",
+   "slug": "carbamazepine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Tegretol",
+   "slug": "carbamazepine",
+   "status": "confirmed",
+   "ingredients": [
+    "carbamazepine"
+   ]
+  },
+  {
+   "brand": "Tegretol Retard",
+   "slug": "carbamazepine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Tegrital",
+   "slug": "carbamazepine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Reagila",
+   "slug": "cariprazine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Vraylar",
+   "slug": "cariprazine",
+   "status": "confirmed",
+   "ingredients": [
+    "cariprazine"
+   ]
+  },
+  {
+   "brand": "Librium",
+   "slug": "chlordiazepoxide",
+   "status": "confirmed",
+   "ingredients": [
+    "chlordiazepoxide"
+   ]
+  },
+  {
+   "brand": "Largactil",
+   "slug": "chlorpromazine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Thorazine",
+   "slug": "chlorpromazine",
+   "status": "confirmed",
+   "ingredients": [
+    "chlorpromazine"
+   ]
+  },
+  {
+   "brand": "Celapram",
+   "slug": "citalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Celexa",
+   "slug": "citalopram",
+   "status": "confirmed",
+   "ingredients": [
+    "citalopram"
+   ]
+  },
+  {
+   "brand": "Cilift",
+   "slug": "citalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Cipramil",
+   "slug": "citalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Cital",
+   "slug": "citalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Citopam",
+   "slug": "citalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Recital",
+   "slug": "citalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Anafranil",
+   "slug": "clomipramine",
+   "status": "confirmed",
+   "ingredients": [
+    "clomipramine"
+   ]
+  },
+  {
+   "brand": "Clofranil",
+   "slug": "clomipramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Clomipram",
+   "slug": "clomipramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Clonil",
+   "slug": "clomipramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Clopram",
+   "slug": "clomipramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Oxamine",
+   "slug": "clomipramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Clonotril",
+   "slug": "clonazepam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Klonopin",
+   "slug": "clonazepam",
+   "status": "confirmed",
+   "ingredients": [
+    "clonazepam"
+   ]
+  },
+  {
+   "brand": "Rivotril",
+   "slug": "clonazepam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Arkamin",
+   "slug": "clonidine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Catapres",
+   "slug": "clonidine",
+   "status": "confirmed",
+   "ingredients": [
+    "clonidine"
+   ]
+  },
+  {
+   "brand": "Kapvay",
+   "slug": "clonidine",
+   "status": "confirmed",
+   "ingredients": [
+    "clonidine"
+   ]
+  },
+  {
+   "brand": "Tranxene",
+   "slug": "clorazepate",
+   "status": "confirmed",
+   "ingredients": [
+    "clorazepate"
+   ]
+  },
+  {
+   "brand": "Clopine",
+   "slug": "clozapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Clozaril",
+   "slug": "clozapine",
+   "status": "confirmed",
+   "ingredients": [
+    "clozapine"
+   ]
+  },
+  {
+   "brand": "FazaClo",
+   "slug": "clozapine",
+   "status": "confirmed",
+   "ingredients": [
+    "clozapine"
+   ]
+  },
+  {
+   "brand": "Lozapine",
+   "slug": "clozapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Sizopin",
+   "slug": "clozapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Versacloz",
+   "slug": "clozapine",
+   "status": "confirmed",
+   "ingredients": [
+    "clozapine"
+   ]
+  },
+  {
+   "brand": "Tercian",
+   "slug": "cyamemazine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Norpramin",
+   "slug": "desipramine",
+   "status": "confirmed",
+   "ingredients": [
+    "desipramine"
+   ]
+  },
+  {
+   "brand": "Pertofrane",
+   "slug": "desipramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "D-Veniz",
+   "slug": "desvenlafaxine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Pristiq",
+   "slug": "desvenlafaxine",
+   "status": "confirmed",
+   "ingredients": [
+    "desvenlafaxine"
+   ]
+  },
+  {
+   "brand": "Dexedrine",
+   "slug": "dexamphetamine",
+   "status": "confirmed",
+   "ingredients": [
+    "dextroamphetamine"
+   ]
+  },
+  {
+   "brand": "Dexedrine Spansule",
+   "slug": "dexamphetamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Atx",
+   "slug": "dexmethylphenidate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Focalin",
+   "slug": "dexmethylphenidate",
+   "status": "confirmed",
+   "ingredients": [
+    "dexmethylphenidate"
+   ]
+  },
+  {
+   "brand": "Focalin XR",
+   "slug": "dexmethylphenidate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Auvelity",
+   "slug": "dextromethorphan",
+   "status": "contains-others",
+   "ingredients": [
+    "bupropion",
+    "dextromethorphan"
+   ]
+  },
+  {
+   "brand": "Nuedexta",
+   "slug": "dextromethorphan",
+   "status": "contains-others",
+   "ingredients": [
+    "dextromethorphan",
+    "quinidine"
+   ]
+  },
+  {
+   "brand": "Robitussin DM",
+   "slug": "dextromethorphan",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Calmpose",
+   "slug": "diazepam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Valium",
+   "slug": "diazepam",
+   "status": "confirmed",
+   "ingredients": [
+    "diazepam"
+   ]
+  },
+  {
+   "brand": "Valpam",
+   "slug": "diazepam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Benadryl",
+   "slug": "diphenhydramine",
+   "status": "confirmed",
+   "ingredients": [
+    "diphenhydramine"
+   ]
+  },
+  {
+   "brand": "Antabuse",
+   "slug": "disulfiram",
+   "status": "confirmed",
+   "ingredients": [
+    "disulfiram"
+   ]
+  },
+  {
+   "brand": "Aricept",
+   "slug": "donepezil",
+   "status": "confirmed",
+   "ingredients": [
+    "donepezil"
+   ]
+  },
+  {
+   "brand": "Aricept ODT",
+   "slug": "donepezil",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Donecept",
+   "slug": "donepezil",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Donep",
+   "slug": "donepezil",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Prothiaden",
+   "slug": "dothiepin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Silenor",
+   "slug": "doxepin",
+   "status": "confirmed",
+   "ingredients": [
+    "doxepin"
+   ]
+  },
+  {
+   "brand": "Sinequan",
+   "slug": "doxepin",
+   "status": "confirmed",
+   "ingredients": [
+    "doxepin"
+   ]
+  },
+  {
+   "brand": "Cymbalta",
+   "slug": "duloxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "duloxetine"
+   ]
+  },
+  {
+   "brand": "Drizalma",
+   "slug": "duloxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "duloxetine"
+   ]
+  },
+  {
+   "brand": "Dulane",
+   "slug": "duloxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Dulot",
+   "slug": "duloxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Duzela",
+   "slug": "duloxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Symbal",
+   "slug": "duloxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Cipralex",
+   "slug": "escitalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Feliz-S",
+   "slug": "escitalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lexapro",
+   "slug": "escitalopram",
+   "status": "confirmed",
+   "ingredients": [
+    "escitalopram"
+   ]
+  },
+  {
+   "brand": "Nexito",
+   "slug": "escitalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Stalopam",
+   "slug": "escitalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Szetalo",
+   "slug": "escitalopram",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "ProSom",
+   "slug": "estazolam",
+   "status": "confirmed",
+   "ingredients": [
+    "estazolam"
+   ]
+  },
+  {
+   "brand": "Lunesta",
+   "slug": "eszopiclone",
+   "status": "confirmed",
+   "ingredients": [
+    "eszopiclone"
+   ]
+  },
+  {
+   "brand": "Zopifresh",
+   "slug": "eszopiclone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Addyi",
+   "slug": "flibanserin",
+   "status": "confirmed",
+   "ingredients": [
+    "flibanserin"
+   ]
+  },
+  {
+   "brand": "Anexate",
+   "slug": "flumazenil",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Romazicon",
+   "slug": "flumazenil",
+   "status": "confirmed",
+   "ingredients": [
+    "flumazenil"
+   ]
+  },
+  {
+   "brand": "Rohypnol",
+   "slug": "flunitrazepam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Fludac",
+   "slug": "fluoxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Flunil",
+   "slug": "fluoxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Flutab",
+   "slug": "fluoxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Oxatin",
+   "slug": "fluoxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Prodep",
+   "slug": "fluoxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Prozac",
+   "slug": "fluoxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "fluoxetine"
+   ]
+  },
+  {
+   "brand": "Sarafem",
+   "slug": "fluoxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "fluoxetine"
+   ]
+  },
+  {
+   "brand": "Fluanxol",
+   "slug": "flupenthixol",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Fluanxol Depot",
+   "slug": "flupenthixol",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Modecate",
+   "slug": "fluphenazine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Prolixin",
+   "slug": "fluphenazine",
+   "status": "confirmed",
+   "ingredients": [
+    "fluphenazine"
+   ]
+  },
+  {
+   "brand": "Dalmane",
+   "slug": "flurazepam",
+   "status": "confirmed",
+   "ingredients": [
+    "flurazepam"
+   ]
+  },
+  {
+   "brand": "Faverin",
+   "slug": "fluvoxamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Favo",
+   "slug": "fluvoxamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Fluvaxin",
+   "slug": "fluvoxamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Luvox",
+   "slug": "fluvoxamine",
+   "status": "confirmed",
+   "ingredients": [
+    "fluvoxamine"
+   ]
+  },
+  {
+   "brand": "Luvox CR",
+   "slug": "fluvoxamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Voxam",
+   "slug": "fluvoxamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Gabantin",
+   "slug": "gabapentin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Gabapin",
+   "slug": "gabapentin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Gabapin NT",
+   "slug": "gabapentin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Neurontin",
+   "slug": "gabapentin",
+   "status": "confirmed",
+   "ingredients": [
+    "gabapentin"
+   ]
+  },
+  {
+   "brand": "Galamer",
+   "slug": "galantamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Razadyne",
+   "slug": "galantamine",
+   "status": "confirmed",
+   "ingredients": [
+    "galantamine"
+   ]
+  },
+  {
+   "brand": "Razadyne ER",
+   "slug": "galantamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Guanfacine ER",
+   "slug": "guanfacine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Intuniv",
+   "slug": "guanfacine",
+   "status": "confirmed",
+   "ingredients": [
+    "guanfacine"
+   ]
+  },
+  {
+   "brand": "Tenex",
+   "slug": "guanfacine",
+   "status": "confirmed",
+   "ingredients": [
+    "guanfacine"
+   ]
+  },
+  {
+   "brand": "Haldol",
+   "slug": "haloperidol",
+   "status": "confirmed",
+   "ingredients": [
+    "haloperidol"
+   ]
+  },
+  {
+   "brand": "Haldol Decanoate",
+   "slug": "haloperidol",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Haloperidol Decanoate",
+   "slug": "haloperidol",
+   "status": "confirmed",
+   "ingredients": [
+    "haloperidol"
+   ]
+  },
+  {
+   "brand": "Serenace",
+   "slug": "haloperidol",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Atarax",
+   "slug": "hydroxyzine",
+   "status": "confirmed",
+   "ingredients": [
+    "hydroxyzine"
+   ]
+  },
+  {
+   "brand": "Vistaril",
+   "slug": "hydroxyzine",
+   "status": "confirmed",
+   "ingredients": [
+    "hydroxyzine"
+   ]
+  },
+  {
+   "brand": "Fanapt",
+   "slug": "iloperidone",
+   "status": "confirmed",
+   "ingredients": [
+    "iloperidone"
+   ]
+  },
+  {
+   "brand": "Antidep",
+   "slug": "imipramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Depsol",
+   "slug": "imipramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Tofranil",
+   "slug": "imipramine",
+   "status": "confirmed",
+   "ingredients": [
+    "imipramine"
+   ]
+  },
+  {
+   "brand": "Tofranil PM",
+   "slug": "imipramine",
+   "status": "confirmed",
+   "ingredients": [
+    "imipramine"
+   ]
+  },
+  {
+   "brand": "Marplan",
+   "slug": "isocarboxazid",
+   "status": "confirmed",
+   "ingredients": [
+    "isocarboxazid"
+   ]
+  },
+  {
+   "brand": "Ketalar",
+   "slug": "ketamine",
+   "status": "confirmed",
+   "ingredients": [
+    "ketamine"
+   ]
+  },
+  {
+   "brand": "Ketamine injection",
+   "slug": "ketamine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Spravato",
+   "slug": "ketamine",
+   "status": "different-ingredient",
+   "ingredients": [
+    "esketamine"
+   ]
+  },
+  {
+   "brand": "Deplin",
+   "slug": "l-methylfolate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lametec",
+   "slug": "lamotrigine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lamictal",
+   "slug": "lamotrigine",
+   "status": "confirmed",
+   "ingredients": [
+    "lamotrigine"
+   ]
+  },
+  {
+   "brand": "Lamitor",
+   "slug": "lamotrigine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Keppra",
+   "slug": "levetiracetam",
+   "status": "confirmed",
+   "ingredients": [
+    "levetiracetam"
+   ]
+  },
+  {
+   "brand": "Levera",
+   "slug": "levetiracetam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Levipil",
+   "slug": "levetiracetam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Fetzima",
+   "slug": "levomilnacipran",
+   "status": "confirmed",
+   "ingredients": [
+    "levomilnacipran"
+   ]
+  },
+  {
+   "brand": "Vyvanse",
+   "slug": "lisdexamfetamine",
+   "status": "confirmed",
+   "ingredients": [
+    "lisdexamfetamine"
+   ]
+  },
+  {
+   "brand": "Eskalith",
+   "slug": "lithium",
+   "status": "confirmed",
+   "ingredients": [
+    "lithium carbonate"
+   ]
+  },
+  {
+   "brand": "Licab",
+   "slug": "lithium",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lithium carbonate",
+   "slug": "lithium",
+   "status": "confirmed",
+   "ingredients": [
+    "lithium carbonate"
+   ]
+  },
+  {
+   "brand": "Lithobid",
+   "slug": "lithium",
+   "status": "confirmed",
+   "ingredients": [
+    "lithium carbonate"
+   ]
+  },
+  {
+   "brand": "Lithosun SR",
+   "slug": "lithium",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Gamanil",
+   "slug": "lofepramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lomont",
+   "slug": "lofepramine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Meilax",
+   "slug": "loflazepate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Ativan",
+   "slug": "lorazepam",
+   "status": "confirmed",
+   "ingredients": [
+    "lorazepam"
+   ]
+  },
+  {
+   "brand": "Larpose",
+   "slug": "lorazepam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Belviq",
+   "slug": "lorcaserin",
+   "status": "confirmed",
+   "ingredients": [
+    "lorcaserin"
+   ]
+  },
+  {
+   "brand": "Adasuve",
+   "slug": "loxapine",
+   "status": "confirmed",
+   "ingredients": [
+    "loxapine"
+   ]
+  },
+  {
+   "brand": "Loxitane",
+   "slug": "loxapine",
+   "status": "confirmed",
+   "ingredients": [
+    "loxapine"
+   ]
+  },
+  {
+   "brand": "Latuda",
+   "slug": "lurasidone",
+   "status": "confirmed",
+   "ingredients": [
+    "lurasidone"
+   ]
+  },
+  {
+   "brand": "Luraford",
+   "slug": "lurasidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lurasid",
+   "slug": "lurasidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Ludiomil",
+   "slug": "maprotiline",
+   "status": "confirmed",
+   "ingredients": [
+    "maprotiline"
+   ]
+  },
+  {
+   "brand": "Admenta",
+   "slug": "memantine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Almenta",
+   "slug": "memantine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Namenda",
+   "slug": "memantine",
+   "status": "confirmed",
+   "ingredients": [
+    "memantine"
+   ]
+  },
+  {
+   "brand": "Namenda XR",
+   "slug": "memantine",
+   "status": "confirmed",
+   "ingredients": [
+    "memantine"
+   ]
+  },
+  {
+   "brand": "Serentil",
+   "slug": "mesoridazine",
+   "status": "confirmed",
+   "ingredients": [
+    "mesoridazine"
+   ]
+  },
+  {
+   "brand": "Addwize",
+   "slug": "methylphenidate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Concerta",
+   "slug": "methylphenidate",
+   "status": "confirmed",
+   "ingredients": [
+    "methylphenidate"
+   ]
+  },
+  {
+   "brand": "Inspiral",
+   "slug": "methylphenidate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Ritalin",
+   "slug": "methylphenidate",
+   "status": "confirmed",
+   "ingredients": [
+    "methylphenidate"
+   ]
+  },
+  {
+   "brand": "Ritalin LA",
+   "slug": "methylphenidate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Tolvon",
+   "slug": "mianserin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Buccolam",
+   "slug": "midazolam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Versed",
+   "slug": "midazolam",
+   "status": "confirmed",
+   "ingredients": [
+    "midazolam"
+   ]
+  },
+  {
+   "brand": "Ixel",
+   "slug": "milnacipran",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Savella",
+   "slug": "milnacipran",
+   "status": "confirmed",
+   "ingredients": [
+    "milnacipran"
+   ]
+  },
+  {
+   "brand": "Avanza",
+   "slug": "mirtazapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Mazetol",
+   "slug": "mirtazapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Mirnite",
+   "slug": "mirtazapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Mirtaz",
+   "slug": "mirtazapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Mirtazon",
+   "slug": "mirtazapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Remeron",
+   "slug": "mirtazapine",
+   "status": "confirmed",
+   "ingredients": [
+    "mirtazapine"
+   ]
+  },
+  {
+   "brand": "Remeron SolTab",
+   "slug": "mirtazapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Aurorix",
+   "slug": "moclobemide",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Manerix",
+   "slug": "moclobemide",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Modalert",
+   "slug": "modafinil",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Modvigil",
+   "slug": "modafinil",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Provigil",
+   "slug": "modafinil",
+   "status": "confirmed",
+   "ingredients": [
+    "modafinil"
+   ]
+  },
+  {
+   "brand": "Moban",
+   "slug": "molindone",
+   "status": "confirmed",
+   "ingredients": [
+    "molindone"
+   ]
+  },
+  {
+   "brand": "Selincro",
+   "slug": "nalmefene",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Naltima",
+   "slug": "naltrexone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Revia",
+   "slug": "naltrexone",
+   "status": "confirmed",
+   "ingredients": [
+    "naltrexone"
+   ]
+  },
+  {
+   "brand": "Vivitrol",
+   "slug": "naltrexone",
+   "status": "confirmed",
+   "ingredients": [
+    "naltrexone"
+   ]
+  },
+  {
+   "brand": "Contrave",
+   "slug": "naltrexone-bupropion",
+   "status": "confirmed",
+   "ingredients": [
+    "bupropion",
+    "naltrexone"
+   ]
+  },
+  {
+   "brand": "Mysimband",
+   "slug": "naltrexone-bupropion",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Serzone",
+   "slug": "nefazodone",
+   "status": "confirmed",
+   "ingredients": [
+    "nefazodone"
+   ]
+  },
+  {
+   "brand": "Aventyl",
+   "slug": "nortriptyline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Pamelor",
+   "slug": "nortriptyline",
+   "status": "confirmed",
+   "ingredients": [
+    "nortriptyline"
+   ]
+  },
+  {
+   "brand": "Sensaval",
+   "slug": "nortriptyline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Oleanz",
+   "slug": "olanzapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Olimelt",
+   "slug": "olanzapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Symbyax",
+   "slug": "olanzapine",
+   "status": "contains-others",
+   "ingredients": [
+    "fluoxetine",
+    "olanzapine"
+   ]
+  },
+  {
+   "brand": "Zydis",
+   "slug": "olanzapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zyprexa",
+   "slug": "olanzapine",
+   "status": "confirmed",
+   "ingredients": [
+    "olanzapine"
+   ]
+  },
+  {
+   "brand": "Zyprexa Relprevv",
+   "slug": "olanzapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zyprexa Zydis",
+   "slug": "olanzapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Serax",
+   "slug": "oxazepam",
+   "status": "confirmed",
+   "ingredients": [
+    "oxazepam"
+   ]
+  },
+  {
+   "brand": "Seresta",
+   "slug": "oxazepam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Oxcarb",
+   "slug": "oxcarbazepine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Oxetol",
+   "slug": "oxcarbazepine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Trileptal",
+   "slug": "oxcarbazepine",
+   "status": "confirmed",
+   "ingredients": [
+    "oxcarbazepine"
+   ]
+  },
+  {
+   "brand": "Invega",
+   "slug": "paliperidone",
+   "status": "confirmed",
+   "ingredients": [
+    "paliperidone"
+   ]
+  },
+  {
+   "brand": "Invega Hafyera",
+   "slug": "paliperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Invega Sustenna",
+   "slug": "paliperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Invega Trinza",
+   "slug": "paliperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Paliris",
+   "slug": "paliperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Palmotiv",
+   "slug": "paliperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Xepitan",
+   "slug": "paliperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Brisdelle",
+   "slug": "paroxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "paroxetine"
+   ]
+  },
+  {
+   "brand": "Paroxet",
+   "slug": "paroxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Paxidep",
+   "slug": "paroxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Paxil",
+   "slug": "paroxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "paroxetine"
+   ]
+  },
+  {
+   "brand": "Paxil CR",
+   "slug": "paroxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Pexep",
+   "slug": "paroxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Pexeva",
+   "slug": "paroxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "paroxetine"
+   ]
+  },
+  {
+   "brand": "Seroxat",
+   "slug": "paroxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Cylert",
+   "slug": "pemoline",
+   "status": "confirmed",
+   "ingredients": [
+    "pemoline"
+   ]
+  },
+  {
+   "brand": "Lullan",
+   "slug": "perospirone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Trilafon",
+   "slug": "perphenazine",
+   "status": "confirmed",
+   "ingredients": [
+    "perphenazine"
+   ]
+  },
+  {
+   "brand": "Nardil",
+   "slug": "phenelzine",
+   "status": "confirmed",
+   "ingredients": [
+    "phenelzine"
+   ]
+  },
+  {
+   "brand": "Qsymia",
+   "slug": "phentermine-topiramate",
+   "status": "confirmed",
+   "ingredients": [
+    "phentermine",
+    "topiramate"
+   ]
+  },
+  {
+   "brand": "Nuplazid",
+   "slug": "pimavanserin",
+   "status": "confirmed",
+   "ingredients": [
+    "pimavanserin"
+   ]
+  },
+  {
+   "brand": "Orap",
+   "slug": "pimozide",
+   "status": "confirmed",
+   "ingredients": [
+    "pimozide"
+   ]
+  },
+  {
+   "brand": "Piportil",
+   "slug": "pipothiazine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Minipress",
+   "slug": "prazosin",
+   "status": "confirmed",
+   "ingredients": [
+    "prazosin"
+   ]
+  },
+  {
+   "brand": "Prazocin",
+   "slug": "prazosin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lyrica",
+   "slug": "pregabalin",
+   "status": "confirmed",
+   "ingredients": [
+    "pregabalin"
+   ]
+  },
+  {
+   "brand": "Nervup",
+   "slug": "pregabalin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Pregeb",
+   "slug": "pregabalin",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Ciplar",
+   "slug": "propranolol",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Inderal",
+   "slug": "propranolol",
+   "status": "confirmed",
+   "ingredients": [
+    "propranolol"
+   ]
+  },
+  {
+   "brand": "Propal",
+   "slug": "propranolol",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Triptil",
+   "slug": "protriptyline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Vivactil",
+   "slug": "protriptyline",
+   "status": "confirmed",
+   "ingredients": [
+    "protriptyline"
+   ]
+  },
+  {
+   "brand": "Doral",
+   "slug": "quazepam",
+   "status": "confirmed",
+   "ingredients": [
+    "quazepam"
+   ]
+  },
+  {
+   "brand": "Quetiazoledine",
+   "slug": "quetiapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Qutan",
+   "slug": "quetiapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Qutipin",
+   "slug": "quetiapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Seroquel",
+   "slug": "quetiapine",
+   "status": "confirmed",
+   "ingredients": [
+    "quetiapine"
+   ]
+  },
+  {
+   "brand": "Seroquel XR",
+   "slug": "quetiapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Seroquin",
+   "slug": "quetiapine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Rameltee",
+   "slug": "ramelteon",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Ramitax",
+   "slug": "ramelteon",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Rozerem",
+   "slug": "ramelteon",
+   "status": "confirmed",
+   "ingredients": [
+    "ramelteon"
+   ]
+  },
+  {
+   "brand": "Edronax",
+   "slug": "reboxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Vestra",
+   "slug": "reboxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Perseris",
+   "slug": "risperidone",
+   "status": "confirmed",
+   "ingredients": [
+    "risperidone"
+   ]
+  },
+  {
+   "brand": "Risdone",
+   "slug": "risperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Risdone Consta",
+   "slug": "risperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Risperdal",
+   "slug": "risperidone",
+   "status": "confirmed",
+   "ingredients": [
+    "risperidone"
+   ]
+  },
+  {
+   "brand": "Risperdal Consta",
+   "slug": "risperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Risperdal M-Tab",
+   "slug": "risperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Rykindo",
+   "slug": "risperidone",
+   "status": "confirmed",
+   "ingredients": [
+    "risperidone"
+   ]
+  },
+  {
+   "brand": "Sizodon",
+   "slug": "risperidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Exelon",
+   "slug": "rivastigmine",
+   "status": "confirmed",
+   "ingredients": [
+    "rivastigmine"
+   ]
+  },
+  {
+   "brand": "Exelon Patch",
+   "slug": "rivastigmine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Rivamer",
+   "slug": "rivastigmine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Rivastig",
+   "slug": "rivastigmine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Eldepryl",
+   "slug": "selegiline",
+   "status": "confirmed",
+   "ingredients": [
+    "selegiline"
+   ]
+  },
+  {
+   "brand": "Emsam",
+   "slug": "selegiline",
+   "status": "confirmed",
+   "ingredients": [
+    "selegiline"
+   ]
+  },
+  {
+   "brand": "Emsam patch",
+   "slug": "selegiline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Selgin",
+   "slug": "selegiline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Serdolect",
+   "slug": "sertindole",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Daxid",
+   "slug": "sertraline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lustral",
+   "slug": "sertraline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Serenata",
+   "slug": "sertraline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Sereupin",
+   "slug": "sertraline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Serta",
+   "slug": "sertraline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Xet",
+   "slug": "sertraline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zoloft",
+   "slug": "sertraline",
+   "status": "confirmed",
+   "ingredients": [
+    "sertraline"
+   ]
+  },
+  {
+   "brand": "Zosert",
+   "slug": "sertraline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Xyrem",
+   "slug": "sodium-oxybate",
+   "status": "confirmed",
+   "ingredients": [
+    "oxybate"
+   ]
+  },
+  {
+   "brand": "Xywav",
+   "slug": "sodium-oxybate",
+   "status": "confirmed",
+   "ingredients": [
+    "oxybate"
+   ]
+  },
+  {
+   "brand": "Dogmatil",
+   "slug": "sulpiride",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Sulpitil",
+   "slug": "sulpiride",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Belsomra",
+   "slug": "suvorexant",
+   "status": "confirmed",
+   "ingredients": [
+    "suvorexant"
+   ]
+  },
+  {
+   "brand": "Cognex",
+   "slug": "tacrine",
+   "status": "confirmed",
+   "ingredients": [
+    "tacrine"
+   ]
+  },
+  {
+   "brand": "Hetlioz",
+   "slug": "tasimelteon",
+   "status": "confirmed",
+   "ingredients": [
+    "tasimelteon"
+   ]
+  },
+  {
+   "brand": "Normison",
+   "slug": "temazepam",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Restoril",
+   "slug": "temazepam",
+   "status": "confirmed",
+   "ingredients": [
+    "temazepam"
+   ]
+  },
+  {
+   "brand": "Mellerette",
+   "slug": "thioridazine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Melleril",
+   "slug": "thioridazine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Navane",
+   "slug": "thiothixene",
+   "status": "confirmed",
+   "ingredients": [
+    "thiothixene"
+   ]
+  },
+  {
+   "brand": "Gabitril",
+   "slug": "tiagabine",
+   "status": "confirmed",
+   "ingredients": [
+    "tiagabine"
+   ]
+  },
+  {
+   "brand": "Coaxil",
+   "slug": "tianeptine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Stablon",
+   "slug": "tianeptine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Topamac",
+   "slug": "topiramate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Topamax",
+   "slug": "topiramate",
+   "status": "confirmed",
+   "ingredients": [
+    "topiramate"
+   ]
+  },
+  {
+   "brand": "Parnate",
+   "slug": "tranylcypromine",
+   "status": "confirmed",
+   "ingredients": [
+    "tranylcypromine"
+   ]
+  },
+  {
+   "brand": "Desyrel",
+   "slug": "trazodone",
+   "status": "confirmed",
+   "ingredients": [
+    "trazodone"
+   ]
+  },
+  {
+   "brand": "Trazon",
+   "slug": "trazodone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Trazone",
+   "slug": "trazodone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Halcion",
+   "slug": "triazolam",
+   "status": "confirmed",
+   "ingredients": [
+    "triazolam"
+   ]
+  },
+  {
+   "brand": "Stelazine",
+   "slug": "trifluoperazine",
+   "status": "confirmed",
+   "ingredients": [
+    "trifluoperazine"
+   ]
+  },
+  {
+   "brand": "Trinicalm",
+   "slug": "trifluoperazine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Artane",
+   "slug": "trihexyphenidyl",
+   "status": "confirmed",
+   "ingredients": [
+    "trihexyphenidyl"
+   ]
+  },
+  {
+   "brand": "Pacitane",
+   "slug": "trihexyphenidyl",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Cytomel",
+   "slug": "triiodothyronine",
+   "status": "confirmed",
+   "ingredients": [
+    "liothyronine"
+   ]
+  },
+  {
+   "brand": "Cytomel-liothyronine",
+   "slug": "triiodothyronine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Thyronine",
+   "slug": "triiodothyronine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Thyronorm-25",
+   "slug": "triiodothyronine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Surmontil",
+   "slug": "trimipramine",
+   "status": "confirmed",
+   "ingredients": [
+    "trimipramine"
+   ]
+  },
+  {
+   "brand": "Depakene",
+   "slug": "valproate",
+   "status": "confirmed",
+   "ingredients": [
+    "valproate"
+   ]
+  },
+  {
+   "brand": "Depakote",
+   "slug": "valproate",
+   "status": "confirmed",
+   "ingredients": [
+    "valproate"
+   ]
+  },
+  {
+   "brand": "Encorate Chrono",
+   "slug": "valproate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Valparin",
+   "slug": "valproate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Valparin Chrono",
+   "slug": "valproate",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Champix",
+   "slug": "varenicline",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Chantix",
+   "slug": "varenicline",
+   "status": "confirmed",
+   "ingredients": [
+    "varenicline"
+   ]
+  },
+  {
+   "brand": "Effexor",
+   "slug": "venlafaxine",
+   "status": "confirmed",
+   "ingredients": [
+    "venlafaxine"
+   ]
+  },
+  {
+   "brand": "Effexor XR",
+   "slug": "venlafaxine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Veniz",
+   "slug": "venlafaxine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Venla",
+   "slug": "venlafaxine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Venlift",
+   "slug": "venlafaxine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Venlor",
+   "slug": "venlafaxine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Ventab",
+   "slug": "venlafaxine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Viibryd",
+   "slug": "vilazodone",
+   "status": "confirmed",
+   "ingredients": [
+    "vilazodone"
+   ]
+  },
+  {
+   "brand": "Trintellix",
+   "slug": "vortioxetine",
+   "status": "confirmed",
+   "ingredients": [
+    "vortioxetine"
+   ]
+  },
+  {
+   "brand": "Vortio",
+   "slug": "vortioxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Vortiox",
+   "slug": "vortioxetine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Sonata",
+   "slug": "zaleplon",
+   "status": "confirmed",
+   "ingredients": [
+    "zaleplon"
+   ]
+  },
+  {
+   "brand": "Starnoc",
+   "slug": "zaleplon",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Geodon",
+   "slug": "ziprasidone",
+   "status": "confirmed",
+   "ingredients": [
+    "ziprasidone"
+   ]
+  },
+  {
+   "brand": "Zeldox",
+   "slug": "ziprasidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Ziprasid",
+   "slug": "ziprasidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zosert",
+   "slug": "ziprasidone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Ambien",
+   "slug": "zolpidem",
+   "status": "confirmed",
+   "ingredients": [
+    "zolpidem"
+   ]
+  },
+  {
+   "brand": "Ambien CR",
+   "slug": "zolpidem",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Nitrest",
+   "slug": "zolpidem",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Stilnoct",
+   "slug": "zolpidem",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zolfresh",
+   "slug": "zolpidem",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zonegran",
+   "slug": "zonisamide",
+   "status": "confirmed",
+   "ingredients": [
+    "zonisamide"
+   ]
+  },
+  {
+   "brand": "Imovane",
+   "slug": "zopiclone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zopi",
+   "slug": "zopiclone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zopicon",
+   "slug": "zopiclone",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Lodopin",
+   "slug": "zotepine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Zoleptil",
+   "slug": "zotepine",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Cisordinol",
+   "slug": "zuclopenthixol",
+   "status": "not-found",
+   "ingredients": []
+  },
+  {
+   "brand": "Clopixol",
+   "slug": "zuclopenthixol",
+   "status": "not-found",
+   "ingredients": []
+  }
+ ]
+}
