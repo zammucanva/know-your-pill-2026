@@ -1,5 +1,6 @@
 "use client";
 
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import * as React from "react";
 import {
   AlertCircle,
@@ -189,13 +190,13 @@ export function ConceptDecisionWizard({ path }: { path: ClinicalDecisionPath }) 
           {node.recommendation && (
             <p className="rounded-lg border border-success/25 bg-success-soft/25 px-3 py-2 text-caption leading-relaxed text-foreground/85">
               <span className="font-semibold text-success">Recommendation: </span>
-              {node.recommendation}
+              <EntityText text={node.recommendation} />
             </p>
           )}
           {node.reasoning && (
             <p className="text-caption leading-relaxed text-muted-foreground">
               <span className="font-semibold text-foreground/60">Why: </span>
-              {node.reasoning}
+              <EntityText text={node.reasoning} />
             </p>
           )}
         </div>
@@ -274,11 +275,11 @@ export function ConceptCommonMistakes({ course }: { course: PsychiatryCourse }) 
               <div className="space-y-2">
                 <p className="text-caption leading-relaxed text-muted-foreground">
                   <AlertCircle className="mr-1 inline h-3 w-3 -mt-0.5 text-warning" aria-hidden />
-                  {mistake.why}
+                  <EntityText text={mistake.why} />
                 </p>
                 <p className="text-caption leading-relaxed text-foreground/90">
                   <Check className="mr-1 inline h-3 w-3 -mt-0.5 text-success" aria-hidden />
-                  {mistake.correction}
+                  <EntityText text={mistake.correction} />
                 </p>
               </div>
             ),
@@ -487,14 +488,14 @@ export function ConceptClinicalCases({ course }: { course: PsychiatryCourse }) {
             content: (
               <div>
                 <p className="text-caption italic leading-relaxed text-muted-foreground">
-                  {clinicalCase.presentation}
+                  <EntityText text={clinicalCase.presentation} />
                 </p>
                 <dl className="mt-4 grid gap-3 sm:grid-cols-2">
                   {clinicalCase.initialPresentation && (
                     <div className="rounded-xl border border-border/70 bg-muted/30 p-4 sm:col-span-2">
                       <dt className="text-overline text-muted-foreground">Presentation</dt>
                       <dd className="mt-1.5 text-body-sm leading-relaxed text-foreground/85">
-                        {clinicalCase.initialPresentation}
+                        <EntityText text={clinicalCase.initialPresentation} />
                       </dd>
                     </div>
                   )}

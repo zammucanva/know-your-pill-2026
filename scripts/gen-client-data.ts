@@ -34,6 +34,7 @@ import { resolve, dirname } from "path";
 import { searchIndex, searchTypeLabels } from "../src/lib/kyp/data/search-index";
 import { drugs } from "../src/lib/kyp/data/drugs/index";
 import { drugTaxonomyClasses } from "../src/lib/kyp/data/drug-taxonomy";
+import { buildNames, linkableNames } from "../src/lib/kyp/entities/registry";
 
 const REPO = resolve(dirname(process.argv[1] ?? "."), "..");
 
@@ -172,4 +173,28 @@ export interface DrugCatalogClass {
 export const DRUG_CATALOG: DrugCatalogClass[] =`,
   JSON.stringify(DRUG_CATALOG, null, 2) +
     `;\n\nexport const DRUG_SLUGS: string[] = DRUG_CATALOG.flatMap((c) => c.medications.map((m) => m.slug));\n`
+);
+
+// ─── 4. Linkable medicine names ───────────────────────────────────────────────
+
+const NAMES = buildNames(drugs);
+const BRAND_KEYS = new Set(
+  NAMES.filter((n) => n.kind === "brand").map((n) => `${n.name}|${n.slug}`)
+);
+
+writeGenerated(
+  "src/lib/kyp/entities/medicine-names.generated.ts",
+  `/**
+ * GENERATED FILE — do not edit by hand.
+ *
+ * The medicine names that may be linked inside running text, derived from
+ * the registry by scripts/gen-client-data.ts. Each entry is
+ * [name as written, record slug, 1 when the match is case-sensitive].
+ * Drift is checked by tests/entity-registry.test.ts.
+ */
+
+export const MEDICINE_NAMES: readonly (readonly [string, string, 0 | 1])[] =`,
+  `[\n${linkableNames(NAMES)
+    .map(([name, slug]) => `  ${JSON.stringify([name, slug, BRAND_KEYS.has(`${name}|${slug}`) ? 1 : 0])},`)
+    .join("\n")}\n];`
 );

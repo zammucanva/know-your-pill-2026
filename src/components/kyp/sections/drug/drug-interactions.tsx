@@ -1,4 +1,5 @@
 import { Container } from "@/components/kyp/ui/container";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
 import { Badge } from "@/components/kyp/ui/badge";
@@ -102,13 +103,13 @@ function InteractionRow({ interaction }: { interaction: DrugInteraction }) {
         <div>
           <p className="text-overline text-muted-foreground">Mechanism</p>
           <p className="mt-1 text-body-sm text-foreground/90 leading-relaxed">
-            {interaction.mechanism}
+            <EntityText text={interaction.mechanism} />
           </p>
         </div>
         <div>
           <p className="text-overline text-muted-foreground">Action</p>
           <p className="mt-1 text-body-sm text-foreground/90 leading-relaxed">
-            {interaction.action}
+            <EntityText text={interaction.action} />
           </p>
         </div>
       </div>

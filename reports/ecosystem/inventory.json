@@ -1,0 +1,1961 @@
+{
+  "routes": {
+    "pageFiles": 31,
+    "pages": [
+      "/anatomy",
+      "/compare/classes",
+      "/compare",
+      "/dashboard",
+      "/diseases/[slug]",
+      "/drugs/[slug]",
+      "/drugs/class/[classId]",
+      "/drugs",
+      "/ecg-lab",
+      "/enter",
+      "/interactions",
+      "/learn",
+      "/legal/privacy",
+      "/legal/terms",
+      "/medicine",
+      "/",
+      "/psychiatry/[slug]",
+      "/psychiatry/library",
+      "/psychiatry",
+      "/psychiatry/self-test",
+      "/quiz/custom",
+      "/quiz/factory",
+      "/quiz",
+      "/reset",
+      "/study/analytics",
+      "/study/mistakes",
+      "/study",
+      "/study/review",
+      "/substances/[slug]",
+      "/synapse-studio",
+      "/welcome"
+    ],
+    "api": [
+      {
+        "file": "src/app/api/auth/account/route.ts",
+        "route": "/api/auth/account",
+        "methods": [
+          "DELETE"
+        ]
+      },
+      {
+        "file": "src/app/api/auth/google/route.ts",
+        "route": "/api/auth/google",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "file": "src/app/api/auth/login/route.ts",
+        "route": "/api/auth/login",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "file": "src/app/api/auth/password/change/route.ts",
+        "route": "/api/auth/password/change",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "file": "src/app/api/auth/password/forgot/route.ts",
+        "route": "/api/auth/password/forgot",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "file": "src/app/api/auth/password/reset/route.ts",
+        "route": "/api/auth/password/reset",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "file": "src/app/api/auth/role/route.ts",
+        "route": "/api/auth/role",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "file": "src/app/api/auth/session/route.ts",
+        "route": "/api/auth/session",
+        "methods": [
+          "GET",
+          "DELETE"
+        ]
+      },
+      {
+        "file": "src/app/api/auth/signup/route.ts",
+        "route": "/api/auth/signup",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "file": "src/app/api/bookmarks/check/route.ts",
+        "route": "/api/bookmarks/check",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "file": "src/app/api/bookmarks/route.ts",
+        "route": "/api/bookmarks",
+        "methods": [
+          "GET",
+          "POST",
+          "DELETE"
+        ]
+      },
+      {
+        "file": "src/app/api/progress/route.ts",
+        "route": "/api/progress",
+        "methods": [
+          "GET",
+          "POST",
+          "DELETE"
+        ]
+      },
+      {
+        "file": "src/app/api/route.ts",
+        "route": "/api",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "file": "src/app/api/search-history/route.ts",
+        "route": "/api/search-history",
+        "methods": [
+          "GET",
+          "POST",
+          "DELETE"
+        ]
+      }
+    ],
+    "apiHandlerCount": 21
+  },
+  "records": {
+    "drugs": 145,
+    "drugFiles": 145,
+    "drugClassIds": 32,
+    "drugClassLabels": 40,
+    "diseases": 1,
+    "substances": 3,
+    "psychiatryCourses": 109,
+    "drugMcqs": 1650,
+    "searchEntries": 340,
+    "searchByType": {
+      "collection": 50,
+      "drug": 145,
+      "substance": 3,
+      "disease": 1,
+      "class": 8,
+      "brain-region": 6,
+      "pathway": 4,
+      "side-effect": 6,
+      "neurotransmitter": 5,
+      "patient-guide": 1,
+      "psychiatry-note": 111
+    }
+  },
+  "identity": {
+    "permanentIdField": 0,
+    "duplicateSlugs": [],
+    "duplicateGenericNames": [],
+    "drugsWithoutBrand": [],
+    "brandStrings": 540,
+    "distinctBrands": 486,
+    "sharedBrandNames": [
+      {
+        "key": "mazetol",
+        "owners": [
+          "carbamazepine",
+          "mirtazapine"
+        ]
+      },
+      {
+        "key": "not marketed in india",
+        "owners": [
+          "amphetamine",
+          "blonanserin",
+          "caprylidene",
+          "flibanserin",
+          "iloperidone",
+          "isocarboxazid",
+          "levomilnacipran",
+          "lofepramine",
+          "loflazepate",
+          "lorcaserin",
+          "mianserin",
+          "milnacipran",
+          "nalmefene",
+          "naltrexone-bupropion",
+          "nefazodone",
+          "perospirone",
+          "phentermine-topiramate",
+          "pimavanserin",
+          "protriptyline",
+          "reboxetine",
+          "sertindole",
+          "tasimelteon",
+          "vilazodone",
+          "zotepine"
+        ]
+      }
+    ],
+    "brandEqualsOtherGeneric": [],
+    "duplicateMcqIds": [
+      "quiz-contraindications",
+      "quiz-dosing",
+      "quiz-indications",
+      "quiz-interaction",
+      "quiz-interactions",
+      "quiz-mechanism",
+      "quiz-metabolite",
+      "quiz-monitoring",
+      "quiz-onset",
+      "quiz-pain",
+      "quiz-pregnancy",
+      "quiz-sexual-dysfunction",
+      "quiz-side-effects"
+    ]
+  },
+  "relationships": {
+    "relatedDrugEntries": 709,
+    "relatedDrugWithSlug": 659,
+    "relatedDrugBrokenSlug": [],
+    "relatedDrugNameResolvableWithoutSlug": 47,
+    "relatedDrugNoRecord": [
+      "Desvenlafaxine (Pristiq)",
+      "Methylphenidate",
+      "Pregabalin / Gabapentin"
+    ],
+    "resolvedDrugPairs": 702,
+    "oneWayDrugPairs": 228,
+    "relatedConditionEntries": 472,
+    "relatedConditionWithHref": 11,
+    "distinctConditionNames": 345,
+    "conditionNames": [
+      "ADHD",
+      "ADHD (ER monotherapy or adjunct)",
+      "ADHD (historic third-line)",
+      "ADHD in substance-use populations",
+      "ADHD with comorbid anxiety",
+      "ADHD — ER monotherapy or adjunct (ages 6-17)",
+      "ADHD — ages 3 and above (USA label)",
+      "ADHD — ages 6 and above",
+      "ADHD — ages 6 and above through adulthood",
+      "Accelerating antidepressant response",
+      "Acquired, generalised hypoactive sexual desire disorder in premenopausal women",
+      "Acute agitation",
+      "Acute agitation (ICU)",
+      "Acute agitation (IM)",
+      "Acute agitation / psychotic excitement",
+      "Acute agitation associated with schizophrenia/bipolar mania (inhaled)",
+      "Acute agitation in schizophrenia (IM)",
+      "Acute bipolar depression (adjunct)",
+      "Acute dystonic reactions (adjunct to/alternative to diphenhydramine)",
+      "Acute dystonic reactions and drug-induced parkinsonism (adjunct)",
+      "Acute mania (adjunct)",
+      "Acute mania / agitation (adjunct, historic)",
+      "Acute mania / manic episodes of bipolar disorder",
+      "Acute manic / mixed episodes of bipolar I",
+      "Acute manic / mixed episodes of bipolar disorder",
+      "Acute psychosis/agitation refusing oral medication",
+      "Adjunct in neuropathic pain",
+      "Adjunctive treatment of major depression (especially with low folate / SSRI partial response)",
+      "Adolescent Depression (≥12 yrs)",
+      "Aggression / impulsivity (adjunct)",
+      "Aggression / impulsivity (off-label)",
+      "Aggression and impulsivity (off-label)",
+      "Agitation in dementia (selected cases)",
+      "Akathisia",
+      "Akathisia (partial benefit)",
+      "Alcohol dependence (craving adjunct)",
+      "Alcohol dependence — deterrence in selected patients",
+      "Alcohol dependence — reduction of consumption (as-needed)",
+      "Alcohol use disorder — reduction of relapse to heavy drinking",
+      "Alcohol withdrawal",
+      "Alcohol withdrawal (adjunct)",
+      "Alcohol withdrawal and craving (off-label)",
+      "Alcohol withdrawal syndrome",
+      "Alcohol withdrawal — mild to moderate, uncomplicated",
+      "Alcohol-withdrawal syndrome (historic)",
+      "Allergic rhinitis, urticaria, allergic reactions",
+      "Alzheimer disease",
+      "Alzheimer's disease agitation",
+      "Alzheimer's disease — mild to moderate",
+      "Alzheimer's disease — mild to severe",
+      "Alzheimer's disease — moderate to severe",
+      "Alzheimer's — mild (off-label/debated)",
+      "Anaesthesia (its first life)",
+      "Anorexia / cachexia (depression-related or cancer-related)",
+      "Antidepressant augmentation (partial response / non-response)",
+      "Antidepressant augmentation (partial response)",
+      "Antipsychotic-induced akathisia",
+      "Antipsychotic/Lithium tremor",
+      "Anxiety (adjunct, selected)",
+      "Anxiety (short-term, historic)",
+      "Anxiety and anxiety-depression states (Japan)",
+      "Anxiety and insomnia (failed/unapproved)",
+      "Anxiety and tension (short-term)",
+      "Anxiety disorders (GAD, panic, social anxiety)",
+      "Anxiety disorders (adjunct, off-label)",
+      "Anxiety disorders / alcohol withdrawal (adjunct)",
+      "Anxiety disorders / alcohol withdrawal (mild)",
+      "Anxiety disorders / short-term anxiety",
+      "Anxiety disorders / short-term anxiety relief",
+      "Anxiety in the elderly",
+      "Anxiety states (historic)",
+      "Anxiety with depression",
+      "Anxiety within depression",
+      "Anxiety-depression states (France)",
+      "Apathy and cognitive symptoms in neurological disorders",
+      "Attention deficit hyperactivity disorder (ADHD)",
+      "Attention-Deficit/Hyperactivity Disorder (adult)",
+      "Benign prostatic hyperplasia (symptomatic)",
+      "Benzodiazepine overdose (pure, known)",
+      "Binge eating / craving (off-label)",
+      "Binge eating disorder / bulimia (adjunct)",
+      "Binge-Eating Disorder",
+      "Bipolar Depression (adjunct to mood stabiliser)",
+      "Bipolar I Depression (as olanzapine-fluoxetine combination)",
+      "Bipolar I depression",
+      "Bipolar I disorder (maintenance, adjunct)",
+      "Bipolar I maintenance",
+      "Bipolar I maintenance — depressive-pole protection",
+      "Bipolar depression",
+      "Bipolar depression (acute, off-label mono/adjunct)",
+      "Bipolar disorder (adjunct, weight-protective)",
+      "Bipolar maintenance",
+      "Bipolar maintenance (adjunct)",
+      "Bipolar maintenance (off-label)",
+      "Bipolar/catalepsy (no evidence)",
+      "Body Dysmorphic Disorder",
+      "Bulimia Nervosa",
+      "Cataplexy in Narcolepsy",
+      "Cataplexy in narcolepsy",
+      "Chemotherapy-Induced Peripheral Neuropathy",
+      "Chemotherapy-induced nausea and vomiting",
+      "Childhood enuresis (≥ 6 years)",
+      "Chronic Low Back Pain",
+      "Chronic pain (adjunct)",
+      "Chronic pain (analgesic use)",
+      "Chronic weight management (BMI ≥ 30, or ≥ 27 with a comorbidity)",
+      "Chronic weight management (withdrawn)",
+      "Circadian rhythm disorders (delayed sleep phase)",
+      "Clozapine-induced sialorrhoea (rescue)",
+      "Cocaine use disorder (investigational)",
+      "Cough suppression (OTC)",
+      "Dementia (behavioural and cognitive symptoms)",
+      "Dementia with Lewy bodies",
+      "Dementia with Lewy bodies (symptomatic)",
+      "Dementia-related psychosis (adjunct/studied)",
+      "Depression",
+      "Depression / anxiety with depression (full dose)",
+      "Depression with anxiety",
+      "Depression with anxiety and insomnia (historic)",
+      "Depression with anxiety, agitation, or insomnia",
+      "Depression with anxiety-agitation",
+      "Depression with apathy/retardation (historic, low dose)",
+      "Depression with insomnia / anxiety",
+      "Depression with psychosis (adjunct, historic)",
+      "Depression with sleep disturbance / circadian disruption",
+      "Depression, including anergic/retarded",
+      "Depression, including anxious and involutional (historic)",
+      "Depression, including in the elderly (historic UK)",
+      "Depression, including psychotic depression (historic)",
+      "Depression, including with anxiety/insomnia",
+      "Depression, including with anxiety/insomnia (historic)",
+      "Diabetic Neuropathy",
+      "Diabetic Peripheral Neuropathic Pain",
+      "Diabetic Peripheral Neuropathy (neuropathic pain)",
+      "Diagnosis of benzodiazepine contribution to coma (controversial)",
+      "Drug-induced extrapyramidal symptoms",
+      "Drug-induced extrapyramidal symptoms (parkinsonism, dystonia)",
+      "Dysthymia / depression (low dose, EU)",
+      "Dystonia (including drug-induced)",
+      "Early-abstinence craving and withdrawal-prolonged symptoms",
+      "Epilepsy (focal and generalised)",
+      "Epilepsy — adjunct (focal)",
+      "Epilepsy — adjunct for focal seizures",
+      "Epilepsy — focal and generalised (broad spectrum)",
+      "Epilepsy — focal and generalised seizures",
+      "Epilepsy — focal seizures",
+      "Epilepsy — multiple seizure types",
+      "Essential tremor",
+      "Excessive daytime sleepiness in narcolepsy",
+      "Extrapyramidal reactions from antipsychotics",
+      "Fatigue augmentation (depression/medical)",
+      "Fibromyalgia",
+      "Fibromyalgia (studied)",
+      "Folate deficiency states",
+      "Generalised Anxiety Disorder",
+      "Generalised anxiety (non-psychotic) — short-term",
+      "Generalised anxiety disorder",
+      "Generalised anxiety disorder (EU approval)",
+      "Generalised anxiety disorder (short-term)",
+      "Hallucinations and delusions associated with Parkinson's disease psychosis",
+      "Hot flushes (menopause)",
+      "Hypertension",
+      "Hypertension (IR)",
+      "Hypothyroidism",
+      "Idiopathic hypersomnia (some regions)",
+      "Induction of anaesthesia",
+      "Insomnia",
+      "Insomnia (low dose, off-label)",
+      "Insomnia (off-label)",
+      "Insomnia (short-term)",
+      "Insomnia (short-term, OTC)",
+      "Insomnia (sleep maintenance — 3-6 mg)",
+      "Insomnia in substance-use populations",
+      "Insomnia — onset AND maintenance (CR form)",
+      "Insomnia — short-term (maintenance)",
+      "Insomnia — short-term (onset and maintenance)",
+      "Insomnia — sleep onset",
+      "Insomnia — sleep onset (short-term)",
+      "Insomnia — sleep onset and maintenance",
+      "Insomnia — sleep-onset difficulty (chronic use permitted)",
+      "Insomnia — sleep-onset difficulty (short-term)",
+      "Intractable hiccups",
+      "Irritability associated with autistic disorder",
+      "Irritable Bowel Syndrome",
+      "MTHFR polymorphism-associated depression",
+      "Maintenance of alcohol abstinence",
+      "Maintenance via decanoate",
+      "Major Depressive Disorder",
+      "Major Depressive Disorder (in Europe/Australia; off-label in US)",
+      "Major depression with acute suicidality (esketamine)",
+      "Major depressive disorder",
+      "Major depressive disorder (Europe/Asia)",
+      "Major depressive disorder (as dextromethorphan-bupropion combination)",
+      "Major depressive disorder (historic)",
+      "Major depressive disorder (transdermal patch)",
+      "Major depressive disorder (treatment-resistant)",
+      "Major depressive disorder (treatment-resistant/atypical presentations)",
+      "Major depressive disorder — adjunctive",
+      "Major depressive disorder — augmentation",
+      "Mania/bipolar (adjunct, weak)",
+      "Memory disorders in other conditions",
+      "Metabolic imbalances associated with mild-to-moderate Alzheimer's (dietary management)",
+      "Middle-of-the-night awakening (4+ h before wake time)",
+      "Migraine (prophylaxis)",
+      "Migraine prophylaxis",
+      "Migraine prophylaxis (off-label)",
+      "Moderate-to-severe binge eating disorder",
+      "Monosymptomatic hypochondriacal psychosis (delusional parasitosis)",
+      "Monthly injectable (both indications)",
+      "Motion sickness and nausea",
+      "Muscle spasm and spasticity",
+      "Myoclonic and absence seizures",
+      "Narcolepsy",
+      "Narcolepsy (adjunct/historic)",
+      "Narcolepsy adjunct (historic)",
+      "Narcolepsy with cataplexy",
+      "Narcolepsy — excessive daytime sleepiness",
+      "Negative symptoms / deficit states (low dose)",
+      "Negative symptoms / dysthymia (low dose)",
+      "Neonatal opioid withdrawal syndrome (maternal treatment)",
+      "Neuropathic Pain (off-label, limited evidence)",
+      "Neuropathic pain",
+      "Neuropathic pain (adjunct)",
+      "Neuropathic pain (diabetic neuropathy, postherpetic neuralgia, spinal-cord injury)",
+      "Neuropathic pain with anxiety",
+      "Nocturnal Enuresis",
+      "Non-24 in sighted individuals",
+      "Non-24-Hour Sleep-Wake Rhythm Disorder (Non-24) in blind individuals",
+      "OSA residual sleepiness (adjunct to CPAP)",
+      "Obsessive-Compulsive Disorder",
+      "Obsessive-Compulsive Disorder (OCD)",
+      "Obsessive-Compulsive Disorder (adults)",
+      "Obsessive-Compulsive Disorder (paediatric, ≥8 yrs)",
+      "Obstructive sleep apnea (adjunct, historic)",
+      "Opioid and alcohol withdrawal states",
+      "Opioid use disorder — maintenance and medically supervised withdrawal",
+      "Opioid use disorder — relapse prevention after detoxification",
+      "Osteoarthritis (chronic pain)",
+      "PTSD daytime hyperarousal (adjunct)",
+      "PTSD, borderline personality dysregulation (adjunct)",
+      "PTSD-associated nightmares and sleep disturbance",
+      "Panic Disorder",
+      "Panic disorder",
+      "Panic disorder (historical first-line)",
+      "Panic disorder (treatment-resistant)",
+      "Parkinson's disease (adjunct, historic)",
+      "Parkinson's disease dementia",
+      "Parkinson's disease — adjunct to levodopa (low-dose oral)",
+      "Performance / situational anxiety (peripheral symptoms)",
+      "Post-Traumatic Stress Disorder",
+      "Post-myocardial-infarction depression",
+      "Postherpetic Neuralgia",
+      "Postherpetic neuralgia",
+      "Pre- and post-operative sedation",
+      "Pre-anaesthetic sedation (historic)",
+      "Pre-procedural sedation / amnesia",
+      "Pre-procedural sedation and amnesia",
+      "Premature Ejaculation",
+      "Premenstrual Dysphoric Disorder",
+      "Preoperative anxiety (historic)",
+      "Procedural sedation and premedication",
+      "Prolonged parenteral antipsychotic therapy — decanoate",
+      "Pruritus (itching) — urticaria and allergic conditions",
+      "Pruritus (itching) — urticaria, atopic dermatitis",
+      "Pseudobulbar affect (as dextromethorphan-quinidine)",
+      "Psychosis and agitation",
+      "Psychosis in Parkinson's disease",
+      "Psychosomatic symptoms (anxiety-driven)",
+      "Rapid cycling bipolar disorder (thyroid augmentation)",
+      "Recurrent suicidal behaviour in schizophrenia/schizoaffective disorder",
+      "Reduction of opioid-induced tolerance/hyperalgesia (adjunct)",
+      "Reduction of suicidal behaviour",
+      "Restless legs syndrome (severe)",
+      "Reversal of benzodiazepine sedation (procedural, known-agent)",
+      "SSRI-emergent sexual dysfunction",
+      "SSRI-induced sexual dysfunction",
+      "Schizoaffective disorder",
+      "Schizophrenia",
+      "Schizophrenia (Japan)",
+      "Schizophrenia (Japan/some European)",
+      "Schizophrenia (USA)",
+      "Schizophrenia (adjunct, studied)",
+      "Schizophrenia (historical)",
+      "Schizophrenia (positive symptoms — high dose)",
+      "Schizophrenia (positive symptoms)",
+      "Schizophrenia (second-line, ECG-governed, Europe)",
+      "Schizophrenia and schizoaffective disorder (Japan)",
+      "Schizophrenia with comorbid OCD (with clozapine)",
+      "Schizophrenia — maintenance via depot",
+      "Schizophrenia — psychotic manifestations",
+      "Schizophrenia: second-line (when other antipsychotics fail or are intolerable)",
+      "Seasonal Affective Disorder",
+      "Seizure adjunct (partial seizures)",
+      "Seizure clusters / acute rescue (buccal/intranasal)",
+      "Seizure disorders: akinetic, myoclonic, absence seizures; Lennox-Gastaut",
+      "Severe Alzheimer's (patch, some regions)",
+      "Severe aggression / violence in psychosis",
+      "Severe anxiety/behavioural disturbance (historic)",
+      "Severe anxiety/tension (short-term)",
+      "Severe behaviour problems / hyperexcitability in children (second line)",
+      "Severe insomnia (where legally available)",
+      "Severe nausea and vomiting",
+      "Shift-work sleep disorder",
+      "Smith-Magenis syndrome (circadian disruption)",
+      "Smoking cessation",
+      "Smoking cessation (adjunct, historic)",
+      "Smoking cessation / irritability (adjunct)",
+      "Social Anxiety Disorder",
+      "Social anxiety disorder",
+      "Social anxiety disorder (historic efficacy)",
+      "Status epilepticus (IM in the field, IV in-hospital)",
+      "Status epilepticus (historic/second-line)",
+      "Status epilepticus — first-line",
+      "Stimulant-emergent insomnia and aggression",
+      "Stress Urinary Incontinence",
+      "Supervised disulfiram programmes",
+      "Tardive dyskinesia caused by other antipsychotics",
+      "Tics (adjunct)",
+      "Tics / Tourette's (adjunct)",
+      "Tobacco Use Disorder (smoking dependence)",
+      "Torsades de Pointes (iatrogenic risk)",
+      "Tourette's disorder — suppresses tics and vocal utterances",
+      "Tourette's disorder — tics and vocal utterances",
+      "Treatment-Resistant Depression",
+      "Treatment-resistant depression",
+      "Treatment-resistant depression (IV, off-label)",
+      "Treatment-resistant depression (MAOI step, gentler)",
+      "Treatment-resistant depression (augmentation)",
+      "Treatment-resistant depression (intranasal esketamine, approved)",
+      "Treatment-resistant depression (off-label, investigational)",
+      "Treatment-resistant depression (patch at higher doses)",
+      "Treatment-resistant depression generally",
+      "Treatment-resistant depression with fatigue/anergia",
+      "Treatment-resistant schizophrenia",
+      "Trichotillomania (Hair-Pulling)",
+      "Trigeminal neuralgia",
+      "Trigeminal neuralgia (alternative)",
+      "Unipolar depression (adjunct, treatment-resistant)",
+      "Vascular and Parkinson's disease dementia (off-label)",
+      "Vascular dementia and other dementias",
+      "Vasomotor Symptoms of Menopause",
+      "Vasomotor symptoms (hot flushes — menopause / breast-cancer survivors)",
+      "Vertigo and tinnitus (Meniere-type)",
+      "Weight management (chronic weight management with diet + exercise)",
+      "Weight-protective mood augmentation (off-label)"
+    ],
+    "distinctIndicationNames": 378
+  },
+  "courseMissingLessonClaims": {
+    "strings": 381,
+    "stringsNamingAMedicineThatHasARecord": 162,
+    "courses": 71,
+    "medicinesNamed": [
+      "acamprosate",
+      "alprazolam",
+      "amisulpride",
+      "amitriptyline",
+      "aripiprazole",
+      "armodafinil",
+      "asenapine",
+      "atomoxetine",
+      "buprenorphine",
+      "buspirone",
+      "carbamazepine",
+      "chlordiazepoxide",
+      "citalopram",
+      "clonazepam",
+      "clonidine",
+      "clozapine",
+      "diazepam",
+      "diphenhydramine",
+      "disulfiram",
+      "donepezil",
+      "doxepin",
+      "escitalopram",
+      "flibanserin",
+      "fluoxetine",
+      "fluphenazine",
+      "fluvoxamine",
+      "gabapentin",
+      "galantamine",
+      "guanfacine",
+      "haloperidol",
+      "hydroxyzine",
+      "lamotrigine",
+      "levetiracetam",
+      "lisdexamfetamine",
+      "lithium",
+      "lorazepam",
+      "lurasidone",
+      "memantine",
+      "midazolam",
+      "mirtazapine",
+      "modafinil",
+      "nalmefene",
+      "naltrexone",
+      "olanzapine",
+      "oxazepam",
+      "phenelzine",
+      "pimavanserin",
+      "pimozide",
+      "prazosin",
+      "pregabalin",
+      "propranolol",
+      "quetiapine",
+      "ramelteon",
+      "risperidone",
+      "rivastigmine",
+      "sertraline",
+      "sodium-oxybate",
+      "suvorexant",
+      "temazepam",
+      "topiramate",
+      "trazodone",
+      "trihexyphenidyl",
+      "valproate",
+      "varenicline",
+      "venlafaxine",
+      "zolpidem",
+      "zuclopenthixol"
+    ],
+    "candidates": [
+      {
+        "course": "schizophrenia",
+        "names": [
+          "clozapine",
+          "olanzapine",
+          "quetiapine",
+          "risperidone",
+          "aripiprazole",
+          "haloperidol"
+        ],
+        "text": "Antipsychotics (risperidone, olanzapine, aripiprazole, haloperidol, quetiapine, clozapine): no KYP drug lessons exist yet; requested as the highest-priority next drug-course batch for the schizophrenia journey"
+      },
+      {
+        "course": "neurotransmitters",
+        "names": [
+          "clonazepam",
+          "diazepam",
+          "lorazepam"
+        ],
+        "text": "Benzodiazepines (diazepam, lorazepam, clonazepam): no KYP lesson yet; requested for the GABA-A/allosteric pharmacology and clinical anxiety/catatonia routes"
+      },
+      {
+        "course": "schizoaffective-schizotypal",
+        "names": [
+          "amisulpride",
+          "olanzapine",
+          "quetiapine",
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "Antipsychotics (olanzapine, risperidone, aripiprazole, amisulpride, quetiapine) (the psychotic-floor medicines of this course) have no KYP drug lessons yet."
+      },
+      {
+        "course": "schizoaffective-schizotypal",
+        "names": [
+          "lithium"
+        ],
+        "text": "Lithium (the bipolar-type mood stabiliser with anti-suicide evidence) has no KYP drug lesson yet (monitoring, toxicity ladder and all)."
+      },
+      {
+        "course": "schizoaffective-schizotypal",
+        "names": [
+          "lamotrigine",
+          "valproate"
+        ],
+        "text": "Valproate and lamotrigine (the other mood-stabiliser tier) have no KYP drug lessons yet."
+      },
+      {
+        "course": "acute-transient-psychosis",
+        "names": [
+          "olanzapine",
+          "risperidone",
+          "haloperidol"
+        ],
+        "text": "Antipsychotics (olanzapine, risperidone, haloperidol) (the storm-stopping medicines of this course) have no KYP drug lessons yet."
+      },
+      {
+        "course": "acute-transient-psychosis",
+        "names": [
+          "lorazepam"
+        ],
+        "text": "Benzodiazepines (lorazepam) (the sleep-bridging medicine) has no KYP drug lesson yet."
+      },
+      {
+        "course": "delusional-disorder",
+        "names": [
+          "amisulpride",
+          "olanzapine",
+          "risperidone",
+          "aripiprazole",
+          "pimozide"
+        ],
+        "text": "Antipsychotics (risperidone, olanzapine, aripiprazole, amisulpride) and the classic pimozide (the core medicines of this course) have no KYP drug lessons yet."
+      },
+      {
+        "course": "bipolar-disorders",
+        "names": [
+          "lithium"
+        ],
+        "text": "Lithium (the gold-standard mood stabiliser with unique anti-suicide evidence) has no KYP drug lesson yet (pharmacology, levels, toxicity ladder, interactions)."
+      },
+      {
+        "course": "bipolar-disorders",
+        "names": [
+          "carbamazepine",
+          "valproate"
+        ],
+        "text": "Valproate and carbamazepine (the anti-manic antiepileptics) have no KYP drug lessons yet."
+      },
+      {
+        "course": "bipolar-disorders",
+        "names": [
+          "lamotrigine"
+        ],
+        "text": "Lamotrigine (the depressive-pole agent with the SJS titration rule) has no KYP drug lesson yet."
+      },
+      {
+        "course": "bipolar-disorders",
+        "names": [
+          "asenapine",
+          "lurasidone",
+          "olanzapine",
+          "quetiapine",
+          "risperidone"
+        ],
+        "text": "Antipsychotics with bipolar indications (quetiapine, olanzapine, risperidone, asenapine, lurasidone): no KYP drug lessons yet."
+      },
+      {
+        "course": "persistent-mood-disorders",
+        "names": [
+          "quetiapine",
+          "lamotrigine"
+        ],
+        "text": "Lamotrigine and low-dose quetiapine (the cyclothymia consequence-tier medicines) have no KYP drug lessons yet."
+      },
+      {
+        "course": "persistent-mood-disorders",
+        "names": [
+          "lithium"
+        ],
+        "text": "Lithium (reserved for converted cyclothymia with family loading) has no KYP drug lesson yet."
+      },
+      {
+        "course": "suicide-self-harm",
+        "names": [
+          "lithium"
+        ],
+        "text": "Lithium (the anti-suicide-evidence medicine in bipolar disorder) has no KYP drug lesson yet."
+      },
+      {
+        "course": "suicide-self-harm",
+        "names": [
+          "clozapine"
+        ],
+        "text": "Clozapine: the anti-suicide-evidence medicine in schizophrenia (InterSePT); has no KYP drug lesson yet."
+      },
+      {
+        "course": "acute-stress-reaction",
+        "names": [
+          "temazepam",
+          "zolpidem"
+        ],
+        "text": "Sedative-hypnotics (zolpidem, temazepam-class) (the sleep-bridge medicines of this course) have no KYP drug lessons yet."
+      },
+      {
+        "course": "ptsd",
+        "names": [
+          "prazosin"
+        ],
+        "text": "Prazosin (the nightmare-targeting α-1 blocker) has no KYP drug lesson yet."
+      },
+      {
+        "course": "depersonalization-disorder",
+        "names": [
+          "lamotrigine"
+        ],
+        "text": "Lamotrigine (the modest-tier antiepileptic tried in DPDR) has no KYP drug lesson yet."
+      },
+      {
+        "course": "recovered-memories",
+        "names": [
+          "propranolol"
+        ],
+        "text": "The propranolol memory-reconsolidation research line is adjacent but distinct: no KYP lesson exists (recorded honestly as beyond this course's scope)."
+      },
+      {
+        "course": "recovered-memories",
+        "names": [
+          "propranolol"
+        ],
+        "text": "The memory-reconsolidation pharmacology line (propranolol research) is beyond this course's clinical scope and has no KYP drug lesson: recorded honestly rather than gestured at."
+      },
+      {
+        "course": "gad",
+        "names": [
+          "sertraline",
+          "escitalopram",
+          "citalopram",
+          "venlafaxine",
+          "pregabalin",
+          "buspirone"
+        ],
+        "text": "Sertraline 100 mg ≈ ₹80–160/month; escitalopram 10 mg ≈ ₹70–150/month; venlafaxine XR 75 mg ≈ ₹200–400/month (approx 2026). Pregabalin 150–600 mg/day is an alternative with faster anxiolysis (and its own misuse considerations): no KYP lesson yet; buspirone 15–60 mg the old honest second line where substance risk looms."
+      },
+      {
+        "course": "gad",
+        "names": [
+          "pregabalin"
+        ],
+        "text": "Pregabalin (the faster-anxiolysis alternative with misuse considerations) has no KYP drug lesson yet."
+      },
+      {
+        "course": "gad",
+        "names": [
+          "buspirone"
+        ],
+        "text": "Buspirone (the dependence-free second line) has no KYP drug lesson yet."
+      },
+      {
+        "course": "gad",
+        "names": [
+          "alprazolam",
+          "clonazepam"
+        ],
+        "text": "The benzodiazepine class (alprazolam/clonazepam and the taper architecture) has no KYP drug lesson; the Benzodiazepine Misuse note carries the clinical content meanwhile."
+      },
+      {
+        "course": "social-anxiety-phobias",
+        "names": [
+          "propranolol"
+        ],
+        "text": "Propranolol has no KYP drug lesson yet (recorded content gap)."
+      },
+      {
+        "course": "social-anxiety-phobias",
+        "names": [
+          "propranolol"
+        ],
+        "text": "Propranolol (the performance-only beta-blocker) has no KYP drug lesson yet (the most-wanted gap for this course)."
+      },
+      {
+        "course": "social-anxiety-phobias",
+        "names": [
+          "phenelzine"
+        ],
+        "text": "MAOIs (phenelzine) (historically effective, logistically obsolete) have no KYP drug lesson; exam knowledge only."
+      },
+      {
+        "course": "panic-disorder",
+        "names": [
+          "alprazolam",
+          "clonazepam"
+        ],
+        "text": "The benzodiazepine class (alprazolam/clonazepam, the short-bridge medicines and their taper architecture) has no KYP drug lesson yet; the Benzodiazepine Misuse note carries the clinical content meanwhile."
+      },
+      {
+        "course": "ocd",
+        "names": [
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "Risperidone/aripiprazole have no KYP drug lessons yet (recorded content gap)."
+      },
+      {
+        "course": "ocd",
+        "names": [
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "The antipsychotic augmentation tier (risperidone/aripiprazole) has no KYP drug lessons yet: the tic-related augmentation evidence lives in this course meanwhile."
+      },
+      {
+        "course": "ocd",
+        "names": [
+          "memantine"
+        ],
+        "text": "Glutamate adjuncts (memantine, N-acetylcysteine) have no KYP lessons: research-tier status recorded."
+      },
+      {
+        "course": "impulse-control-disorders",
+        "names": [
+          "naltrexone"
+        ],
+        "text": "Naltrexone and the opioid-antagonist urge tier have no KYP lessons (the Gambling course records the same gap)."
+      },
+      {
+        "course": "gambling-disorder",
+        "names": [
+          "naltrexone"
+        ],
+        "text": "Naltrexone has no KYP drug lesson yet (recorded content gap)."
+      },
+      {
+        "course": "gambling-disorder",
+        "names": [
+          "naltrexone"
+        ],
+        "text": "Naltrexone (the best-evidence anti-gambling pharmacological tier) has no KYP drug lesson yet (the most-wanted gap for this course)."
+      },
+      {
+        "course": "anorexia-nervosa",
+        "names": [
+          "olanzapine"
+        ],
+        "text": "Olanzapine (the pragmatic weight-gain-and-rumination adjunct with the best trial tier) has no KYP drug lesson yet (the most-wanted gap for this course)."
+      },
+      {
+        "course": "bulimia-nervosa",
+        "names": [
+          "topiramate"
+        ],
+        "text": "Topiramate (the research-tier option for binge-purge frequency) has no KYP drug lesson yet (its side-and-teratogenic profile keeps it a specialist instrument)."
+      },
+      {
+        "course": "sexual-dysfunctions",
+        "names": [
+          "flibanserin"
+        ],
+        "text": "Flibanserin and bremelanotide (the premenopausal-deside approvals) have no KYP drug lessons (the honest modest-effect-size tier)."
+      },
+      {
+        "course": "personality-disorders-overview",
+        "names": [
+          "olanzapine",
+          "aripiprazole",
+          "topiramate",
+          "lithium"
+        ],
+        "text": "No drug is licensed for personality disorder as such: the honest pharmacology (SSRI-impulsivity, topiramate-anger, aripiprazole's one good trial) lives in the treatment course; topiramate, aripiprazole, olanzapine and lithium have no KYP drug lessons yet (recorded, never invented)."
+      },
+      {
+        "course": "personality-disorder-types",
+        "names": [
+          "phenelzine",
+          "olanzapine",
+          "aripiprazole",
+          "topiramate",
+          "carbamazepine",
+          "lithium"
+        ],
+        "text": "Topiramate (the best anti-aggression signal in the audit), aripiprazole (one encouraging 15 mg trial), olanzapine, lithium, carbamazepine and the MAOI phenelzine have no KYP drug lessons. The treatment course carries their evidence; recorded here, never invented."
+      },
+      {
+        "course": "personality-disorder-treatment",
+        "names": [
+          "phenelzine",
+          "olanzapine",
+          "aripiprazole",
+          "topiramate",
+          "carbamazepine",
+          "lithium",
+          "clonazepam"
+        ],
+        "text": "Topiramate (the most impressive anti-aggression result in the audit, needs replication), aripiprazole (one encouraging 15 mg/day trial), olanzapine (three trials, no core-symptom benefit), lithium (unsatisfactory anti-aggression evidence), carbamazepine (impulsivity), clonazepam and the MAOI phenelzine have no KYP drug lessons. Their evidence is taught here, the routes never invented."
+      },
+      {
+        "course": "sleep-basics",
+        "names": [
+          "armodafinil",
+          "modafinil",
+          "sodium-oxybate"
+        ],
+        "text": "The wake-promoting tier (modafinil, armodafinil, methylphenidate) and sodium oxybate have no KYP lessons; their evidence lives in the Hypersomnia course."
+      },
+      {
+        "course": "insomnia",
+        "names": [
+          "amitriptyline",
+          "doxepin"
+        ],
+        "text": "The low-dose tricyclic pharmacology (histamine blockade at doses far below antidepressant range) is the class mechanism doxepin 3–6 mg carries the specific evidence for: amitriptyline's lesson teaches the mechanism and the caution tier (anticholinergic load, elder fall-risk) the Indian OTC-market patient needs explained; doxepin itself has no KYP lesson (recorded in gaps)."
+      },
+      {
+        "course": "insomnia",
+        "names": [
+          "trazodone",
+          "doxepin",
+          "diphenhydramine",
+          "alprazolam",
+          "clonazepam",
+          "suvorexant",
+          "ramelteon",
+          "zolpidem"
+        ],
+        "text": "Zolpidem and the Z-drug class, ramelteon, doxepin (the specific 3–6 mg formulation), the orexin antagonists (suvorexant, lemborexant, daridorexant), trazodone, melatonin, diphenhydramine and the benzodiazepines (alprazolam, clonazepam) have no KYP drug lessons. Their evidence is taught here, the routes never invented."
+      },
+      {
+        "course": "hypersomnia",
+        "names": [
+          "armodafinil",
+          "modafinil"
+        ],
+        "text": "Modafinil, armodafinil and the methylphenidate/amphetamine wake-promoting tier have no KYP drug lessons. Their evidence is taught here, the routes never invented."
+      },
+      {
+        "course": "hypersomnia",
+        "names": [
+          "sodium-oxybate"
+        ],
+        "text": "Sodium oxybate: the night-architecture medicine for narcolepsy (highly regulated, specialist-only); has no KYP lesson."
+      },
+      {
+        "course": "hypersomnia",
+        "names": [
+          "lithium"
+        ],
+        "text": "Lithium (the Kleine-Levin case-series tier) has no KYP lesson: recorded, never invented."
+      },
+      {
+        "course": "parasomnias",
+        "names": [
+          "clonazepam"
+        ],
+        "text": "The medication tier is the last resort after safety engineering and trigger removal: time-limited, specialist-decided, reviewed; clonazepam itself has no KYP lesson (recorded in gaps)."
+      },
+      {
+        "course": "parasomnias",
+        "names": [
+          "clonazepam"
+        ],
+        "text": "Clonazepam (the traditional RBD agent and the NREM-tier tradition) has no KYP lesson (the dependence conversation owed when prescribed is taught here); melatonin itself has no lesson beyond the Insomnia course's chronobiotic tier."
+      },
+      {
+        "course": "delirium",
+        "names": [
+          "haloperidol"
+        ],
+        "text": "Haloperidol: the classic delirium sedation drug (0.25–0.5 mg oral, max ~2–3 mg/day elderly): has no KYP drug lesson; its evidence is taught here, the route never invented."
+      },
+      {
+        "course": "delirium",
+        "names": [
+          "olanzapine",
+          "quetiapine",
+          "risperidone"
+        ],
+        "text": "Olanzapine, risperidone and quetiapine (the alternative antipsychotic tier, quetiapine preferred where Lewy body is suspected) have no KYP lessons."
+      },
+      {
+        "course": "delirium",
+        "names": [
+          "lorazepam"
+        ],
+        "text": "Lorazepam and the withdrawal-tier benzodiazepines (the one setting where they treat rather than worsen) have no KYP lessons."
+      },
+      {
+        "course": "alzheimers-dementia",
+        "names": [
+          "donepezil",
+          "galantamine",
+          "rivastigmine"
+        ],
+        "text": "Donepezil, rivastigmine and galantamine (the cholinesterase-inhibitor tier that IS the symptomatic pharmacology) have no KYP drug lessons; their doses and monitoring are taught here, the routes never invented."
+      },
+      {
+        "course": "alzheimers-dementia",
+        "names": [
+          "memantine"
+        ],
+        "text": "Memantine (the NMDA-antagonist add-on for moderate–severe disease) has no KYP lesson."
+      },
+      {
+        "course": "alzheimers-dementia",
+        "names": [
+          "quetiapine",
+          "risperidone"
+        ],
+        "text": "Low-dose quetiapine and risperidone for BPSD (the short-term, smallest-dose, fixed-review-date tier) have no KYP lessons."
+      },
+      {
+        "course": "frontotemporal-dementia",
+        "names": [
+          "trazodone"
+        ],
+        "text": "Trazodone (the recognised second line for irritability and agitation in bvFTD) has no KYP drug lesson. Its evidence is taught here, the route never invented."
+      },
+      {
+        "course": "frontotemporal-dementia",
+        "names": [
+          "quetiapine"
+        ],
+        "text": "Low-dose quetiapine for dangerous agitation (the fixed-review-date tier) has no KYP lesson."
+      },
+      {
+        "course": "prion-disease",
+        "names": [
+          "levetiracetam",
+          "valproate",
+          "clonazepam"
+        ],
+        "text": "Clonazepam, valproate and levetiracetam (the myoclonus-comfort tier) have no KYP drug lessons. Their symptomatic use is taught here, the routes never invented."
+      },
+      {
+        "course": "lewy-body-dementia",
+        "names": [
+          "donepezil",
+          "galantamine",
+          "rivastigmine"
+        ],
+        "text": "Rivastigmine, donepezil and galantamine (the cholinesterase-inhibitor tier with its BEST evidence in this specific dementia) have no KYP drug lessons; the dosing and monitoring are taught here, the routes never invented."
+      },
+      {
+        "course": "lewy-body-dementia",
+        "names": [
+          "memantine"
+        ],
+        "text": "Memantine (the modest add-on) has no KYP lesson."
+      },
+      {
+        "course": "lewy-body-dementia",
+        "names": [
+          "clozapine",
+          "quetiapine"
+        ],
+        "text": "Quetiapine (the pragmatic tiny-dose default for dangerous hallucinations) and clozapine (the best-evidence, blood-monitoring, tertiary-only option) have no KYP lessons."
+      },
+      {
+        "course": "lewy-body-dementia",
+        "names": [
+          "clonazepam"
+        ],
+        "text": "Melatonin and clonazepam (the REM sleep behaviour disorder tier) have no KYP lessons: the bed-protection architecture lives in this course."
+      },
+      {
+        "course": "parkinsons-dementia",
+        "names": [
+          "donepezil",
+          "rivastigmine"
+        ],
+        "text": "Rivastigmine and donepezil (the cholinesterase-inhibitor tier with its PDD-specific trial evidence) have no KYP drug lessons; the dosing logic is taught here, the routes never invented."
+      },
+      {
+        "course": "parkinsons-dementia",
+        "names": [
+          "trihexyphenidyl"
+        ],
+        "text": "Levodopa and the anti-Parkinson stack (pramipexole, ropinirole, amantadine, trihexyphenidyl) have no KYP lessons. The drug-list surgery they demand is taught in this course."
+      },
+      {
+        "course": "parkinsons-dementia",
+        "names": [
+          "clozapine",
+          "pimavanserin",
+          "quetiapine"
+        ],
+        "text": "Quetiapine, clozapine (the Parkinson's-specific psychosis tier with its paradoxical tremor benefit) and pimavanserin (name-recognition only, not marketed in India) have no KYP lessons."
+      },
+      {
+        "course": "parkinsons-dementia",
+        "names": [
+          "memantine"
+        ],
+        "text": "Memantine (the modest add-on) has no KYP lesson."
+      },
+      {
+        "course": "huntingtons-neuropsychiatry",
+        "names": [
+          "olanzapine",
+          "quetiapine",
+          "risperidone"
+        ],
+        "text": "The antipsychotic tier (olanzapine, risperidone low-dose, quetiapine) (the trade-not-treatment option for psychosis, dangerous impulsivity or severe chorea) has no KYP lessons."
+      },
+      {
+        "course": "huntingtons-neuropsychiatry",
+        "names": [
+          "valproate"
+        ],
+        "text": "Valproate-type anticonvulsant mood stabilisers (the persisting-instability tier, with pregnancy counselling) have no KYP lessons."
+      },
+      {
+        "course": "vascular-dementia",
+        "names": [
+          "donepezil",
+          "memantine"
+        ],
+        "text": "Donepezil and memantine (the modest cognition tier with vascular-cognitive-impairment trials) have no KYP drug lessons; the honest expectation-setting is taught here, the routes never invented."
+      },
+      {
+        "course": "tbi-neuropsychiatry",
+        "names": [
+          "valproate"
+        ],
+        "text": "Valproate and the mood-stabiliser tier for explosive anger have no KYP lessons. The one-drug-two-jobs logic (epilepsy plus irritability) is taught in this course."
+      },
+      {
+        "course": "tbi-neuropsychiatry",
+        "names": [
+          "quetiapine"
+        ],
+        "text": "Quetiapine and the antipsychotic tier for dangerous disinhibition have no KYP lessons. The small-dose-fixed-review caution is taught here."
+      },
+      {
+        "course": "alcohol-related-dementia",
+        "names": [
+          "acamprosate",
+          "disulfiram",
+          "naltrexone"
+        ],
+        "text": "The relapse-prevention tier (naltrexone, acamprosate, and disulfiram's documented poor fit in established dementia) has no KYP drug lessons; the abstinence architecture is taught here."
+      },
+      {
+        "course": "dementia-management",
+        "names": [
+          "memantine"
+        ],
+        "text": "The cholinesterase-inhibitor and memantine tier has no KYP drug lessons: the subtype-specific dosing, monitoring and honest-expectation logic lives in the disease courses (Alzheimer's, DLB, PDD); this umbrella teaches only when NOT to reach for it."
+      },
+      {
+        "course": "memory-rehabilitation",
+        "names": [
+          "donepezil",
+          "memantine"
+        ],
+        "text": "No pharmacology is this course's territory: the cognitive-enhancer tier (donepezil, memantine) has no KYP drug lessons and belongs to the disease courses. The prescription pad for this course is a diagram, not a tablet."
+      },
+      {
+        "course": "substance-use-overview",
+        "names": [
+          "naltrexone"
+        ],
+        "text": "Naltrexone (the antagonist that blocks opioid liking) has no KYP lesson; taught by name in management, dosing owned by the Alcohol and Opioid courses."
+      },
+      {
+        "course": "substance-use-overview",
+        "names": [
+          "acamprosate",
+          "buprenorphine",
+          "disulfiram",
+          "naltrexone",
+          "varenicline"
+        ],
+        "text": "The maintenance pharmacotherapy tier (naltrexone, acamprosate, buprenorphine, methadone, varenicline/NRT, disulfiram) has no KYP drug lessons; the agonist/antagonist/aversive logic is taught here, the agents and their dosing belong to the drug-specific courses (Alcohol Use Disorders, Opioid Use Disorders, Nicotine Dependence). No KYP drug route is linked; routes never invented."
+      },
+      {
+        "course": "substance-use-overview",
+        "names": [
+          "buprenorphine"
+        ],
+        "text": "The withdrawal-management tier (the alcohol benzodiazepine ladders with hydration/nutrition/thiamine, the buprenorphine-assisted opioid protocols) has no KYP lessons: the universal safety rules are taught here, the substance-specific protocols referenced to their own courses."
+      },
+      {
+        "course": "alcohol-use-disorders",
+        "names": [
+          "chlordiazepoxide",
+          "diazepam",
+          "lorazepam"
+        ],
+        "text": "The benzodiazepine withdrawal ladder's logic (chlordiazepoxide, diazepam; lorazepam in liver impairment): no KYP lessons; the protocol is taught in this course."
+      },
+      {
+        "course": "alcohol-use-disorders",
+        "names": [
+          "mirtazapine",
+          "acamprosate",
+          "disulfiram",
+          "naltrexone"
+        ],
+        "text": "Symptom-targeted comorbidity care only: mirtazapine treats the depression rider that would otherwise write the relapse nights. It does nothing to the alcohol use disorder itself, whose evidence-based pharmacotherapy is naltrexone, acamprosate or supervised disulfiram (all taught in this course; no KYP lessons)."
+      },
+      {
+        "course": "alcohol-use-disorders",
+        "names": [
+          "acamprosate",
+          "disulfiram",
+          "naltrexone"
+        ],
+        "text": "The three relapse-prevention medicines (naltrexone, acamprosate, disulfiram) the best-evidenced pharmacotherapy in substance psychiatry, have no KYP drug lessons; they are taught in full here (doses, contraindications, India costs), the route never invented."
+      },
+      {
+        "course": "alcohol-use-disorders",
+        "names": [
+          "chlordiazepoxide",
+          "diazepam",
+          "lorazepam"
+        ],
+        "text": "The withdrawal-ladder benzodiazepines (chlordiazepoxide, diazepam and liver-impairment lorazepam) have no KYP drug lessons; the symptom-triggered protocol is taught in this course."
+      },
+      {
+        "course": "alcohol-use-disorders",
+        "names": [
+          "topiramate",
+          "nalmefene"
+        ],
+        "text": "The newer tier (nalmefene, topiramate, baclofen) has no KYP lessons; name-awareness for vivas taught here, nothing more."
+      },
+      {
+        "course": "opioid-use-disorders",
+        "names": [
+          "clonidine"
+        ],
+        "text": "Clonidine/lofexidine: no KYP lesson; the symptomatic detoxification tier taught in this course's management section."
+      },
+      {
+        "course": "opioid-use-disorders",
+        "names": [
+          "buprenorphine"
+        ],
+        "text": "Buprenorphine (and the buprenorphine-naloxone combination) (the maintenance backbone itself) has no KYP drug lesson; the partial-agonist pharmacology, the induction rules and the maintenance logic are taught in full in this course, the route never invented."
+      },
+      {
+        "course": "opioid-use-disorders",
+        "names": [
+          "naltrexone"
+        ],
+        "text": "Naltrexone (the antagonist tier with its 7–10 day timing rules and family-anchor niche) has no KYP drug lesson; taught here."
+      },
+      {
+        "course": "opioid-use-disorders",
+        "names": [
+          "clonidine"
+        ],
+        "text": "The symptomatic detoxification tier (clonidine/lofexidine with the blood-pressure caution, the anti-diarrhoeal and antiemetic cover) has no KYP lessons; the 5–10 day short-acting protocol is taught in this course's management section."
+      },
+      {
+        "course": "stimulant-use-disorders",
+        "names": [
+          "mirtazapine",
+          "topiramate",
+          "disulfiram",
+          "naltrexone"
+        ],
+        "text": "No approved maintenance medicine exists for stimulant use disorder and none of KYP's 12 drug lessons is first-line for it: the modest-signal trial tier (substitute-stimulant strategies, disulfiram and topiramate-class for cocaine, naltrexone-combination signals for amphetamine-methamphetamine co-use, mirtazapine-type for methamphetamine in some trials) is taught here by name as trial-tier: 'modest, not established'; no KYP drug lessons linked; routes never invented."
+      },
+      {
+        "course": "stimulant-use-disorders",
+        "names": [
+          "lorazepam"
+        ],
+        "text": "The emergency benzodiazepine tier (lorazepam first-line for agitation with cardiac monitoring) has no KYP lessons; the Room–Benzos–Cool–Watch QT order is taught here, routes never invented."
+      },
+      {
+        "course": "stimulant-use-disorders",
+        "names": [
+          "olanzapine",
+          "haloperidol"
+        ],
+        "text": "The emergency antipsychotic tier (haloperidol/olanzapine-class, only where benzodiazepines are insufficient, under QT watch) has no KYP lessons dedicated to this brief-use role; the Schizophrenia course owns the long-term tier."
+      },
+      {
+        "course": "hallucinogen-use-disorders",
+        "names": [
+          "lorazepam",
+          "midazolam"
+        ],
+        "text": "The benzodiazepine tier (lorazepam, midazolam, the bad-trip panic storm and the PCP calming mainstay) has no KYP drug lessons; the crisis algorithm is taught here, the route never invented."
+      },
+      {
+        "course": "hallucinogen-use-disorders",
+        "names": [
+          "lamotrigine"
+        ],
+        "text": "Lamotrigine (the most-discussed medication rung of the HPPD ladder) has no KYP drug lesson; its low-evidence, case-series status is taught honestly in the management section."
+      },
+      {
+        "course": "hallucinogen-use-disorders",
+        "names": [
+          "clonazepam"
+        ],
+        "text": "The clonazepam-adjacent HPPD practice (benzodiazepine short-courses for persisting perceptual distress) has no KYP lesson; recorded here as part of the honest low-evidence zone."
+      },
+      {
+        "course": "hallucinogen-use-disorders",
+        "names": [
+          "haloperidol"
+        ],
+        "text": "The antipsychotic-caution tier (haloperidol-class, reserved for genuine psychosis, post-benzo agitation or the PCP/NBOMe blur) has no KYP drug lessons; the caution itself is the teaching point."
+      },
+      {
+        "course": "benzodiazepine-misuse",
+        "names": [
+          "propranolol"
+        ],
+        "text": "Propranolol-class adjuncts for symptom cover: no KYP lesson; taught in the Cover step, route never invented."
+      },
+      {
+        "course": "benzodiazepine-misuse",
+        "names": [
+          "diazepam"
+        ],
+        "text": "Diazepam (the conversion agent and the taper's backbone) has no KYP drug lesson; the equivalence arithmetic and the written chart are taught in this course, the route never invented."
+      },
+      {
+        "course": "benzodiazepine-misuse",
+        "names": [
+          "carbamazepine",
+          "propranolol"
+        ],
+        "text": "The adjunct cover tier (carbamazepine, propranolol) has no KYP lessons; the seizure-cover and symptom-relief discipline is taught here in the Cover step."
+      },
+      {
+        "course": "benzodiazepine-misuse",
+        "names": [
+          "zolpidem"
+        ],
+        "text": "The Z-drugs (zolpidem-class) (the dependence-with-amnesia signature and the stop-signal rule) have no KYP lessons; taught here in full."
+      },
+      {
+        "course": "benzodiazepine-misuse",
+        "names": [
+          "alprazolam",
+          "clonazepam",
+          "lorazepam"
+        ],
+        "text": "The benzodiazepine class itself (alprazolam, lorazepam, clonazepam) has no KYP drug lessons: the class is the subject of this course, not a linked route; recorded so no gap is mistaken for silence."
+      },
+      {
+        "course": "cannabis-mental-health",
+        "names": [
+          "gabapentin"
+        ],
+        "text": "The gabapentin-type agent tier (trial signals modest or negative) has no KYP drug lessons; recorded here as part of the honest no-pharmacotherapy table."
+      },
+      {
+        "course": "nicotine-dependence",
+        "names": [
+          "varenicline"
+        ],
+        "text": "Varenicline: the partial α4β2 agonist that calms craving and blocks lapse-reward; the strongest single agent; no KYP lesson, taught in full in this course."
+      },
+      {
+        "course": "nicotine-dependence",
+        "names": [
+          "varenicline"
+        ],
+        "text": "Varenicline (the strongest single agent and the exam's mechanism favourite) has no KYP drug lesson; the partial α4β2 agonist pharmacology, the pre-quit-date start and the EAGLES-era safety honesty are taught here."
+      },
+      {
+        "course": "elderly-delirium",
+        "names": [
+          "haloperidol"
+        ],
+        "text": "Haloperidol has no KYP drug lesson; the 0.5–2 mg geriatric rules are taught in this course's management tier."
+      },
+      {
+        "course": "elderly-delirium",
+        "names": [
+          "haloperidol"
+        ],
+        "text": "Haloperidol: the geriatric behavioural tier (0.5–2 mg, up-to-24-hour prescriptions, 3–5-day taper): has no KYP drug lesson; the dosing rules are taught in this course, the route never invented."
+      },
+      {
+        "course": "elderly-delirium",
+        "names": [
+          "alprazolam",
+          "diazepam",
+          "lorazepam"
+        ],
+        "text": "The benzodiazepine alternative for neuroleptic intolerance (diazepam, lorazepam, alprazolam) has no KYP drug lesson: the misuse perspective lives in the Benzodiazepine Misuse course; the acute-delirium use is taught here."
+      },
+      {
+        "course": "mci",
+        "names": [
+          "donepezil"
+        ],
+        "text": "The cholinesterase-inhibitor tier (donepezil and cousins) has no KYP drug lessons, and the honest position is firmer still: the MCI trials do not support routine use; taught here as the exam-classic refusal, never a route."
+      },
+      {
+        "course": "mci",
+        "names": [
+          "memantine"
+        ],
+        "text": "Memantine shares the tier and the verdict: no KYP lesson, no MCI indication; documented so no route implies otherwise."
+      },
+      {
+        "course": "elderly-substance-use",
+        "names": [
+          "acamprosate",
+          "disulfiram",
+          "naltrexone"
+        ],
+        "text": "Of the FDA-approved agents (disulfiram, acamprosate, naltrexone), disulfiram is best avoided in older people (limited efficacy, a worse side-effect profile); naltrexone and acamprosate are the suitable pair: no KYP drug lessons exist for either; both are taught here and the route is never invented."
+      },
+      {
+        "course": "elderly-substance-use",
+        "names": [
+          "acamprosate",
+          "naltrexone"
+        ],
+        "text": "Naltrexone and acamprosate (the geriatric-suitable relapse-prevention tier) have no KYP drug lessons; both are taught here in full, the route never invented."
+      },
+      {
+        "course": "elderly-substance-use",
+        "names": [
+          "chlordiazepoxide",
+          "lorazepam"
+        ],
+        "text": "The benzodiazepine class itself (lorazepam, chlordiazepoxide, the taper pharmacology) has no KYP drug lessons; the geriatric withdrawal logic is taught here and the general dependence science referenced to the Benzodiazepine Misuse course."
+      },
+      {
+        "course": "late-life-psychosis",
+        "names": [
+          "olanzapine",
+          "quetiapine",
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "The antipsychotic tier that targets it (risperidone, olanzapine, aripiprazole, quetiapine) has no KYP drug lessons. The geriatric dose law is taught in this course."
+      },
+      {
+        "course": "late-life-psychosis",
+        "names": [
+          "olanzapine",
+          "quetiapine",
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "The antipsychotic tier (risperidone, olanzapine, aripiprazole, quetiapine at geriatric fraction-doses, and the depot strategies) has no KYP drug lessons; the dose law, the lethality-ordered cautions and the choice logic are taught in this course: the Schizophrenia course's honest-gap precedent, the route never invented."
+      },
+      {
+        "course": "late-life-psychosis",
+        "names": [
+          "pimavanserin",
+          "rivastigmine"
+        ],
+        "text": "The dementia-psychosis pharmacology (rivastigmine's place in Lewy body, pimavanserin-tier thinking in Parkinson's disease psychosis) has no KYP drug lessons; it is referenced to the Dementia with Lewy Bodies and Dementia in Parkinson's courses rather than duplicated here."
+      },
+      {
+        "course": "elderly-mood",
+        "names": [
+          "quetiapine",
+          "aripiprazole"
+        ],
+        "text": "The antipsychotic tier: aripiprazole at low dose for vascular-depression augmentation, and the geriatric-dose mania scaffold (quetiapine 12.5–25 mg titrated): has no KYP drug lessons; the dose law and the metabolic-mortality cautions are taught here and referenced to the Late-Life Psychosis course, the route never invented."
+      },
+      {
+        "course": "elderly-mood",
+        "names": [
+          "lithium"
+        ],
+        "text": "Lithium's geriatric pharmacology (the 150–300 mg start, the 0.4–0.7 level band, the NSAID and ACE-inhibitor interactions that raise levels, the thirst-urination-confusion triad) has no KYP lesson; the narrow-margin rules are taught within this course."
+      },
+      {
+        "course": "elderly-mood",
+        "names": [
+          "lamotrigine",
+          "valproate"
+        ],
+        "text": "Valproate's elder-niches and lamotrigine (with the elderly rash-window caution) have no KYP drug lessons; their geriatric positioning is taught here in the late-onset-mania management tier."
+      },
+      {
+        "course": "elderly-anxiety-ocd",
+        "names": [
+          "oxazepam"
+        ],
+        "text": "No KYP benzodiazepine lesson: the misuse perspective and the taper discipline live in the Benzodiazepine Misuse course; the oxazepam no-active-metabolites logic taught here."
+      },
+      {
+        "course": "elderly-anxiety-ocd",
+        "names": [
+          "oxazepam"
+        ],
+        "text": "Oxazepam: the benzodiazepine of least harm in the elderly (short half-life, no active metabolites); has no KYP drug lesson; the reluctant, short-course benzodiazepine logic is taught here and cross-referenced to Benzodiazepine Misuse. The Borrowed Calm, where the tolerance, dependence and taper disciplines live."
+      },
+      {
+        "course": "elderly-anxiety-ocd",
+        "names": [
+          "buspirone"
+        ],
+        "text": "Buspirone (well tolerated, ~2 weeks to effect, for severe chronic generalised anxiety and dependence-risk patients) has no KYP drug lesson; the slow-start caveat is taught here, the route never invented."
+      },
+      {
+        "course": "elderly-anxiety-ocd",
+        "names": [
+          "haloperidol",
+          "zuclopenthixol",
+          "hydroxyzine"
+        ],
+        "text": "Hydroxyzine (the sedative antihistamine alternative) and the short low-dose neuroleptic courses (haloperidol, zuclopenthixol) for benzodiazepine-intolerant patients have no KYP lessons; their limited roles are taught here."
+      },
+      {
+        "course": "intellectual-disability-overview",
+        "names": [
+          "valproate"
+        ],
+        "text": "The treatable-cause tier: thyroid replacement for congenital hypothyroidism, the PKU diet, valproate's pregnancy-prevention ledger (the neural-tube-plus-neurodevelopmental account held in the live Bipolar Disorders course); has no KYP drug lessons; the prevention logic is taught in this course's aetiology section."
+      },
+      {
+        "course": "id-syndromes",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "The ADHD rider's stimulant and atomoxetine tier carries full treatment legitimacy in these syndromes: no KYP drug lessons exist for it; the honest position is taught here and recorded in contentGaps."
+      },
+      {
+        "course": "id-syndromes",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "The ADHD-rider tier (stimulants and atomoxetine, full treatment legitimacy in fragile X and 22q11) has no KYP drug lessons; the legitimacy and the monitoring discipline are taught here."
+      },
+      {
+        "course": "id-dual-diagnosis",
+        "names": [
+          "olanzapine",
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "The antipsychotic tier (risperidone, aripiprazole, olanzapine at the lowest effective doses) has no KYP drug lessons. The caution discipline is taught here, the route never invented."
+      },
+      {
+        "course": "id-dual-diagnosis",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "The stimulant and atomoxetine tiers have no KYP drug lessons; the full treatment legitimacy is taught here."
+      },
+      {
+        "course": "id-dual-diagnosis",
+        "names": [
+          "olanzapine",
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "The antipsychotic tier (risperidone, aripiprazole, olanzapine, the lowest-effective-dose tiers with the doubled metabolic and EPMS vigilance) has no KYP drug lessons; the class-level caution discipline and the akathisia trap are taught here. The route is never invented."
+      },
+      {
+        "course": "id-dual-diagnosis",
+        "names": [
+          "levetiracetam",
+          "valproate",
+          "atomoxetine"
+        ],
+        "text": "The ADHD tier (the stimulants and atomoxetine, the full treatment legitimacy in ID) and the antiepileptic-behaviour interface (levetiracetam's irritability, phenobarbital's fog, valproate's weight) have no KYP drug lessons; taught here at class level."
+      },
+      {
+        "course": "id-treatment-services",
+        "names": [
+          "clozapine",
+          "risperidone",
+          "fluphenazine"
+        ],
+        "text": "Risperidone, fluphenazine and clozapine have no KYP drug lessons. The neuroleptic audit is taught here, the route never invented."
+      },
+      {
+        "course": "id-treatment-services",
+        "names": [
+          "naltrexone"
+        ],
+        "text": "Naltrexone has no KYP lesson; the U-curve is taught in this course's pharmacology audit."
+      },
+      {
+        "course": "id-treatment-services",
+        "names": [
+          "propranolol"
+        ],
+        "text": "Propranolol has no KYP lesson; the panic-aggression tier is taught here."
+      },
+      {
+        "course": "id-treatment-services",
+        "names": [
+          "clozapine",
+          "risperidone",
+          "fluphenazine"
+        ],
+        "text": "The neuroleptic tier of the ID drug audit (risperidone (RCT evidence for behavioural disturbance, metabolic-syndrome caution), fluphenazine and clozapine) has no KYP drug lessons; the audit is taught here, the route never invented."
+      },
+      {
+        "course": "id-treatment-services",
+        "names": [
+          "lithium"
+        ],
+        "text": "Lithium (effective for aggressive outbursts, particularly with irritability and explosiveness) and the mood-stabiliser tier for episodic dyscontrol have no KYP lessons; taught here, never routed."
+      },
+      {
+        "course": "id-treatment-services",
+        "names": [
+          "naltrexone"
+        ],
+        "text": "Naltrexone: the dosage U-curve's owner (5–20 mg for autism, 100–200 mg for self-injury); has no KYP lesson; taught here."
+      },
+      {
+        "course": "id-treatment-services",
+        "names": [
+          "propranolol"
+        ],
+        "text": "Propranolol (50–960 mg/day for panic-driven aggression) and the antilibidinal-agent tier have no KYP lessons; taught here."
+      },
+      {
+        "course": "psychiatry-offending",
+        "names": [
+          "buprenorphine"
+        ],
+        "text": "Opioid-agonist maintenance (buprenorphine, methadone) (the treatability engine behind the conviction reductions) has no KYP drug lesson here; the Opioid Use Disorders course holds it."
+      },
+      {
+        "course": "psychiatry-offending",
+        "names": [
+          "buprenorphine"
+        ],
+        "text": "Opioid-agonist maintenance (buprenorphine, methadone) (the treatability engine behind the NTORS conviction reductions and case 2's court-report recommendation) has no KYP drug lesson; the Opioid Use Disorders course teaches it and this course points to it, never duplicates."
+      },
+      {
+        "course": "psychiatry-offending",
+        "names": [
+          "acamprosate",
+          "disulfiram",
+          "naltrexone"
+        ],
+        "text": "The alcohol relapse-prevention tier (naltrexone, acamprosate, disulfiram) behind 'treat the substance misuse' as the risk-management move has no KYP lessons here; the Alcohol Use Disorders course holds the tier."
+      },
+      {
+        "course": "homicide-infanticide",
+        "names": [
+          "risperidone"
+        ],
+        "text": "The antipsychotic maintenance that keeps the rare schizophrenia-perpetrated homicide rarer has no KYP drug lesson (the note names risperidone only incidentally, in its first case): the psychosis-treatment tier belongs to the Schizophrenia course; taught here as prevention, route never invented."
+      },
+      {
+        "course": "child-neuropsychiatry",
+        "names": [
+          "carbamazepine",
+          "valproate"
+        ],
+        "text": "The antiepileptic tier (carbamazepine, valproate and the rest) has no KYP drug lessons; seizure control as behavioural control is taught here, the dosing route never invented."
+      },
+      {
+        "course": "autism",
+        "names": [
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "Risperidone and aripiprazole for severe irritability/aggression in autism: no KYP drug lessons; taught here, route never invented."
+      },
+      {
+        "course": "autism",
+        "names": [
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "The irritability tier (risperidone and aripiprazole, the only two drugs with solid evidence in this condition (weight, sedation, prolactin monitoring)) has no KYP drug lessons; the tier is taught here, route never invented."
+      },
+      {
+        "course": "autism",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "The ADHD rider's pharmacology (methylphenidate/atomoxetine, titrated carefully, atomoxetine often better tolerated) has no KYP lessons here; the stimulant rules belong to the ADHD course and are referenced, not duplicated."
+      },
+      {
+        "course": "adhd",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "Atomoxetine: NET-selective non-stimulant; no KYP drug lesson; the diversion-shaped alternative taught here."
+      },
+      {
+        "course": "adhd",
+        "names": [
+          "lisdexamfetamine"
+        ],
+        "text": "The stimulant tier (methylphenidate and lisdexamfetamine, some of the largest short-term effect sizes in child mental health and the workhorse of school-age treatment) has no KYP drug lessons; the mechanism, dosing, monitoring and Schedule X discipline are taught here, the route never invented."
+      },
+      {
+        "course": "adhd",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "Atomoxetine (the non-stimulant tier whose whole logic (slower onset, no abuse potential, the diversion-shaped choice) is exam-critical) has no KYP lesson; taught here in full."
+      },
+      {
+        "course": "adhd",
+        "names": [
+          "clonidine",
+          "guanfacine"
+        ],
+        "text": "The alpha-2-agonist adjuncts (clonidine for the sleep and tics riders; guanfacine, limited Indian availability) have no KYP lessons; the adjunct tier is documented here as absence, not as a link."
+      },
+      {
+        "course": "conduct-disorder",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "The stimulant/atomoxetine treatment of comorbid ADHD: the best-evidenced pharmacological route to less aggression; no KYP drug lessons yet, the route taught here."
+      },
+      {
+        "course": "conduct-disorder",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "Stimulants and atomoxetine (the ADHD-ignition tier and the strongest pharmacological route to reducing aggression in conduct problems) have no KYP drug lessons; the treating-the-driver principle is taught here, the route never invented."
+      },
+      {
+        "course": "conduct-disorder",
+        "names": [
+          "risperidone"
+        ],
+        "text": "Risperidone's short-term role in severe explosive dysregulation (lowest dose, defined review, weight and endocrine monitoring, never the boarding-school discipline tool) has no KYP lesson and no drugLinks entry; the route is taught here honestly, never invented."
+      },
+      {
+        "course": "child-anxiety",
+        "names": [
+          "sertraline",
+          "fluoxetine",
+          "fluvoxamine"
+        ],
+        "text": "The child SSRI tier: sertraline and fluoxetine (the best-paediatric-evidence members of the moderate-severe tier, with the 4–6-week lag and the suicidality-class-warning conversation) and fluvoxamine (the RUPP separation-anxiety trial history); has no child-dosing KYP lessons; the adult pharmacology lives in the adult anxiety courses (Panic Disorder & Agoraphobia; Social Anxiety Disorder & Specific Phobias; Generalized Anxiety Disorder (GAD)) and is cross-referenced, never linked as if it were the child route; the tier is taught here, route never invented."
+      },
+      {
+        "course": "child-anxiety",
+        "names": [
+          "alprazolam"
+        ],
+        "text": "Benzodiazepines (the documented no-role in child anxiety (dependence and paradoxical disinhibition) and the alprazolam-for-exams culture this course teaches clinicians to refuse) are recorded as a refusal, not a route; no KYP drug lesson is assigned a child-anxiety role."
+      },
+      {
+        "course": "paediatric-mood",
+        "names": [
+          "lithium"
+        ],
+        "text": "The juvenile-bipolar pharmacology tier: lithium (the adolescent evidence base including the anti-suicidal signal) has no KYP drug lesson; taught here with the route never invented, the fuller pharmacology referenced to the Bipolar Disorders course."
+      },
+      {
+        "course": "paediatric-mood",
+        "names": [
+          "olanzapine",
+          "quetiapine",
+          "risperidone",
+          "aripiprazole"
+        ],
+        "text": "The atypical-antipsychotic tier for juvenile bipolar (olanzapine, quetiapine, risperidone, aripiprazole) has no KYP drug lessons. The weight-and-metabolic monitoring discipline in growing bodies is taught here."
+      },
+      {
+        "course": "paediatric-mood",
+        "names": [
+          "valproate"
+        ],
+        "text": "Valproate, and its teenage-girl pregnancy-prevention rules (the conversation explicit, documented, repeated): has no KYP drug lesson; the discipline is taught here, never routed."
+      },
+      {
+        "course": "paediatric-mood",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "Atomoxetine (Case 2's ADHD treatment under the family's anti-stimulant stance) has no KYP lesson; taught in the case, route never invented."
+      },
+      {
+        "course": "paediatric-ocd-tics",
+        "names": [
+          "risperidone",
+          "aripiprazole",
+          "haloperidol",
+          "pimozide"
+        ],
+        "text": "Risperidone, aripiprazole, haloperidol and pimozide have no KYP drug lessons; the tier is taught here, route never invented."
+      },
+      {
+        "course": "paediatric-ocd-tics",
+        "names": [
+          "clonidine",
+          "guanfacine"
+        ],
+        "text": "Clonidine and guanfacine have no KYP lessons; availability varies in India: taught here, never invented."
+      },
+      {
+        "course": "paediatric-ocd-tics",
+        "names": [
+          "risperidone",
+          "aripiprazole",
+          "haloperidol",
+          "pimozide",
+          "clonidine",
+          "guanfacine"
+        ],
+        "text": "The tic pharmacotherapy tier: clonidine and guanfacine (the alpha-2 agonists, first-line especially with the ADHD double duty), risperidone, aripiprazole, haloperidol and pimozide (the reserved dopamine blockers), and botulinum toxin for single severe focal tics; has no KYP drug lessons; the tier, its order and its monitoring ledger are taught here, the route never invented."
+      },
+      {
+        "course": "paediatric-ocd-tics",
+        "names": [
+          "atomoxetine"
+        ],
+        "text": "Atomoxetine (the non-stimulant that treated the Tourette's-plus-ADHD child in the course's second case, with the family's stimulant fear respected) has no KYP lesson; its logic is taught in the ADHD course and here, not linked as if the route existed."
+      },
+      {
+        "course": "child-trauma-abuse",
+        "names": [
+          "prazosin"
+        ],
+        "text": "Prazosin (the nightmare tier, adult-anchored evidence with emerging child data) has no KYP drug lesson; the adjunct position is taught here, the route never invented."
+      },
+      {
+        "course": "group-therapy",
+        "names": [
+          "buprenorphine"
+        ],
+        "text": "The addiction pharmacotherapy the note names in passing (buprenorphine maintenance for the stabilised opioid-dependent member, and the medication side of aftercare) has no KYP drug lessons in this course's scope; the pharmacology belongs to the Opioid and Alcohol Use Disorders courses and is referenced, never invented, here."
+      },
+      {
+        "course": "primary-care-psychiatry",
+        "names": [
+          "olanzapine",
+          "risperidone",
+          "buprenorphine",
+          "varenicline"
+        ],
+        "text": "The frontline's non-antidepressant pharmacology: risperidone (up to 3–4 mg), olanzapine (up to 10 mg), thiamine, varenicline, buprenorphine-naloxone and the depots all have genuine roles in the note but no KYP drug page. KYP's drug lessons carry the twelve antidepressants only; the antipsychotic and cessation pharmacology stays in its own disease courses, never invented here."
+      },
+      {
+        "course": "mh-services",
+        "names": [
+          "clozapine"
+        ],
+        "text": "No medication role: the note assigns no drug a place in service planning; drugLinks is empty by design; the daily clozapine visit appears as service-delivery logic (the delivered treatment that makes outreach work), not as a pharmacology route, and no KYP clozapine page exists to link: none invented."
+      }
+    ]
+  },
+  "references": {
+    "drugReferenceEntries": 1235,
+    "withUrl": 317,
+    "drugsWithoutAnyReference": []
+  }
+}

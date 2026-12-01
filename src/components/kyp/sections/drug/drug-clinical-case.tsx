@@ -1,5 +1,6 @@
 "use client";
 
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import * as React from "react";
 import { User, Stethoscope, Activity, Pill, ClipboardCheck, Brain, Target } from "lucide-react";
 import { Container } from "@/components/kyp/ui/container";
@@ -90,7 +91,7 @@ export function DrugClinicalCases({ drug }: DrugClinicalCasesProps) {
 
             <div className="p-6 sm:p-8 pb-0">
               <Callout variant="info" title="Presentation">
-                {activeCase.presentation}
+                <EntityText text={activeCase.presentation} />
               </Callout>
             </div>
 
@@ -116,7 +117,7 @@ export function DrugClinicalCases({ drug }: DrugClinicalCasesProps) {
                     <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand text-primary-foreground font-mono text-[0.65rem] font-bold">
                       {i + 1}
                     </span>
-                    <p className="text-body-sm text-foreground/90 leading-relaxed">{tp}</p>
+                    <p className="text-body-sm text-foreground/90 leading-relaxed"><EntityText text={tp} /></p>
                   </li>
                 ))}
               </ul>

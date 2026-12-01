@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import Link from "next/link";
 import type { Metadata } from "next";
 
@@ -120,7 +121,7 @@ export default async function DiseasePage({ params }: PageProps) {
             </div>
             <h1 className="mt-3 text-display text-foreground leading-[1.05]">{disease.name}</h1>
             <p className="mt-4 max-w-2xl text-base text-foreground/80 leading-relaxed">{disease.tagline}</p>
-            <p className="mt-3 max-w-2xl text-sm text-muted-foreground leading-relaxed">{disease.summary}</p>
+            <p className="mt-3 max-w-2xl text-sm text-muted-foreground leading-relaxed"><EntityText text={disease.summary} /></p>
           </Container>
         </section>
 
@@ -160,7 +161,7 @@ export default async function DiseasePage({ params }: PageProps) {
                   {disease.knowledgeGraph.map((node, i) => (
                     <div key={i} className="rounded-lg border border-border/60 bg-card p-3 hover:border-brand/30 transition-colors">
                       <p className="text-xs font-medium text-foreground">{node.label}</p>
-                      {node.note && <p className="mt-0.5 text-[0.65rem] text-muted-foreground">{node.note}</p>}
+                      {node.note && <p className="mt-0.5 text-[0.65rem] text-muted-foreground"><EntityText text={node.note} /></p>}
                     </div>
                   ))}
                 </div>
@@ -194,7 +195,7 @@ export default async function DiseasePage({ params }: PageProps) {
                 </div>
                 <p className="text-sm text-foreground/90 leading-relaxed">{disease.epidemiology.indianPrevalence}</p>
                 {disease.epidemiology.indianNotes && (
-                  <p className="mt-1 text-sm text-muted-foreground">{disease.epidemiology.indianNotes}</p>
+                  <p className="mt-1 text-sm text-muted-foreground"><EntityText text={disease.epidemiology.indianNotes} /></p>
                 )}
               </div>
             </div>
@@ -219,7 +220,7 @@ export default async function DiseasePage({ params }: PageProps) {
                 <div key={i}>
                   <p className="text-overline text-muted-foreground mb-1">{factor.category}</p>
                   <p className="text-sm font-medium text-foreground">{factor.factor}</p>
-                  <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{factor.details}</p>
+                  <p className="mt-1 text-xs text-muted-foreground leading-relaxed"><EntityText text={factor.details} /></p>
                 </div>
               ))}
             </div>
@@ -232,7 +233,7 @@ export default async function DiseasePage({ params }: PageProps) {
             <SectionHeader eyebrow="Pathophysiology" title="What's happening in the brain?" tone="neural" />
             <div className="mt-8">
               <Callout variant="info" title="Summary">{disease.pathophysiology.summary}</Callout>
-              <p className="mt-4 text-sm text-foreground/90 leading-relaxed">{disease.pathophysiology.details}</p>
+              <p className="mt-4 text-sm text-foreground/90 leading-relaxed"><EntityText text={disease.pathophysiology.details} /></p>
               {/* Mechanism graph (pilot registry — the documented gap at
                   baseline was a text-only disease page; all existing text
                   is preserved above, the graph is ADDED below it) */}
@@ -377,7 +378,7 @@ export default async function DiseasePage({ params }: PageProps) {
                       <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-muted font-mono text-xs font-semibold">{i + 1}</span>
                       <div>
                         <p className="text-sm font-medium text-foreground">{ddx.condition}</p>
-                        <p className="mt-0.5 text-xs text-muted-foreground">{ddx.distinguishingFeatures}</p>
+                        <p className="mt-0.5 text-xs text-muted-foreground"><EntityText text={ddx.distinguishingFeatures} /></p>
                         <p className="mt-0.5 text-xs text-brand">Key: {ddx.keyDifferentiator}</p>
                       </div>
                     </div>
@@ -405,7 +406,7 @@ export default async function DiseasePage({ params }: PageProps) {
                     <Badge variant="outline" size="sm">{option.category}</Badge>
                     <span className="text-sm font-semibold text-foreground">{option.name}</span>
                   </div>
-                  <p className="text-xs text-muted-foreground">{option.description}</p>
+                  <p className="text-xs text-muted-foreground"><EntityText text={option.description} /></p>
                   <p className="mt-1 text-xs text-brand">When: {option.whenToUse}</p>
                   {option.indianContext && (
                     <p className="mt-1 text-xs text-brand">🇮🇳 {option.indianContext}</p>
@@ -428,7 +429,10 @@ export default async function DiseasePage({ params }: PageProps) {
                             <p className="mt-1 text-sm font-medium text-foreground">{drug.name}</p>
                           </div>
                         </div>
-                        <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">{drug.rationale}</p>
+                        <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
+                          {/* The whole card is already a link when the medicine has a page. */}
+                          {drug.slug ? drug.rationale : <EntityText text={drug.rationale} />}
+                        </p>
                       </>
                     );
                     if (drug.slug) {
@@ -465,25 +469,25 @@ export default async function DiseasePage({ params }: PageProps) {
                 <div className="space-y-4">
                   <div>
                     <p className="text-overline text-muted-foreground mb-1">Indian Guidelines</p>
-                    <p className="text-sm text-foreground/90">{disease.indianPractice.indianGuidelines}</p>
+                    <p className="text-sm text-foreground/90"><EntityText text={disease.indianPractice.indianGuidelines} /></p>
                   </div>
                   <div>
                     <p className="text-overline text-muted-foreground mb-1">Government Hospitals</p>
-                    <p className="text-sm text-foreground/90">{disease.indianPractice.governmentHospitals}</p>
+                    <p className="text-sm text-foreground/90"><EntityText text={disease.indianPractice.governmentHospitals} /></p>
                   </div>
                   <div>
                     <p className="text-overline text-muted-foreground mb-1">Private Practice</p>
-                    <p className="text-sm text-foreground/90">{disease.indianPractice.privatePractice}</p>
+                    <p className="text-sm text-foreground/90"><EntityText text={disease.indianPractice.privatePractice} /></p>
                   </div>
                 </div>
                 <div className="space-y-4">
                   <div>
                     <p className="text-overline text-muted-foreground mb-1">Primary Care</p>
-                    <p className="text-sm text-foreground/90">{disease.indianPractice.primaryCare}</p>
+                    <p className="text-sm text-foreground/90"><EntityText text={disease.indianPractice.primaryCare} /></p>
                   </div>
                   <div>
                     <p className="text-overline text-muted-foreground mb-1">Cost Considerations</p>
-                    <p className="text-sm text-foreground/90">{disease.indianPractice.costConsiderations}</p>
+                    <p className="text-sm text-foreground/90"><EntityText text={disease.indianPractice.costConsiderations} /></p>
                   </div>
                   <div>
                     <p className="text-overline text-muted-foreground mb-2">Patient Counselling</p>
@@ -529,7 +533,7 @@ export default async function DiseasePage({ params }: PageProps) {
                       ].map((field, j) => (
                         <div key={j}>
                           <p className="text-overline text-muted-foreground">{field.label}</p>
-                          <p className="mt-1 text-sm text-foreground/90">{field.text}</p>
+                          <p className="mt-1 text-sm text-foreground/90"><EntityText text={field.text} /></p>
                         </div>
                       ))}
                     </div>
@@ -539,7 +543,7 @@ export default async function DiseasePage({ params }: PageProps) {
                         {case_.teachingPoints.map((tp, j) => (
                           <li key={j} className="flex items-start gap-2 text-sm">
                             <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand text-primary-foreground font-mono text-[0.65rem] font-bold">{j + 1}</span>
-                            <span className="text-foreground/90">{tp}</span>
+                            <span className="text-foreground/90"><EntityText text={tp} /></span>
                           </li>
                         ))}
                       </ul>
@@ -570,7 +574,7 @@ export default async function DiseasePage({ params }: PageProps) {
               {disease.faqs.map((faq, i) => (
                 <div key={i} className="border-b border-border/50 pb-3">
                   <p className="text-sm font-semibold text-foreground">{faq.question}</p>
-                  <p className="mt-1 text-sm text-muted-foreground">{faq.answer}</p>
+                  <p className="mt-1 text-sm text-muted-foreground"><EntityText text={faq.answer} /></p>
                 </div>
               ))}
             </div>

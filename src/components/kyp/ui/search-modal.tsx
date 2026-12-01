@@ -109,16 +109,16 @@ export function SearchModal({ open, onOpenChange, initialQuery = null }: SearchM
   const { history, recordSearch, clearHistory } = useSearchHistory(5);
 
   // Filter + rank results — global pool first, display cap after ranking
-  const { results, totalMatches } = React.useMemo(() => {
+  const { results, totalMatches, corrected } = React.useMemo(() => {
     if (!query.trim()) {
       // Show curated top results when query is empty
       const suggestions = searchIndex.slice(0, 8);
-      return { results: suggestions, totalMatches: suggestions.length };
+      return { results: suggestions, totalMatches: suggestions.length, corrected: false };
     }
-    const { items, total } = searchUniversal(searchIndex, query, {
+    const { items, total, corrected = false } = searchUniversal(searchIndex, query, {
       limit: SEARCH_DISPLAY_CAP,
     });
-    return { results: items, totalMatches: total };
+    return { results: items, totalMatches: total, corrected };
   }, [query]);
 
   // Reset active index when results change
@@ -241,6 +241,11 @@ export function SearchModal({ open, onOpenChange, initialQuery = null }: SearchM
           ref={listRef}
           className="max-h-[60vh] overflow-y-auto kyp-scroll p-2"
         >
+          {corrected && (
+            <p role="status" className="px-4 pt-3 text-xs text-muted-foreground">
+              No exact match for &ldquo;{query}&rdquo;. Showing close spellings; check the name before relying on it.
+            </p>
+          )}
           {results.length === 0 ? (
             <div className="px-4 py-12 text-center">
               <p className="text-sm font-medium text-foreground">No results for &ldquo;{query}&rdquo;</p>

@@ -112,6 +112,8 @@ export function DrugRelatedDrugs({ drug, builtDrugSlugs }: DrugRelatedDrugsProps
 
   return (
     <Section id="related-medications">
+      {/* Some records' knowledge graphs point at #related-drugs. */}
+      <span id="related-drugs" aria-hidden className="block scroll-mt-24" />
       <Container>
         <SectionHeader
           eyebrow="Related Medications"

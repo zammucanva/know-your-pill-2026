@@ -1,5 +1,6 @@
 "use client";
 
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import * as React from "react";
 import { Info } from "lucide-react";
 import {
@@ -281,12 +282,12 @@ export function ConceptProse({
 }) {
   const { visible, rest } = clampSentences(text, maxWords);
   if (!rest) {
-    return <span className={className}>{visible}</span>;
+    return <span className={className}><EntityText text={visible} /></span>;
   }
   return (
     <span className={className}>
-      {visible}{" "}
-      <InlineExpander short="" rest={rest} label="More" />
+      <EntityText text={visible} />{" "}
+      <InlineExpander short="" rest={<EntityText text={rest} />} label="More" />
     </span>
   );
 }
