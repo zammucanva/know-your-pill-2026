@@ -18,9 +18,9 @@ The downloaded files are kept outside the repository and are not committed.
 
 ## What the CBME 2024 document says (checked)
 
-**Phases** (Annexure 3, checked by viewing the page): Phase 1, 12 months; Phase 2, 12 months; Phase 3 Part I, 12 months; electives, 1 month (two blocks of 15 days); Phase 3 Part II, 18 months including electives.
+**Phases** (Annexure 3, printed page 51, PDF page 53, checked by viewing the page): Phase 1, 12 months; Phase 2, 12 months; Phase 3 Part I, 12 months; Phase 3 Part II, 18 months including 1 month of electives (two blocks of 15 days). That is 54 months in all; the electives are not added again.
 
-**Subjects:** 19 subjects across three volumes, **404 topics and 2,781 competencies** as the document states them. Each volume's total equals the sum of its subjects (1,139 plus 1,132 plus 510).
+**Subjects:** 19 subjects across three volumes, **404 topics and 2,781 competencies** as the document states them (tables on printed pages 17 to 19, PDF pages 91 to 93; every figure read off the page images). Each volume's total equals the sum of its subjects (1,139 plus 1,132 plus 510).
 
 | Volume | Subjects (competencies) |
 |---|---|
@@ -33,6 +33,7 @@ The downloaded files are kept outside the repository and are not committed.
 - A pattern search for competency codes found counts that match the stated numbers for most subjects but not all (Paediatrics: 253 found, 406 stated). The stated numbers are used; the difference needs a person.
 - No competency code or wording has been copied into the project.
 - Nothing here has been reviewed by a clinician or an academic.
+- **Who it applies to is unknown.** The document shows an academic calendar for the 2024-2025 admission batch and a generic one from 2025-2026, but no applicability statement was read. Earlier batches follow an earlier curriculum.
 - The NMC rules page lists later amendments to the 2023 regulations. They were not read, so the phase structure may have changed since this document.
 
 ## Licences

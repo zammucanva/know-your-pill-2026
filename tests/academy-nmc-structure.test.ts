@@ -47,6 +47,17 @@ describe("NMC structure file", () => {
     ]);
   });
 
+  test("the four real phases add up to 54 months; electives sit inside the last one", () => {
+    const phases = structure.phases as { id: string; durationMonths: number; countedWithin?: string }[];
+    const counted = phases.filter((p) => !p.countedWithin);
+    expect(counted.reduce((n, p) => n + p.durationMonths, 0)).toBe(54);
+    expect(phases.find((p) => p.id === "electives")?.countedWithin).toBe("phase-3-part-2");
+  });
+
+  test("who the curriculum applies to is recorded as unknown, not guessed", () => {
+    expect(structure.appliesTo.status).toBe("no-applicability-sentence-found");
+  });
+
   test("the file says no person has reviewed it and does not copy competency text", () => {
     expect(structure.verification.reviewedByAPerson).toBe(false);
     expect(JSON.stringify(structure)).not.toMatch(/Describe and discuss|Enumerate and describe/);

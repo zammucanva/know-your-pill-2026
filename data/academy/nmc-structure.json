@@ -3,7 +3,7 @@
   "verification": {
     "status": "read-from-document-checked-by-arithmetic",
     "reviewedByAPerson": false,
-    "method": "Text extracted with pdftotext; the phase table (Annexure 3) was also checked by viewing the rendered page image; the per-subject totals were summed and compared with each volume's stated total.",
+    "method": "Text extracted with pdftotext. The phase table (Annexure 3) and all three subject tables were then checked by viewing the rendered page images: every subject's topic and competency figures and each volume's total were read off the images. The totals also add up. Subject headings in the document (for example 'PHYSIOLOGY (Topics = 12, Competencies = 136)') repeat the figures for most subjects.",
     "checkedOn": "2026-12-02"
   },
   "document": {
@@ -60,7 +60,8 @@
       "durationMonths": 1,
       "universityExamination": "Phase 3, Part II",
       "note": "2 blocks, 15 days each (after the annual exams are over, irrespective of result outcome). The table counts them inside the 18 months of Phase-3 Part-II.",
-      "subjectsAndTeachingElements": []
+      "subjectsAndTeachingElements": [],
+      "countedWithin": "phase-3-part-2"
     },
     {
       "id": "phase-3-part-2",
@@ -75,9 +76,9 @@
       ]
     }
   ],
-  "phaseSource": "Annexure 3 'Distribution of subjects in each Professional Phase', printed page 51 (PDF page 53).",
+  "phaseSource": "Annexure 3 'Distribution of subjects in each Professional Phase', printed page 51, PDF page 53.",
   "subjectTotals": {
-    "source": "The document's own tables of topics and competencies per subject, printed pages 17 to 19 (PDF pages 92 and 93 hold the tables as extracted).",
+    "source": "The document's own tables 'Topics and competencies in ... subjects', printed pages 17 (Volume I), 18 (Volume II) and 19 (Volume III), which are PDF pages 91, 92 and 93.",
     "volumes": [
       {
         "id": "volume-1",
@@ -85,13 +86,48 @@
         "statedTopics": 178,
         "statedCompetencies": 1139,
         "subjects": [
-          { "name": "Anatomy", "code": "AN", "topics": 82, "competencies": 413 },
-          { "name": "Physiology", "code": "PY", "topics": 12, "competencies": 136 },
-          { "name": "Biochemistry", "code": "BC", "topics": 14, "competencies": 84 },
-          { "name": "Pharmacology", "code": "PH", "topics": 10, "competencies": 92 },
-          { "name": "Pathology", "code": "PA", "topics": 35, "competencies": 182 },
-          { "name": "Microbiology", "code": "MI", "topics": 11, "competencies": 74 },
-          { "name": "Forensic Medicine", "code": "FM", "topics": 14, "competencies": 158 }
+          {
+            "name": "Anatomy",
+            "code": "AN",
+            "topics": 82,
+            "competencies": 413
+          },
+          {
+            "name": "Physiology",
+            "code": "PY",
+            "topics": 12,
+            "competencies": 136
+          },
+          {
+            "name": "Biochemistry",
+            "code": "BC",
+            "topics": 14,
+            "competencies": 84
+          },
+          {
+            "name": "Pharmacology",
+            "code": "PH",
+            "topics": 10,
+            "competencies": 92
+          },
+          {
+            "name": "Pathology",
+            "code": "PA",
+            "topics": 35,
+            "competencies": 182
+          },
+          {
+            "name": "Microbiology",
+            "code": "MI",
+            "topics": 11,
+            "competencies": 74
+          },
+          {
+            "name": "Forensic Medicine",
+            "code": "FM",
+            "topics": 14,
+            "competencies": 158
+          }
         ]
       },
       {
@@ -100,11 +136,37 @@
         "statedTopics": 112,
         "statedCompetencies": 1132,
         "subjects": [
-          { "name": "Community Medicine", "code": "CM", "topics": 20, "competencies": 136 },
-          { "name": "General Medicine", "code": "GM", "topics": 29, "competencies": 525 },
-          { "name": "Paediatrics", "code": "PE", "topics": 35, "competencies": 406 },
-          { "name": "Psychiatry", "code": "PS", "topics": 13, "competencies": 17 },
-          { "name": "Dermatology, Venereology & Leprosy", "code": "DR", "topics": 15, "competencies": 48, "codeNote": "The volume's legend prints this code as DE; the competency codes in the text begin DR." }
+          {
+            "name": "Community Medicine",
+            "code": "CM",
+            "topics": 20,
+            "competencies": 136
+          },
+          {
+            "name": "General Medicine",
+            "code": "GM",
+            "topics": 29,
+            "competencies": 525
+          },
+          {
+            "name": "Paediatrics",
+            "code": "PE",
+            "topics": 35,
+            "competencies": 406
+          },
+          {
+            "name": "Psychiatry",
+            "code": "PS",
+            "topics": 13,
+            "competencies": 17
+          },
+          {
+            "name": "Dermatology, Venereology & Leprosy",
+            "code": "DR",
+            "topics": 15,
+            "competencies": 48,
+            "codeNote": "The volume's legend prints this code as DE; the competency codes in the text begin DR."
+          }
         ]
       },
       {
@@ -113,13 +175,48 @@
         "statedTopics": 114,
         "statedCompetencies": 510,
         "subjects": [
-          { "name": "General Surgery", "code": "SU", "topics": 30, "competencies": 133 },
-          { "name": "Ophthalmology", "code": "OP", "topics": 10, "competencies": 60 },
-          { "name": "Otorhinolaryngology (ENT)", "code": "EN", "topics": 4, "competencies": 63 },
-          { "name": "Obstetrics & Gynaecology", "code": "OG", "topics": 38, "competencies": 141 },
-          { "name": "Orthopaedics", "code": "OR", "topics": 14, "competencies": 40 },
-          { "name": "Anaesthesiology", "code": "AS", "topics": 11, "competencies": 52 },
-          { "name": "Radiodiagnosis", "code": "RD", "topics": 7, "competencies": 21 }
+          {
+            "name": "General Surgery",
+            "code": "SU",
+            "topics": 30,
+            "competencies": 133
+          },
+          {
+            "name": "Ophthalmology",
+            "code": "OP",
+            "topics": 10,
+            "competencies": 60
+          },
+          {
+            "name": "Otorhinolaryngology (ENT)",
+            "code": "EN",
+            "topics": 4,
+            "competencies": 63
+          },
+          {
+            "name": "Obstetrics & Gynaecology",
+            "code": "OG",
+            "topics": 38,
+            "competencies": 141
+          },
+          {
+            "name": "Orthopaedics",
+            "code": "OR",
+            "topics": 14,
+            "competencies": 40
+          },
+          {
+            "name": "Anaesthesiology",
+            "code": "AS",
+            "topics": 11,
+            "competencies": 52
+          },
+          {
+            "name": "Radiodiagnosis",
+            "code": "RD",
+            "topics": 7,
+            "competencies": 21
+          }
         ]
       }
     ]
@@ -127,11 +224,39 @@
   "codeCountCrossCheck": {
     "status": "unverified-cross-check-not-used",
     "note": "A pattern search for codes of the form AN1.1 in the extracted text found these distinct codes. They match the stated competency counts for most subjects and differ for BC, PA, MI, FM, GM, PE, SU, OG, OR, OP and AS. A difference means the pattern missed or added codes, not that the document is wrong. Paediatrics (253 found, 406 stated) needs a person to check. The stated counts are the ones used.",
-    "foundInText": { "AN": 413, "PY": 136, "BC": 82, "PH": 92, "PA": 181, "MI": 73, "FM": 157, "CM": 136, "GM": 528, "PE": 253, "PS": 17, "DR": 48, "SU": 132, "OP": 59, "EN": 63, "OG": 142, "OR": 39, "AS": 51, "RD": 21 }
+    "foundInText": {
+      "AN": 413,
+      "PY": 136,
+      "BC": 82,
+      "PH": 92,
+      "PA": 181,
+      "MI": 73,
+      "FM": 157,
+      "CM": 136,
+      "GM": 528,
+      "PE": 253,
+      "PS": 17,
+      "DR": 48,
+      "SU": 132,
+      "OP": 59,
+      "EN": 63,
+      "OG": 142,
+      "OR": 39,
+      "AS": 51,
+      "RD": 21
+    }
   },
   "notInThisFile": [
     "Competency codes themselves and their wording.",
     "Cross-cutting content (Foundation course hours, AETCOM modules, Early Clinical Exposure, clinical posting distribution) beyond the phase table above.",
     "Anything about the amendments to the 2023 regulations that NMC's page lists after the CBME document."
-  ]
+  ],
+  "appliesTo": {
+    "status": "no-applicability-sentence-found",
+    "found": [
+      "'Academic calendar for admission batch 2024-2025' (PDF page 51)",
+      "'Generic proposed academic calendar from admission batch 2025-2026 onwards' (PDF page 52)"
+    ],
+    "note": "The document was not read for a statement of which admission batches follow it. Students admitted earlier follow an earlier curriculum. A curriculum registry must record this per batch once it is read from the document."
+  }
 }
