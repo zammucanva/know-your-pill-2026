@@ -2,7 +2,7 @@
 
 import { imgPath } from "@/lib/kyp/image-path";
 import Link from "next/link";
-import { ArrowUp, Github, Mail } from "lucide-react";
+import { ArrowUp, Mail } from "lucide-react";
 import { Container } from "@/components/kyp/ui/container";
 import { Reveal } from "@/components/kyp/ui/reveal";
 
@@ -133,15 +133,6 @@ export function Footer() {
                   />
                 </span>
                 <div className="flex items-center gap-2">
-                  <a
-                    href="https://github.com/zammucanva/know-your-pill-2026"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="GitHub repository"
-                    className="flex h-8 w-8 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:text-brand"
-                  >
-                    <Github className="h-4 w-4" />
-                  </a>
                   <a
                     href="mailto:zammucanva@gmail.com"
                     aria-label="Email contact"

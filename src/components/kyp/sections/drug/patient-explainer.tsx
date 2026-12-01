@@ -1,3 +1,4 @@
+import { withoutWebsiteNames } from "@/lib/kyp/display-sources";
 import * as React from "react";
 import { Container } from "@/components/kyp/ui/container";
 import { Section } from "@/components/kyp/ui/section";
@@ -266,11 +267,9 @@ export function PatientExplainer({
               <ul data-source-list="" className="mt-3 space-y-2 text-sm">
                 {distinctSources.map((s) => (
                   <li key={s.identifier}>
-                    <a href={s.url} rel="noopener noreferrer" className="underline underline-offset-2">
-                      {s.title}
-                    </a>
-                    . {s.organisation}, {sourceKind(s)}
-                    {s.publishedDate ? `, published ${s.publishedDate}` : ""}. {sourceIdLabel(s)}. Accessed {s.accessedAt}.
+                    {withoutWebsiteNames(s.title)}
+                    . {withoutWebsiteNames(s.organisation)}, {withoutWebsiteNames(sourceKind(s))}
+                    {s.publishedDate ? `, published ${s.publishedDate}` : ""}. {withoutWebsiteNames(sourceIdLabel(s))}. Accessed {s.accessedAt}.
                   </li>
                 ))}
               </ul>
@@ -285,7 +284,7 @@ export function PatientExplainer({
                     <p className="mt-2 text-xs font-medium">{EC.part.searchChecked}</p>
                     <ul className="list-disc space-y-0.5 pl-5">
                       {searchLog.checked.map((t) => (
-                        <li key={t}>{t}</li>
+                        <li key={t}>{withoutWebsiteNames(t)}</li>
                       ))}
                     </ul>
                     {searchLog.notUsed.length > 0 && (
@@ -293,13 +292,13 @@ export function PatientExplainer({
                         <p className="mt-2 text-xs font-medium">{EC.part.searchNotUsed}</p>
                         <ul className="list-disc space-y-0.5 pl-5">
                           {searchLog.notUsed.map((t) => (
-                            <li key={t}>{t}</li>
+                            <li key={t}>{withoutWebsiteNames(t)}</li>
                           ))}
                         </ul>
                       </>
                     )}
                     <p className="mt-2">
-                      <span className="text-xs font-medium">{EC.part.searchNext}</span> {searchLog.next}
+                      <span className="text-xs font-medium">{EC.part.searchNext}</span> {withoutWebsiteNames(searchLog.next)}
                     </p>
                     <p className="mt-2 text-xs text-muted-foreground">{EC.part.searchNote}</p>
                   </div>

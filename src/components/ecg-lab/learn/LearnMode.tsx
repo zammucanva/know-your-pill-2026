@@ -167,7 +167,7 @@ export function LessonReader({
       <h3 id="learn-references-heading">Sources and provenance</h3>
       <p>This lesson contains synthetic educational waveform templates. They are not patient recordings and have not been validated as clinical morphology.</p>
       <ul>{lesson.sourceReferences.map(reference => <li key={reference.id}>
-        {reference.url ? <a href={reference.url} target="_blank" rel="noreferrer">{reference.title}</a> : reference.title}
+        {reference.title}
         <span> · {reference.kind.replaceAll('-', ' ')} · {reference.verificationStatus.replaceAll('-', ' ')}</span>
         <small>Supports: {reference.supports.map(support => support.kind === 'objective'
           ? lesson.learningObjectives.find(objective => objective.id === support.objectiveId)?.statement ?? support.objectiveId

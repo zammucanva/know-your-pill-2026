@@ -35,7 +35,7 @@ describe("what was looked for, for medicines that still have no source", () => {
     expect(h).toContain("What was looked for");
     expect(h).toContain("No product label has been retrieved for this medicine, so nothing on this page is source-backed.");
     expect(h).toContain("a medicine not found in a place is not shown to be absent from it");
-    expect(html("tacrine")).toContain("Drugs@FDA lists approval letters for Cognex");
+    expect(html("tacrine")).toContain("FDA lists approval letters for Cognex");
   });
   test("a sourced medicine shows no search record", () => {
     expect(html("alprazolam")).not.toContain("data-search-log");

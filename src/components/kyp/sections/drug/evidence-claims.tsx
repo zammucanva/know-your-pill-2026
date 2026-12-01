@@ -1,3 +1,4 @@
+import { withoutWebsiteNames } from "@/lib/kyp/display-sources";
 import * as React from "react";
 import { EXPLANATION_COPY as EC } from "@/lib/kyp/modes/explanation-copy";
 import type { EvidenceClaimView } from "@/lib/kyp/evidence/types";
@@ -84,7 +85,7 @@ export function EvidenceClaimCards({ views }: { views: EvidenceClaimView[] }) {
             );
           })()}
           <p data-claim-source="" className="mt-2 text-xs text-muted-foreground">
-            {EC.evidence.sourcePrefix} <a href={source.url} rel="noopener noreferrer" className="underline underline-offset-2">{source.title}</a>. {sourceKind(source)}.
+            {EC.evidence.sourcePrefix} {withoutWebsiteNames(source.title)}. {withoutWebsiteNames(sourceKind(source))}.
           </p>
           {(() => {
             const form = formOfSource(source);
@@ -100,15 +101,15 @@ export function EvidenceClaimCards({ views }: { views: EvidenceClaimView[] }) {
           <details className="mt-2">
             <summary aria-label={`About this statement, ${index + 1} of ${views.length}: ${EC.evidence.group[claim.category]}`} className="cursor-pointer text-xs underline underline-offset-2">About this statement</summary>
             <p data-claim-source-detail="" className="mt-1 text-xs text-muted-foreground">
-              {source.organisation}
-              {source.publishedDate ? `, published ${source.publishedDate}` : ""}. {sourceIdLabel(source)}. Accessed {source.accessedAt}.
+              {withoutWebsiteNames(source.organisation)}
+              {source.publishedDate ? `, published ${source.publishedDate}` : ""}. {withoutWebsiteNames(sourceIdLabel(source))}. Accessed {source.accessedAt}.
             </p>
             <p data-jurisdiction-note="" className="mt-1 text-xs">
-              {EC.evidence.jurisdiction[jurisdictionNoteKey(source)]}
+              {withoutWebsiteNames(EC.evidence.jurisdiction[jurisdictionNoteKey(source)])}
             </p>
             <ul className="mt-1 list-disc space-y-0.5 pl-5 text-xs text-muted-foreground">
               {[...claim.applicability, ...claim.limitations].map((t, i) => (
-                <li key={i}>{t}</li>
+                <li key={i}>{withoutWebsiteNames(t)}</li>
               ))}
             </ul>
             {claim.replacesRule && <p className="mt-1 text-xs text-muted-foreground">{EC.evidence.replaces}</p>}

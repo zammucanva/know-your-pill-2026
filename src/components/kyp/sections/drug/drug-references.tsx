@@ -1,4 +1,5 @@
-import { Globe, MapPin, BookOpen, FileText, FlaskConical, ClipboardList, Heart, ExternalLink, GraduationCap } from "lucide-react";
+import { isWebsiteReference } from "@/lib/kyp/display-sources";
+import { Globe, MapPin, BookOpen, FileText, FlaskConical, ClipboardList, Heart, GraduationCap } from "lucide-react";
 import { Container } from "@/components/kyp/ui/container";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
@@ -40,7 +41,11 @@ export function DrugReferences({ drug }: DrugReferencesProps) {
    New: Evidence Sources (International vs Indian)
    ============================================================ */
 function EvidenceSourcesView({ drug }: { drug: Drug }) {
-  const es = drug.evidenceSources as EvidenceSources;
+  const all = drug.evidenceSources as EvidenceSources;
+  const es = {
+    international: all.international.filter((r) => !isWebsiteReference("", r.source)),
+    indian: all.indian.filter((r) => !isWebsiteReference("", r.source)),
+  };
 
   return (
     <Section id="references">
@@ -121,16 +126,6 @@ function IndianReferenceItem({ ref_, index }: { ref_: IndianReference; index: nu
         )}
         <div className="mt-1 flex items-center gap-2">
           <Badge variant="outline" size="sm">{ref_.type}</Badge>
-          {ref_.url && (
-            <a
-              href={ref_.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-0.5 text-caption text-brand underline-offset-4 hover:underline"
-            >
-              Open <ExternalLink className="h-2.5 w-2.5" />
-            </a>
-          )}
         </div>
       </div>
     </li>
@@ -141,7 +136,12 @@ function IndianReferenceItem({ ref_, index }: { ref_: IndianReference; index: nu
    Legacy: Categorised References (fallback)
    ============================================================ */
 function CategorisedReferencesView({ drug }: { drug: Drug }) {
-  const refs = drug.references;
+  const refs = Object.fromEntries(
+    Object.entries(drug.references).map(([key, list]) => [
+      key,
+      (list as DrugReference[]).filter((r) => !isWebsiteReference(key, r.source)),
+    ])
+  ) as unknown as CategorisedReferences;
   const categoryMeta: {
     key: keyof CategorisedReferences;
     label: string;
@@ -152,7 +152,7 @@ function CategorisedReferencesView({ drug }: { drug: Drug }) {
     { key: "textbooks", label: "Textbooks", icon: BookOpen, description: "Standard pharmacology and psychiatry references" },
     { key: "trials", label: "Landmark Trials", icon: FlaskConical, description: "Key clinical trials and meta-analyses" },
     { key: "reviews", label: "Review Articles & Labels", icon: FileText, description: "Systematic reviews and regulatory prescribing information" },
-    { key: "patientResources", label: "Patient Resources", icon: Heart, description: "Patient-friendly information and helplines" },
+    { key: "patientResources", label: "Patient Resources", icon: Heart, description: "Helplines" },
   ];
 
   const nonEmptyCategories = categoryMeta.filter((c) => refs[c.key].length > 0);
@@ -206,16 +206,6 @@ function ReferenceItem({ ref_, index }: { ref_: DrugReference; index: number }) 
       <div className="min-w-0 flex-1">
         <p className="text-body-sm font-medium text-foreground leading-snug">{ref_.source}</p>
         {ref_.section && <p className="mt-0.5 text-caption text-muted-foreground">{ref_.section}</p>}
-        {ref_.url && (
-          <a
-            href={ref_.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-1 inline-flex items-center gap-0.5 text-caption text-brand underline-offset-4 hover:underline"
-          >
-            Open source <ExternalLink className="h-2.5 w-2.5" />
-          </a>
-        )}
       </div>
     </li>
   );

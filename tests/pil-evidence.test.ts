@@ -79,7 +79,7 @@ describe("non-US source documents (UK leaflets, an archived FDA label)", () => {
     expect(mocl).toContain("UK patient leaflet (not an Indian label)");
     expect(mocl).toContain("Leaflet file pil.10614");
     expect(mocl).toContain("This is a UK package leaflet. Indian product information has not been checked");
-    expect(mocl).not.toContain("DailyMed set id pil");
+    expect(mocl).not.toContain("US label reference pil");
     const rebox = html("reboxetine");
     expect(rebox).toContain("Irish patient leaflet (not an Indian label)");
     expect(rebox).toContain("HPRA leaflet hpra.21922");
@@ -90,8 +90,8 @@ describe("non-US source documents (UK leaflets, an archived FDA label)", () => {
     expect(lofe).toContain("This statement was written for this form of the medicine: liquid");
     const mapr = html("maprotiline");
     expect(mapr).toContain("US label (archived FDA copy, not an Indian label)");
-    expect(mapr).toContain("Drugs@FDA document 072285s021");
-    expect(mapr).not.toContain("DailyMed set id fda");
+    expect(mapr).toContain("FDA document 072285s021");
+    expect(mapr).not.toContain("US label reference fda");
     expect(sourceKind({ jurisdiction: "US", organisation: "x", identifier: "abc", type: "us-product-label" })).toBe("US label");
     expect(sourceIdLabel({ jurisdiction: "US", organisation: "x", identifier: "abc", type: "us-product-label" })).toBe("DailyMed set id abc");
   });

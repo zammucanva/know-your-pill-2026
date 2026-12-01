@@ -144,7 +144,7 @@ describe("Medication Guide evidence: exact quotes, correctly categorised, never 
     const how = h.slice(h.indexOf('id="pe-how"'), h.indexOf('id="pe-precautions"'));
     expect(how).toContain("data-claim-category=\"how-to-take\"");
     expect(how).toContain("Take XANAX exactly as your healthcare provider tells");
-    expect(how).toMatch(/DailyMed set id/);
+    expect(how).toMatch(/US label reference/);
     expect(how).toContain("Not clinically reviewed");
     const side = h.slice(h.indexOf('id="pe-side-effects"'), h.indexOf('id="pe-interactions"'));
     expect(side).toContain('data-claim-category="side-effects"');
