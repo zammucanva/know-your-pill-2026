@@ -998,7 +998,7 @@ export const searchIndexGenerated: SearchableItem[] = [
       "5-HT1A Partial Agonist Anxiolytics",
       "Buspirone",
       "Buspar",
-      "Buspin / Anxipar (India)"
+      "Buspin (India)"
     ]
   },
   {
@@ -1150,7 +1150,7 @@ export const searchIndexGenerated: SearchableItem[] = [
       "Ambien",
       "Ambien CR",
       "Imovane",
-      "Zopicon / Zopi (India)"
+      "Zopicon (India)"
     ]
   },
   {
@@ -1401,7 +1401,6 @@ export const searchIndexGenerated: SearchableItem[] = [
       "Daxid",
       "Serenata",
       "Zosert",
-      "Xet",
       "PH7.3",
       "PH7.4",
       "PY3.2",
@@ -1453,7 +1452,6 @@ export const searchIndexGenerated: SearchableItem[] = [
       "Prodep",
       "Fludac",
       "Oxatin",
-      "Flutab",
       "PH7.3",
       "PH7.4",
       "PY3.2",
@@ -1608,7 +1606,6 @@ export const searchIndexGenerated: SearchableItem[] = [
       "antidepressant",
       "Cilift",
       "Citopam",
-      "Cital",
       "Recital",
       "PH7.3",
       "PH7.4",
@@ -1880,7 +1877,6 @@ export const searchIndexGenerated: SearchableItem[] = [
       "antidepressant",
       "Remeron",
       "Mirtaz",
-      "Mazetol",
       "Mirnite",
       "Mirtazapine",
       "PH7.3",
@@ -1992,8 +1988,6 @@ export const searchIndexGenerated: SearchableItem[] = [
       "Anafranil",
       "Clofranil",
       "Clonil",
-      "Clopram",
-      "Oxamine",
       "PH7.3",
       "PH7.4",
       "PY3.2",
@@ -3218,7 +3212,7 @@ export const searchIndexGenerated: SearchableItem[] = [
       "Schizophrenia",
       "Acute manic / mixed episodes of bipolar I",
       "Acute agitation in schizophrenia (IM)",
-      "Zosert / Ziprasid (generic)",
+      "Ziprasid (generic)",
       "Geodon/Zeldox"
     ]
   },
@@ -3282,7 +3276,6 @@ export const searchIndexGenerated: SearchableItem[] = [
       "Bipolar I maintenance",
       "Major depressive disorder — adjunctive",
       "Irritability associated with autistic disorder",
-      "Attentrol",
       "Arip MT",
       "Apzeco",
       "Aripiprazole (generic)"
@@ -4073,7 +4066,7 @@ export const searchIndexGenerated: SearchableItem[] = [
     "keywords": [
       "Buspirone",
       "Buspar",
-      "Buspin / Anxipar (India)",
+      "Buspin (India)",
       "Azapirone",
       "5-HT1A Partial Agonist Anxiolytic",
       "Generalised anxiety disorder",
@@ -4618,7 +4611,7 @@ export const searchIndexGenerated: SearchableItem[] = [
     "keywords": [
       "Zopiclone",
       "Imovane",
-      "Zopicon / Zopi (India)",
+      "Zopicon (India)",
       "Z-Drug",
       "Non-Benzodiazepine Hypnotic (Z-Drug)",
       "Insomnia — short-term (onset and maintenance)",
