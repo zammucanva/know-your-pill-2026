@@ -1,5 +1,6 @@
 "use client";
 
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { motion } from "framer-motion";
 import {
   AlertTriangle,
@@ -100,7 +101,7 @@ export function CourseClinicalContext({ course }: { course: PsychiatryCourse }) 
                     </span>
                     <div className="min-w-0 flex-1">
                       <p className="text-body-sm font-medium text-foreground">{factor.factor}</p>
-                      <p className="mt-1 text-caption leading-relaxed text-muted-foreground">{factor.details}</p>
+                      <p className="mt-1 text-caption leading-relaxed text-muted-foreground"><EntityText text={factor.details} /></p>
                     </div>
                   </CardBody>
                 </CardPrimitive>
@@ -276,8 +277,8 @@ export function CourseDifferential({ course }: { course: PsychiatryCourse }) {
                   className="border-b border-border/40 align-top last:border-0"
                 >
                   <td className="py-3 pr-3 font-medium text-foreground">{differential.condition}</td>
-                  <td className="py-3 pr-3 leading-relaxed text-muted-foreground">{differential.distinguishingFeatures}</td>
-                  <td className="py-3 leading-relaxed text-foreground/85">{differential.keyDifferentiator}</td>
+                  <td className="py-3 pr-3 leading-relaxed text-muted-foreground"><EntityText text={differential.distinguishingFeatures} /></td>
+                  <td className="py-3 leading-relaxed text-foreground/85"><EntityText text={differential.keyDifferentiator} /></td>
                 </motion.tr>
               ))}
             </tbody>
@@ -317,7 +318,7 @@ export function CourseManagement({ course }: { course: PsychiatryCourse }) {
                     </span>
                     <p className="text-body-sm font-semibold text-foreground">{option.name}</p>
                   </div>
-                  <p className="mt-2 text-caption leading-relaxed text-foreground/80">{option.description}</p>
+                  <p className="mt-2 text-caption leading-relaxed text-foreground/80"><EntityText text={option.description} /></p>
                   <div className="mt-3 grid gap-2 sm:grid-cols-2">
                     <p className="rounded-lg border border-border/60 bg-muted/30 px-3 py-2 text-caption leading-relaxed text-muted-foreground">
                       <span className="font-semibold text-foreground/70">When to use: </span>{option.whenToUse}
@@ -353,7 +354,7 @@ export function CourseManagement({ course }: { course: PsychiatryCourse }) {
                   ))}
                 </ul>
                 <p className="mt-4 rounded-lg border border-emergency/30 bg-emergency/5 px-3 py-2 text-caption leading-relaxed text-foreground/85">
-                  {course.safety.urgentGuidance}
+                  <EntityText text={course.safety.urgentGuidance} />
                 </p>
               </CardBody>
             </CardPrimitive>
@@ -480,7 +481,7 @@ export function CoursePatientGuide({ course }: { course: PsychiatryCourse }) {
                 <HeartPulse className="h-4 w-4 text-success" aria-hidden />
                 <p className="text-h4 text-foreground">What treatment involves</p>
               </div>
-              <p className="mt-2 text-caption leading-relaxed text-foreground/80">{guide.treatment}</p>
+              <p className="mt-2 text-caption leading-relaxed text-foreground/80"><EntityText text={guide.treatment} /></p>
             </CardBody>
           </CardPrimitive>
         </div>

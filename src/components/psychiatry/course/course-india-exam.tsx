@@ -1,5 +1,6 @@
 "use client";
 
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import * as React from "react";
 import {
   AlertCircle,
@@ -48,26 +49,26 @@ export function CourseIndianPractice({ course }: { course: PsychiatryCourse }) {
                 <MapPin className="h-4 w-4 text-brand" aria-hidden />
                 <p className="text-h4 text-foreground">Where the patient meets the system</p>
               </div>
-              <p className="mt-2 text-body-sm leading-relaxed text-foreground/80">{ip.systemContext}</p>
+              <p className="mt-2 text-body-sm leading-relaxed text-foreground/80"><EntityText text={ip.systemContext} /></p>
             </CardBody>
           </CardPrimitive>
           <div className="grid gap-4 sm:grid-cols-2">
             <CardPrimitive variant="flat" interactive={false} showArrow={false}>
               <CardBody className="p-4">
                 <p className="text-overline text-brand">Indian guidelines</p>
-                <p className="mt-2 text-body-sm leading-relaxed text-foreground/80">{ip.indianGuidelines}</p>
+                <p className="mt-2 text-body-sm leading-relaxed text-foreground/80"><EntityText text={ip.indianGuidelines} /></p>
               </CardBody>
             </CardPrimitive>
             <CardPrimitive variant="flat" interactive={false} showArrow={false}>
               <CardBody className="p-4">
                 <p className="text-overline text-brand">Programmes & law</p>
-                <p className="mt-2 text-body-sm leading-relaxed text-foreground/80">{ip.programmeContext}</p>
+                <p className="mt-2 text-body-sm leading-relaxed text-foreground/80"><EntityText text={ip.programmeContext} /></p>
               </CardBody>
             </CardPrimitive>
             <CardPrimitive variant="flat" interactive={false} showArrow={false}>
               <CardBody className="p-4">
                 <p className="text-overline text-brand">Cost & access</p>
-                <p className="mt-2 text-body-sm leading-relaxed text-foreground/80">{ip.costConsiderations}</p>
+                <p className="mt-2 text-body-sm leading-relaxed text-foreground/80"><EntityText text={ip.costConsiderations} /></p>
               </CardBody>
             </CardPrimitive>
             <CardPrimitive variant="flat" interactive={false} showArrow={false}>
@@ -160,7 +161,7 @@ export function CourseDecisionPath({ course }: { course: PsychiatryCourse }) {
                 {node.recommendation && (
                   <p className="rounded-lg border border-success/25 bg-success-soft/25 px-3 py-2 text-caption leading-relaxed text-foreground/85">
                     <span className="font-semibold text-success">Recommendation: </span>
-                    {node.recommendation}
+                    <EntityText text={node.recommendation} />
                   </p>
                 )}
                 {node.reasoning && (
@@ -221,18 +222,18 @@ export function CourseCommonMistakes({ course }: { course: PsychiatryCourse }) {
                 <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emergency/10 text-emergency">
                   <X className="h-3 w-3" strokeWidth={3} />
                 </span>
-                <p className="text-sm font-medium text-foreground">{mistake.mistake}</p>
+                <p className="text-sm font-medium text-foreground"><EntityText text={mistake.mistake} /></p>
               </div>
 
               {/* Why + correction — inline, no card */}
               <div className="sm:pl-7">
                 <p className="text-xs text-muted-foreground leading-relaxed">
                   <AlertCircle className="inline h-3 w-3 -mt-0.5 mr-1 text-warning" />
-                  {mistake.why}
+                  <EntityText text={mistake.why} />
                 </p>
                 <p className="mt-0.5 text-xs text-foreground/90 leading-relaxed">
                   <Check className="inline h-3 w-3 -mt-0.5 mr-1 text-success" />
-                  {mistake.correction}
+                  <EntityText text={mistake.correction} />
                 </p>
               </div>
             </div>
@@ -354,13 +355,13 @@ export function CourseClinicalCases({ course }: { course: PsychiatryCourse }) {
             <CardPrimitive key={i} variant="elevated" interactive={false} showArrow={false}>
               <CardBody className="p-5 sm:p-6">
                 <p className="font-serif text-lg font-semibold text-foreground">{clinicalCase.title}</p>
-                <p className="mt-1 text-caption italic leading-relaxed text-muted-foreground">{clinicalCase.presentation}</p>
+                <p className="mt-1 text-caption italic leading-relaxed text-muted-foreground"><EntityText text={clinicalCase.presentation} /></p>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
                   {clinicalCase.initialPresentation && (
                     <div className="rounded-xl border border-border/70 bg-muted/30 p-4 sm:col-span-2">
                       <p className="text-overline text-muted-foreground">Presentation</p>
                       <p className="mt-1.5 text-body-sm leading-relaxed text-foreground/85">
-                        {clinicalCase.initialPresentation}
+                        <EntityText text={clinicalCase.initialPresentation} />
                       </p>
                     </div>
                   )}
@@ -427,7 +428,7 @@ export function CourseHighYield({ course }: { course: PsychiatryCourse }) {
                 {course.clinicalPearls.map((pearl, i) => (
                   <li key={i} className="flex gap-2 text-caption leading-relaxed text-foreground/85">
                     <Lightbulb className="mt-0.5 h-3.5 w-3.5 shrink-0 text-neural/70" aria-hidden />
-                    {pearl}
+                    <EntityText text={pearl} />
                   </li>
                 ))}
               </ul>

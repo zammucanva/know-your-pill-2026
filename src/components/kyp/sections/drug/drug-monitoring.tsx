@@ -1,4 +1,5 @@
 import { Container } from "@/components/kyp/ui/container";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
 import { CardPrimitive, CardBody } from "@/components/kyp/ui/card-primitive";
@@ -40,7 +41,7 @@ export function DrugMonitoring({ drug }: DrugMonitoringProps) {
             <CardBody>
               <h3 className="text-h4">Renal adjustment</h3>
               <p className="mt-2 text-body-sm text-muted-foreground leading-relaxed">
-                {drug.renalAdjustment}
+                <EntityText text={drug.renalAdjustment} />
               </p>
             </CardBody>
           </CardPrimitive>
@@ -48,7 +49,7 @@ export function DrugMonitoring({ drug }: DrugMonitoringProps) {
             <CardBody>
               <h3 className="text-h4">Hepatic adjustment</h3>
               <p className="mt-2 text-body-sm text-muted-foreground leading-relaxed">
-                {drug.hepaticAdjustment}
+                <EntityText text={drug.hepaticAdjustment} />
               </p>
             </CardBody>
           </CardPrimitive>
@@ -67,12 +68,12 @@ export function DrugMonitoring({ drug }: DrugMonitoringProps) {
                 )}
               </div>
               <p className="mt-2 text-body-sm text-muted-foreground leading-relaxed">
-                {drug.pregnancy.summary}
+                <EntityText text={drug.pregnancy.summary} />
               </p>
               <div className="mt-4 rounded-lg border border-border/70 bg-muted/40 p-3">
                 <p className="text-overline text-muted-foreground">Lactation</p>
                 <p className="mt-1 text-body-sm text-foreground/90 leading-relaxed">
-                  {drug.pregnancy.lactation}
+                  <EntityText text={drug.pregnancy.lactation} />
                 </p>
               </div>
             </CardBody>

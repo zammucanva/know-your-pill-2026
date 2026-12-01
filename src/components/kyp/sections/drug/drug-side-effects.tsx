@@ -1,4 +1,5 @@
 import { Container } from "@/components/kyp/ui/container";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
 import { CardPrimitive, CardBody } from "@/components/kyp/ui/card-primitive";
@@ -168,7 +169,7 @@ function SideEffectEntryCard({ entry, index }: { entry: DrugSideEffectEntry; ind
           <div className="mt-4 rounded-lg border border-border/70 bg-muted/40 p-3">
             <p className="text-overline text-muted-foreground">Management</p>
             <p className="mt-1 text-caption text-foreground/90 leading-relaxed">
-              {entry.management}
+              <EntityText text={entry.management} />
             </p>
           </div>
         )}

@@ -1,4 +1,5 @@
 import { X, Check, AlertCircle } from "lucide-react";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { Container } from "@/components/kyp/ui/container";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
@@ -45,11 +46,11 @@ export function DrugCommonMistakes({ drug }: DrugCommonMistakesProps) {
               <div className="sm:pl-7">
                 <p className="text-xs text-muted-foreground leading-relaxed">
                   <AlertCircle className="inline h-3 w-3 -mt-0.5 mr-1 text-warning" />
-                  {m.why}
+                  <EntityText text={m.why} />
                 </p>
                 <p className="mt-0.5 text-xs text-foreground/90 leading-relaxed">
                   <Check className="inline h-3 w-3 -mt-0.5 mr-1 text-success" />
-                  {m.correction}
+                  <EntityText text={m.correction} />
                 </p>
               </div>
             </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import * as React from "react";
 import { ArrowRight, Check } from "lucide-react";
 import { Container } from "@/components/kyp/ui/container";
@@ -257,7 +258,7 @@ export function ConceptMechanism({ course }: { course: PsychiatryCourse }) {
             Read the full narrative
           </summary>
           <p className="mt-4 max-w-[68ch] text-body-sm leading-[1.65] text-foreground/85">
-            {course.mechanism.summary}
+            <EntityText text={course.mechanism.summary} />
           </p>
         </details>
         <details className="group mt-4">
@@ -328,7 +329,7 @@ export function ConceptExplanatoryLayer({ course }: { course: PsychiatryCourse }
                           <p className="text-body-sm font-semibold leading-snug text-foreground">{region.name}</p>
                           <EvidenceGradeDot grade={region.grade} />
                         </div>
-                        <p className="mt-2 text-caption leading-relaxed text-muted-foreground">{region.role}</p>
+                        <p className="mt-2 text-caption leading-relaxed text-muted-foreground"><EntityText text={region.role} /></p>
                       </CardBody>
                     </CardPrimitive>
                   ))}
@@ -349,7 +350,7 @@ export function ConceptExplanatoryLayer({ course }: { course: PsychiatryCourse }
                           <p className="text-body-sm font-semibold text-foreground">{nt.name}</p>
                           <EvidenceGradeDot grade={nt.grade} className="ml-auto" />
                         </div>
-                        <p className="mt-2 text-caption leading-relaxed text-muted-foreground">{nt.role}</p>
+                        <p className="mt-2 text-caption leading-relaxed text-muted-foreground"><EntityText text={nt.role} /></p>
                       </CardBody>
                     </CardPrimitive>
                   ))}
@@ -389,7 +390,7 @@ export function ConceptPathways({ course }: { course: PsychiatryCourse }) {
                       <div className="min-w-0">
                         <p className="text-sm font-medium leading-snug text-foreground">{step.label}</p>
                         {step.detail && (
-                          <p className="mt-0.5 text-caption leading-relaxed text-muted-foreground">{step.detail}</p>
+                          <p className="mt-0.5 text-caption leading-relaxed text-muted-foreground"><EntityText text={step.detail} /></p>
                         )}
                       </div>
                     </li>
@@ -397,7 +398,7 @@ export function ConceptPathways({ course }: { course: PsychiatryCourse }) {
                 </ol>
                 <p className="mt-4 rounded-lg border border-brand/20 bg-brand-soft/30 px-3 py-2 text-caption leading-relaxed text-foreground/80">
                   <span className="font-semibold text-brand-ink">Clinical meaning: </span>
-                  {pathway.clinicalManifestation}
+                  <EntityText text={pathway.clinicalManifestation} />
                 </p>
               </div>
             ),

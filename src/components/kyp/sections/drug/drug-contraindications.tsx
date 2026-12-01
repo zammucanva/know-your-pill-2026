@@ -1,4 +1,5 @@
 import { Container } from "@/components/kyp/ui/container";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
 import { Badge } from "@/components/kyp/ui/badge";
@@ -88,7 +89,7 @@ function BlackBoxWarning({ warning }: { warning: DrugWarning }) {
           <p className="text-overline text-emergency">Black Box Warning · FDA</p>
         </div>
         <h3 className="mt-3 text-h2 text-foreground">{warning.title}</h3>
-        <p className="mt-3 text-body text-foreground/90 leading-relaxed">{warning.text}</p>
+        <p className="mt-3 text-body text-foreground/90 leading-relaxed"><EntityText text={warning.text} /></p>
       </div>
     </div>
   );
@@ -109,7 +110,7 @@ function ContraindicationRow({ c }: { c: DrugContraindication }) {
         </Badge>
       </div>
       <p className="mt-2 text-body-sm text-muted-foreground leading-relaxed">
-        {c.rationale}
+        <EntityText text={c.rationale} />
       </p>
     </div>
   );

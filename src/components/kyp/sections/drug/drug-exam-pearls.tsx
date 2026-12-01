@@ -1,4 +1,5 @@
 import { Container } from "@/components/kyp/ui/container";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
 import { Callout } from "@/components/kyp/ui/callout";
@@ -42,7 +43,7 @@ export function DrugExamPearls({ drug }: DrugExamPearlsProps) {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div className="pt-1">
-                    <p className="text-body-sm text-foreground/90 leading-relaxed">{pearl}</p>
+                    <p className="text-body-sm text-foreground/90 leading-relaxed"><EntityText text={pearl} /></p>
                   </div>
                 </CardBody>
               </CardPrimitive>

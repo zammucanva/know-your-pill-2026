@@ -1,5 +1,6 @@
 "use client";
 
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import * as React from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Network, MousePointerClick, Layers, ArrowDown, Check, Clock, Star } from "lucide-react";
@@ -85,7 +86,7 @@ export function CourseHero({ course }: { course: PsychiatryCourse }) {
               {course.tagline}
             </p>
             <p className="mt-5 max-w-2xl text-base text-foreground/80 leading-relaxed">
-              {course.summary}
+              <EntityText text={course.summary} />
             </p>
           </div>
 
@@ -141,7 +142,7 @@ export function CourseQuickFacts({ course }: { course: PsychiatryCourse }) {
                 </p>
                 {fact.detail && (
                   <p className="mt-2 text-caption text-muted-foreground leading-relaxed">
-                    {fact.detail}
+                    <EntityText text={fact.detail} />
                   </p>
                 )}
               </CardBody>
@@ -334,7 +335,7 @@ export function CourseMechanism({ course }: { course: PsychiatryCourse }) {
                 </span>
                 <EvidenceBadge grade={course.mechanism.grade} />
               </div>
-              <p className="mt-3 text-body-sm leading-relaxed text-foreground/85">{course.mechanism.summary}</p>
+              <p className="mt-3 text-body-sm leading-relaxed text-foreground/85"><EntityText text={course.mechanism.summary} /></p>
             </CardBody>
           </CardPrimitive>
         </div>
@@ -378,7 +379,7 @@ export function CourseBrain({ course }: { course: PsychiatryCourse }) {
                     <p className="text-body-sm font-semibold leading-snug text-foreground">{region.name}</p>
                     <EvidenceBadge grade={region.grade} />
                   </div>
-                  <p className="mt-2 text-caption leading-relaxed text-muted-foreground">{region.role}</p>
+                  <p className="mt-2 text-caption leading-relaxed text-muted-foreground"><EntityText text={region.role} /></p>
                 </CardBody>
               </CardPrimitive>
             </motion.div>
@@ -411,11 +412,11 @@ export function CourseNeurotransmitters({ course }: { course: PsychiatryCourse }
                   <p className="text-body-sm font-semibold text-foreground">{nt.name}</p>
                   <EvidenceBadge grade={nt.grade} className="ml-auto" />
                 </div>
-                <p className="mt-2 text-caption leading-relaxed text-muted-foreground">{nt.role}</p>
+                <p className="mt-2 text-caption leading-relaxed text-muted-foreground"><EntityText text={nt.role} /></p>
                 {nt.drugConnection && (
                   <p className="mt-3 inline-flex items-center gap-1 rounded-md border border-brand/25 bg-brand-soft/40 px-2 py-1 text-caption font-medium text-brand">
                     <ArrowRight className="h-3 w-3" />
-                    {nt.drugConnection}
+                    <EntityText text={nt.drugConnection} />
                   </p>
                 )}
               </CardBody>
@@ -453,7 +454,7 @@ export function CoursePathways({ course }: { course: PsychiatryCourse }) {
                       <div className="flex min-w-0 flex-1 flex-col rounded-lg border border-border/60 bg-muted/30 px-3 py-2">
                         <p className="text-xs font-medium leading-snug text-foreground">{step.label}</p>
                         {step.detail && (
-                          <p className="mt-0.5 text-[0.65rem] leading-snug text-muted-foreground">{step.detail}</p>
+                          <p className="mt-0.5 text-[0.65rem] leading-snug text-muted-foreground"><EntityText text={step.detail} /></p>
                         )}
                       </div>
                       {i < pathway.steps.length - 1 && (
@@ -467,7 +468,7 @@ export function CoursePathways({ course }: { course: PsychiatryCourse }) {
                 </div>
                 <p className="mt-4 rounded-lg border border-brand/20 bg-brand-soft/30 px-3 py-2 text-xs leading-relaxed text-foreground/80">
                   <span className="font-semibold text-brand">Clinical meaning: </span>
-                  {pathway.clinicalManifestation}
+                  <EntityText text={pathway.clinicalManifestation} />
                 </p>
               </CardBody>
             </CardPrimitive>

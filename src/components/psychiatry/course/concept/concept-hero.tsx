@@ -1,5 +1,6 @@
 "use client";
 
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import * as React from "react";
 import { Check, Clock, Layers, Star } from "lucide-react";
 import { Badge } from "@/components/kyp/ui/badge";
@@ -71,7 +72,7 @@ export function ConceptHero({ course }: { course: PsychiatryCourse }) {
               {course.tagline}
             </p>
             <p className="mt-5 max-w-[68ch] text-base leading-[1.65] text-foreground/80">
-              {course.summary}
+              <EntityText text={course.summary} />
             </p>
           </div>
 

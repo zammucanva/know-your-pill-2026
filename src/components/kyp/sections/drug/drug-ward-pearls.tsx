@@ -1,4 +1,5 @@
 import { GraduationCap, Stethoscope, Award, AlertTriangle } from "lucide-react";
+import { EntityText } from "@/components/kyp/ui/entity-text";
 import { Container } from "@/components/kyp/ui/container";
 import { Section } from "@/components/kyp/ui/section";
 import { SectionHeader } from "@/components/kyp/ui/section-header";
@@ -62,7 +63,7 @@ export function DrugWardPearls({ drug }: DrugWardPearlsProps) {
                     {items.map((item, i) => (
                       <li key={i} className="flex items-start gap-2 text-xs text-foreground/90 leading-relaxed">
                         <span className={`mt-1 h-1 w-1 shrink-0 rounded-full ${tone.replace("text-", "bg-")}`} />
-                        {item}
+                        <EntityText text={item} />
                       </li>
                     ))}
                   </ul>
