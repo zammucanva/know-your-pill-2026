@@ -16,6 +16,7 @@ import {
   type ExplodableSystem,
   DEFAULT_EXPLODE_DISTANCE,
 } from "@/lib/anatomy/explode";
+import { createExplodedRaycast } from "@/lib/anatomy/exploded-raycast";
 
 const SYSTEM_COLORS: Record<string, string> = {
   skeletal: "#e8dfc4", muscular: "#9c3f38", cardiac: "#b96760", sensory: "#b0c8ce",
@@ -283,6 +284,17 @@ function SystemMesh({
     () => () => (hasPerPartExplode ? "kyp-per-part-explode-v1" : "kyp-standard-v1"),
     [hasPerPartExplode]
   );
+
+  // Muscles are moved apart by the shader, so picking has to move them too.
+  // The mesh is only mounted once visible and ready, hence those dependencies.
+  React.useEffect(() => {
+    const mesh = meshRef.current;
+    if (!mesh || !muscleExplodeData) return;
+    mesh.raycast = createExplodedRaycast(muscleExplodeData, explodeLevelRef);
+    return () => {
+      mesh.raycast = THREE.Mesh.prototype.raycast;
+    };
+  }, [muscleExplodeData, explodeLevelRef, visible, stateReady]);
 
   // ── Raycast handlers (typed) ─────────────────────────────────────
   const handleClick = React.useCallback((e: ThreeEvent<MouseEvent>) => {
