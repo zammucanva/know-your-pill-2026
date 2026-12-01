@@ -1,0 +1,137 @@
+{
+  "_about": "Structure of the Indian MBBS curriculum as stated in the National Medical Commission's CBME Curriculum 2024. Every value is copied from that document. No competency text is reproduced here. Competency codes are counted, not listed.",
+  "verification": {
+    "status": "read-from-document-checked-by-arithmetic",
+    "reviewedByAPerson": false,
+    "method": "Text extracted with pdftotext; the phase table (Annexure 3) was also checked by viewing the rendered page image; the per-subject totals were summed and compared with each volume's stated total.",
+    "checkedOn": "2026-12-02"
+  },
+  "document": {
+    "id": "nmc.cbme-2024",
+    "title": "COMPETENCY BASED MEDICAL EDUCATION (CBME) CURRICULUM 2024",
+    "listedOnNmcPageAs": "2.3.Competency Based Medical Education (CBME) Curriculum 2024 dated 12.09.2024",
+    "coveringLetter": "No. D-11011/500/2024-AcademicCell, Government of India, National Medical Commission, dated 12-09-2024, subject: Guidelines for Competency Based Medical Education (CBME) Curriculum 2024",
+    "pdfPages": 467
+  },
+  "phases": [
+    {
+      "id": "phase-1",
+      "label": "Phase-1",
+      "durationMonths": 12,
+      "universityExamination": "Phase 1",
+      "subjectsAndTeachingElements": [
+        "Foundation course of 2 weeks at start of course",
+        "Anatomy, Physiology & Biochemistry, Introduction to Community Medicine, including Family adoption programme (FAP) through village outreach",
+        "Early Clinical Exposure",
+        "Attitude, Ethics, and communication Module (AETCOM) including Humanities"
+      ]
+    },
+    {
+      "id": "phase-2",
+      "label": "Phase-2",
+      "durationMonths": 12,
+      "universityExamination": "Phase 2",
+      "subjectsAndTeachingElements": [
+        "Pathology, Microbiology, Pharmacology",
+        "Community Medicine (including FAP)",
+        "Forensic Medicine and Toxicology",
+        "Introduction to clinical subjects",
+        "Clinical postings, Family visits for FAP",
+        "AETCOM"
+      ]
+    },
+    {
+      "id": "phase-3-part-1",
+      "label": "Phase-3, Part-I",
+      "durationMonths": 12,
+      "universityExamination": "Phase 3, Part 1",
+      "subjectsAndTeachingElements": [
+        "Community Medicine, Forensic Medicine and Toxicology, Medicine & allied, Surgery & allied, Pediatrics, Obstetrics & Gynecology",
+        "Family visits for FAP",
+        "Oto-rhinolaryngology",
+        "Ophthalmology",
+        "Clinical postings",
+        "AETCOM"
+      ]
+    },
+    {
+      "id": "electives",
+      "label": "Electives",
+      "durationMonths": 1,
+      "universityExamination": "Phase 3, Part II",
+      "note": "2 blocks, 15 days each (after the annual exams are over, irrespective of result outcome). The table counts them inside the 18 months of Phase-3 Part-II.",
+      "subjectsAndTeachingElements": []
+    },
+    {
+      "id": "phase-3-part-2",
+      "label": "Phase-3, Part-II, MBBS",
+      "durationMonths": 18,
+      "durationNote": "including electives",
+      "universityExamination": "Phase 3, Part II",
+      "subjectsAndTeachingElements": [
+        "General Medicine, Dermatology, Psychiatry, Pediatrics, General Surgery, Orthopedics, Radiodiagnosis, Anesthesiology, Obstetrics & Gynecology",
+        "Clinical postings",
+        "AETCOM"
+      ]
+    }
+  ],
+  "phaseSource": "Annexure 3 'Distribution of subjects in each Professional Phase', printed page 51 (PDF page 53).",
+  "subjectTotals": {
+    "source": "The document's own tables of topics and competencies per subject, printed pages 17 to 19 (PDF pages 92 and 93 hold the tables as extracted).",
+    "volumes": [
+      {
+        "id": "volume-1",
+        "label": "Phase 1 and Phase 2 subjects (Volume I)",
+        "statedTopics": 178,
+        "statedCompetencies": 1139,
+        "subjects": [
+          { "name": "Anatomy", "code": "AN", "topics": 82, "competencies": 413 },
+          { "name": "Physiology", "code": "PY", "topics": 12, "competencies": 136 },
+          { "name": "Biochemistry", "code": "BC", "topics": 14, "competencies": 84 },
+          { "name": "Pharmacology", "code": "PH", "topics": 10, "competencies": 92 },
+          { "name": "Pathology", "code": "PA", "topics": 35, "competencies": 182 },
+          { "name": "Microbiology", "code": "MI", "topics": 11, "competencies": 74 },
+          { "name": "Forensic Medicine", "code": "FM", "topics": 14, "competencies": 158 }
+        ]
+      },
+      {
+        "id": "volume-2",
+        "label": "Medicine and Allied subjects (Volume II)",
+        "statedTopics": 112,
+        "statedCompetencies": 1132,
+        "subjects": [
+          { "name": "Community Medicine", "code": "CM", "topics": 20, "competencies": 136 },
+          { "name": "General Medicine", "code": "GM", "topics": 29, "competencies": 525 },
+          { "name": "Paediatrics", "code": "PE", "topics": 35, "competencies": 406 },
+          { "name": "Psychiatry", "code": "PS", "topics": 13, "competencies": 17 },
+          { "name": "Dermatology, Venereology & Leprosy", "code": "DR", "topics": 15, "competencies": 48, "codeNote": "The volume's legend prints this code as DE; the competency codes in the text begin DR." }
+        ]
+      },
+      {
+        "id": "volume-3",
+        "label": "Surgery and Allied subjects (Volume III)",
+        "statedTopics": 114,
+        "statedCompetencies": 510,
+        "subjects": [
+          { "name": "General Surgery", "code": "SU", "topics": 30, "competencies": 133 },
+          { "name": "Ophthalmology", "code": "OP", "topics": 10, "competencies": 60 },
+          { "name": "Otorhinolaryngology (ENT)", "code": "EN", "topics": 4, "competencies": 63 },
+          { "name": "Obstetrics & Gynaecology", "code": "OG", "topics": 38, "competencies": 141 },
+          { "name": "Orthopaedics", "code": "OR", "topics": 14, "competencies": 40 },
+          { "name": "Anaesthesiology", "code": "AS", "topics": 11, "competencies": 52 },
+          { "name": "Radiodiagnosis", "code": "RD", "topics": 7, "competencies": 21 }
+        ]
+      }
+    ]
+  },
+  "codeCountCrossCheck": {
+    "status": "unverified-cross-check-not-used",
+    "note": "A pattern search for codes of the form AN1.1 in the extracted text found these distinct codes. They match the stated competency counts for most subjects and differ for BC, PA, MI, FM, GM, PE, SU, OG, OR, OP and AS. A difference means the pattern missed or added codes, not that the document is wrong. Paediatrics (253 found, 406 stated) needs a person to check. The stated counts are the ones used.",
+    "foundInText": { "AN": 413, "PY": 136, "BC": 82, "PH": 92, "PA": 181, "MI": 73, "FM": 157, "CM": 136, "GM": 528, "PE": 253, "PS": 17, "DR": 48, "SU": 132, "OP": 59, "EN": 63, "OG": 142, "OR": 39, "AS": 51, "RD": 21 }
+  },
+  "notInThisFile": [
+    "Competency codes themselves and their wording.",
+    "Cross-cutting content (Foundation course hours, AETCOM modules, Early Clinical Exposure, clinical posting distribution) beyond the phase table above.",
+    "Anything about the amendments to the 2023 regulations that NMC's page lists after the CBME document."
+  ]
+}
