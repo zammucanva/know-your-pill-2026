@@ -13,8 +13,10 @@ describe("anatomy structure search", () => {
   });
 
   it("searches across systems, ignoring case and outer spaces", () => {
-    const results = searchStructures(index, "  LIVER ");
-    expect(results[0]?.name).toBe("Liver");
+    // The liver is modelled as its eight segments (there is no whole-liver mesh), so a search finds them.
+    const liver = searchStructures(index, "  LIVER ");
+    expect(liver).toHaveLength(8);
+    expect(liver.every((e) => e.systemId === "digestive" && /segment of liver/i.test(e.name))).toBe(true);
     expect(searchStructures(index, "hippocampus").length).toBeGreaterThan(0);
     expect(new Set(searchStructures(index, "left").map((e) => e.systemId)).size).toBeGreaterThan(3);
   });
