@@ -37,7 +37,7 @@ export function MobilePanelTriggers() {
               <SheetTitle>Anatomical systems</SheetTitle>
             </SheetHeader>
             <div className="h-full overflow-y-auto pt-10">
-              <SystemsPanel />
+              <SystemsPanel onStructurePicked={() => setSystemsOpen(false)} />
             </div>
           </SheetContent>
         </Sheet>

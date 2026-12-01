@@ -23,8 +23,11 @@ import { cn } from "@/lib/utils";
  *     system
  * While a search is typed, its results replace both lists. Each list scrolls
  * on its own, so nothing is pushed out of the panel on short screens.
+ *
+ * `onStructurePicked` runs when a structure is chosen from a list (not when a system is opened or
+ * closed), so the phone drawer can close and reveal the model.
  */
-export function SystemsPanel() {
+export function SystemsPanel({ onStructurePicked }: { onStructurePicked?: () => void } = {}) {
   const selectedSystemId = useAnatomyStore((s) => s.selectedSystemId);
   const selectSystem = useAnatomyStore((s) => s.selectSystem);
   const selectStructure = useAnatomyStore((s) => s.selectStructure);
@@ -52,6 +55,17 @@ export function SystemsPanel() {
     if (!systemVisibility[system]) setSystemVisible(system, true);
     selectStructure(entry.partId);
     setFocusTarget(entry.partId);
+    onStructurePicked?.();
+  };
+  // A list pick selects and flies to the structure; picking the selected one again clears it.
+  const pickFromSystem = (entry: StructureEntry, isSelected: boolean) => {
+    if (isSelected) {
+      selectStructure(null);
+      return;
+    }
+    selectStructure(entry.partId);
+    setFocusTarget(entry.partId);
+    onStructurePicked?.();
   };
 
   return (
@@ -189,7 +203,7 @@ export function SystemsPanel() {
               key={selectedSystemId}
               title={systems.find((s) => s.id === selectedSystemId)?.name ?? "Structures"}
               entries={systemEntries}
-              onSelect={(entry, isSelected) => selectStructure(isSelected ? null : entry.partId)}
+              onSelect={pickFromSystem}
               emptyText="Loading the structure list…"
             />
           ) : (

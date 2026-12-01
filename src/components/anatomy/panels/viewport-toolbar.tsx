@@ -34,15 +34,11 @@ export function ViewportToolbar() {
   const viewPreset = useCameraStore((s) => s.viewPreset);
   const setViewPreset = useCameraStore((s) => s.setViewPreset);
   const reset = useCameraStore((s) => s.reset);
-  const explodeLevel = useCameraStore((s) => s.explodeLevel);
-  const setExplodeLevel = useCameraStore((s) => s.setExplodeLevel);
-  const explodePreset = useCameraStore((s) => s.explodePreset);
-  const setExplodePreset = useCameraStore((s) => s.setExplodePreset);
   const selectedStructureId = useAnatomyStore((s) => s.selectedStructureId);
   const setFocusTarget = useCameraStore((s) => s.setFocusTarget);
 
   return (
-    <div className="pointer-events-none absolute inset-0 z-10 flex flex-col justify-between p-2 sm:p-3">
+    <div className="pointer-events-none absolute inset-0 z-10 flex flex-col justify-start p-2 sm:p-3">
       <div className="pointer-events-auto flex flex-wrap items-center justify-between gap-2">
         <div className="glass-panel flex max-w-full flex-wrap items-center gap-1 rounded-xl p-1">
           {VIEW_PRESETS.map((preset) => (
@@ -84,26 +80,47 @@ export function ViewportToolbar() {
           </button>
         </div>
       </div>
-      <div className="pointer-events-auto flex justify-center px-1">
-        <div className="glass-panel flex max-w-full flex-wrap items-center justify-center gap-2 rounded-xl px-2 py-1.5 sm:gap-3 sm:px-3 sm:py-2">
-          <ArrowLeftRight size={14} className="hidden text-[var(--muted-foreground)] sm:block" />
-          <div className="flex items-center gap-1">
-            {EXPLODE_PRESETS.map((preset) => (
-              <button
-                key={preset.id}
-                type="button"
-                onClick={() => setExplodePreset(preset.id)}
-                aria-pressed={explodePreset === preset.id}
-                title={preset.label + " explode"}
-                className={cn(
-                  CHIP_BASE,
-                  explodePreset === preset.id ? CHIP_ACTIVE : CHIP_IDLE
-                )}
-              >
-                {preset.label}
-              </button>
-            ))}
-          </div>
+    </div>
+  );
+}
+
+/**
+ * ExplodeControls: the explode presets and slider.
+ *
+ * It sits below the viewport in normal flow rather than floating over it, so it can never cover the
+ * model's feet or legs, whatever the width or height. The viewport above simply gets a little shorter.
+ * On phones the presets fill the row and the slider gets its own full-width row, with 40px+ touch
+ * targets, and the strip clears the home indicator through the safe-area inset.
+ */
+export function ExplodeControls() {
+  const explodeLevel = useCameraStore((s) => s.explodeLevel);
+  const setExplodeLevel = useCameraStore((s) => s.setExplodeLevel);
+  const explodePreset = useCameraStore((s) => s.explodePreset);
+  const setExplodePreset = useCameraStore((s) => s.setExplodePreset);
+
+  return (
+    <div className="flex shrink-0 justify-center px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-1 sm:px-3">
+      <div className="glass-panel flex w-full max-w-xl flex-wrap items-center justify-center gap-x-3 gap-y-1.5 rounded-xl px-2 py-1.5 sm:w-auto sm:px-3 sm:py-2">
+        <ArrowLeftRight size={14} className="hidden text-[var(--muted-foreground)] sm:block" aria-hidden />
+        <div className="flex w-full items-center gap-1 sm:w-auto">
+          {EXPLODE_PRESETS.map((preset) => (
+            <button
+              key={preset.id}
+              type="button"
+              onClick={() => setExplodePreset(preset.id)}
+              aria-pressed={explodePreset === preset.id}
+              title={preset.label + " explode"}
+              className={cn(
+                CHIP_BASE,
+                "flex min-h-10 flex-1 items-center justify-center sm:min-h-0 sm:flex-none",
+                explodePreset === preset.id ? CHIP_ACTIVE : CHIP_IDLE
+              )}
+            >
+              {preset.label}
+            </button>
+          ))}
+        </div>
+        <div className="flex w-full items-center gap-2 py-2 sm:w-auto sm:py-0">
           <input
             type="range"
             min={0}
@@ -112,9 +129,9 @@ export function ViewportToolbar() {
             value={explodeLevel}
             onChange={(e) => setExplodeLevel(parseFloat(e.target.value))}
             aria-label="Explode level"
-            className="h-1 w-20 cursor-pointer appearance-none rounded-full bg-[var(--secondary)] accent-[var(--brand)] sm:w-32"
+            className="h-1.5 min-w-0 flex-1 cursor-pointer appearance-none rounded-full bg-[var(--secondary)] accent-[var(--brand)] sm:h-1 sm:w-32 sm:flex-none"
           />
-          <span className="hidden w-10 text-right text-xs tabular-nums text-[var(--muted-foreground)] sm:inline">
+          <span className="w-10 text-right text-xs tabular-nums text-[var(--muted-foreground)]">
             {Math.round(explodeLevel * 100)}%
           </span>
         </div>

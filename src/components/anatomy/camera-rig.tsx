@@ -9,6 +9,7 @@ import { useAtlasData } from "@/lib/hooks/use-atlas-data";
 import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { useCameraDistanceStore, ZOOM_LIMITS, type ZoomApi } from "@/lib/anatomy/store/camera-distance-store";
 import { brainCameraPositions } from "@/lib/anatomy/brain-registry";
+import { focusFraming } from "@/lib/anatomy/focus";
 
 const PRESET_POSITIONS: Record<ViewPreset, [number, number, number]> = {
   anterior: [0, 0.9, 3.6],
@@ -166,17 +167,9 @@ export function CameraRig() {
     const part = getPartById(focusTarget);
     if (!part) return;
 
-    const center = new THREE.Vector3()
-      .fromArray(part.bounds[0])
-      .add(new THREE.Vector3().fromArray(part.bounds[1]))
-      .multiplyScalar(0.5);
-
-    const size = new THREE.Vector3().fromArray(part.bounds[1]).sub(
-      new THREE.Vector3().fromArray(part.bounds[0])
-    );
-    const maxDim = Math.max(size.x, size.y, size.z);
-    const offset = maxDim * 2.5 + 0.3;
-    const end = center.clone().add(new THREE.Vector3(offset * 0.7, offset * 0.3, offset * 0.7));
+    const framing = focusFraming(part.bounds);
+    const center = new THREE.Vector3(...framing.center);
+    const end = new THREE.Vector3(...framing.position);
 
     if (reducedMotion) {
       camera.position.copy(end);

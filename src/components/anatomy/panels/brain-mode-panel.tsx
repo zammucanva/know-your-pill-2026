@@ -121,7 +121,7 @@ export function BrainModePanel() {
   const isSearching = query.trim().length > 0;
 
   return (
-    <div className={"kyp-scroll pointer-events-auto absolute left-3 top-14 z-10 flex flex-col overflow-y-auto rounded-2xl " + (collapsed ? "w-52 [&>*:not(:first-child)]:hidden " : "bottom-16 w-72 ") + " border border-[var(--border)] bg-[var(--card)]/95 shadow-[var(--shadow-lift)] backdrop-blur-xl"}>
+    <div className={"kyp-scroll pointer-events-auto absolute left-3 top-14 z-10 flex flex-col overflow-y-auto rounded-2xl " + (collapsed ? "w-52 [&>*:not(:first-child)]:hidden " : "bottom-3 w-72 ") + " border border-[var(--border)] bg-[var(--card)]/95 shadow-[var(--shadow-lift)] backdrop-blur-xl"}>
       {/* Header */}
       <div className="sticky top-0 flex items-center justify-between border-b border-[var(--border)] bg-[var(--card)]/95 px-3 py-2.5 backdrop-blur-xl">
         <div className="flex items-center gap-2">
