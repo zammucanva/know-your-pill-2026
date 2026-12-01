@@ -870,6 +870,19 @@ export const nalmefene: Drug = {
       explanation: "Tripathi's antagonist chapter credits nalmefene with lacking naltrexone's hepatotoxicity, higher oral bioavailability and longer action; Katzung 14e adds that in the USA it is available only intravenously for overdose - together the complete comparison card. Partial agonism is buprenorphine's property, the hepatotoxicity ranking inverts the real difference, and a prodrug-activation claim has no basis for nalmefene.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-nalmefene-01",
+      question: "Nalmefene differs from naltrexone in its approved strategy for alcohol problems. What is it used for?",
+      options: [
+        "Reduction of alcohol consumption in patients who do not require immediate abstinence, taken as needed before drinking",
+        "Abstinence-only therapy like disulfiram",
+        "Treatment of acute alcohol withdrawal seizures",
+        "Prevention of alcohol-induced hypoglycaemia"
+      ],
+      correctIndex: 0,
+      explanation: "Nalmefene is approved in Europe for reducing alcohol consumption rather than mandating abstinence, and it can be taken as needed when the patient anticipates drinking - a 'targeted' approach. It is an opioid antagonist with a longer half-life than naltrexone and greater kappa-receptor affinity.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

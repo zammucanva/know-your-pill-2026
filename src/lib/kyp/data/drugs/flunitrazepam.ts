@@ -926,6 +926,19 @@ export const flunitrazepam: Drug = {
       explanation: "The pair share a chemistry family (triazolo/benzodiazepine platform) but sit at opposite half-life poles with opposite notorieties — long-acting amnesic misuse for flunitrazepam, ultra-short rebound and amnesia for triazolam. Neither is a prodrug of oxazepam.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-flunitrazepam-01",
+      question: "Flunitrazepam is internationally notorious for a specific misuse pattern. What is it?",
+      options: [
+        "It is used as a doping agent in athletes",
+        "It is used to treat opioid overdose",
+        "It is abused as an inhaled solvent",
+        "Surreptitious administration to produce sedation and amnesia before sexual assault"
+      ],
+      correctIndex: 3,
+      explanation: "Flunitrazepam is highly potent, dissolves readily, and produces marked anterograde amnesia, which has made it a notorious drug-facilitated sexual assault agent. It is tightly controlled and not marketed in the United States; the combination of amnesia and detectability problems complicates forensic investigation.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -1877,6 +1877,19 @@ export const paroxetine: Drug = {
       explanation: "The paroxetine–tamoxifen CYP2D6 story (Kelly et al., BMJ 2010) is the canonical example: 2D6 inhibition reduced endoxifen and tracked with higher recurrence/mortality. It is cited in every pharmacogenomics lecture that touches psychopharmacology. The distractors describe real-but-minor or apocryphal interactions.",
       afterSectionId: "neural-pathways",
     },
+    {
+      id: "ds-paroxetine-01",
+      question: "A 68-year-old man on paroxetine develops dry mouth, constipation, blurred vision and urinary hesitancy. Which SSRI property explains this cluster?",
+      options: [
+        "Potent muscarinic (anticholinergic) blockade",
+        "Potent alpha-1 adrenergic blockade",
+        "Strong H1 histamine blockade causing sedation",
+        "Dopamine D2 receptor blockade"
+      ],
+      correctIndex: 0,
+      explanation: "Paroxetine is the most anticholinergic of the SSRIs, producing classical atropinic effects - dry mouth, constipation, blurred vision, urinary retention and cognitive fog. This makes it the least suitable SSRI in older adults and in men with prostatic enlargement, where sertraline or escitalopram are preferred.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
 
   /* End-of-page active recall questions */

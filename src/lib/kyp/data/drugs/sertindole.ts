@@ -950,6 +950,19 @@ export const sertindole: Drug = {
       explanation: "Sertindole's restriction (EU limited-use, ECG monitoring) contrasts with ziprasidone's open marketing, whose caveats are the greatest atypical QTc risk plus the ~500 kcal meal rule — sertindole has no food stipulation. Neither drug is a prodrug, and metabolic leanness is a shared rather than distinguishing feature.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-sertindole-01",
+      question: "Sertindole's clinical availability is severely restricted or withdrawn in many countries because of which effect?",
+      options: [
+        "Agranulocytosis",
+        "Severe hepatotoxicity",
+        "Marked QTc prolongation with serious ventricular arrhythmias",
+        "Retinal pigmentary degeneration"
+      ],
+      correctIndex: 2,
+      explanation: "Sertindole causes pronounced QTc prolongation and was suspended from the market in several countries before being reintroduced under strict cardiac monitoring conditions. It is a useful example in exams of an atypically high receptor-selectivity agent whose cardiac liability limited its use.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

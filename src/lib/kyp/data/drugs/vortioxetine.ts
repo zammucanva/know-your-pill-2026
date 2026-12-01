@@ -904,6 +904,32 @@ export const vortioxetine: Drug = {
       explanation: "Katzung: vortioxetine's teratogenic risks are not known, but like most other antidepressants it is handled as a Category C agent — no proven human teratogenicity, no clean guarantee either — so planning means an individualised risk-benefit discussion rather than automatic withdrawal. Absolute contraindication overstates the data (isotretinoin or warfarin territory), no antidepressant has trial-proven all-trimester safety, and neural-tube-defect causation is not an antidepressant phenomenon.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-vortioxetine-01",
+      question: "Vortioxetine is best described as a multimodal antidepressant with which receptor profile in addition to SERT inhibition?",
+      options: [
+        "5-HT3 and 5-HT7 antagonism plus 5-HT1A and 5-HT1B partial agonism",
+        "D2 and 5-HT2C antagonism only",
+        "Selective NET inhibition with no serotonergic action",
+        "MAO-B inhibition plus NMDA antagonism"
+      ],
+      correctIndex: 0,
+      explanation: "Vortioxetine inhibits SERT and simultaneously modulates several receptors - antagonism at 5-HT3, 5-HT7 and 5-HT1D, and partial agonism at 5-HT1A and 5-HT1B. That multimodal profile is the rationale for its claim of improving cognitive symptoms in depression.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-vortioxetine-02",
+      question: "Vortioxetine is marketed with a particular clinical advantage compared with older SSRIs. What is it?",
+      options: [
+        "It has no sexual dysfunction at any dose",
+        "It is approved for bipolar depression",
+        "It has no nausea because it does not block SERT",
+        "It improves cognitive symptoms such as attention and processing speed in depression"
+      ],
+      correctIndex: 3,
+      explanation: "Vortioxetine has the best evidence among antidepressants for improving cognitive dysfunction - attention, executive function and processing speed - in major depression, and its low sexual dysfunction rates are also an advantage. Nausea is in fact its most common adverse effect, and it is not approved for bipolar depression.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

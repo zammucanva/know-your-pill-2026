@@ -939,6 +939,19 @@ export const zotepine: Drug = {
       explanation: "Tripathi attributes NA reuptake inhibition to zotepine and moderate 5-HT/NA reuptake inhibition to ziprasidone — a transporter flavour rare among antipsychotics. The benzamides act purely at D2/D3 with no reuptake action, and neither the clozapine/olanzapine nor the risperidone/paliperidone pair includes transporter inhibition.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-zotepine-01",
+      question: "Zotepine, a thiepin derivative used mainly in Japan and Europe, is characterised by which adverse-effect profile?",
+      options: [
+        "No metabolic effects and no sedation",
+        "Hyperprolactinaemia without any sedation",
+        "Seizures as the only adverse effect",
+        "Marked weight gain, sedation and anticholinergic effects with notable QT prolongation risk"
+      ],
+      correctIndex: 3,
+      explanation: "Zotepine is a potent D2/5-HT2A antagonist with strong H1 and alpha-1 blockade, producing prominent weight gain, sedation and anticholinergia, and it is associated with QT prolongation as well. It is not used in the US and has limited availability elsewhere.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

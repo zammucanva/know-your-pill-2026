@@ -968,6 +968,19 @@ export const pregabalin: Drug = {
       explanation: "Tripathi lists pregabalin as PREGABA, NEUGABA and TRUEGABA 75 and 150 mg capsules at 75-150 mg BD with a maximum of 600 mg/day. Weekly SR dosing and the enacarbil attribution are inventions — enacarbil is the prodrug of gabapentin, not pregabalin.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-pregabalin-01",
+      question: "Pregabalin is used in several conditions beyond epilepsy. Which set is correct?",
+      options: [
+        "Essential tremor and Parkinson disease",
+        "Bipolar mania and psychosis",
+        "Obsessive-compulsive disorder and panic only",
+        "Neuropathic pain, fibromyalgia and generalised anxiety disorder"
+      ],
+      correctIndex: 3,
+      explanation: "Pregabalin is approved for painful diabetic neuropathy, postherpetic neuralgia, fibromyalgia and generalised anxiety disorder in addition to adjunctive epilepsy use. Because of its alpha-2-delta mechanism and its abuse potential - similar to gabapentin - it is a controlled substance in many countries.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

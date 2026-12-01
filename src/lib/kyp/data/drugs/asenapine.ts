@@ -1017,6 +1017,19 @@ export const asenapine: Drug = {
       explanation: "Asenapine is the class's only antipsychotic delivered sublingually — the 'swallowed tablet fails' pearl. The 3-hour post-injection observation is olanzapine pamoate's rule, the osmotic OROS shell is paliperidone's, and the weekly-count programme belongs to clozapine.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-asenapine-01",
+      question: "Asenapine is not given as a standard oral tablet. What is the correct administration?",
+      options: [
+        "Sublingual only, with nothing eaten or drunk for 10 minutes afterwards",
+        "Intramuscularly once monthly",
+        "Rectally as a suppository",
+        "Intravenously over 1 hour"
+      ],
+      correctIndex: 0,
+      explanation: "Asenapine is a sublingual tablet that dissolves under the tongue and must not be swallowed; eating or drinking within 10 minutes reduces absorption. It has very low oral bioavailability when swallowed because of extensive first-pass metabolism, which is why the sublingual route is mandatory - and why it tastes unpleasantly bitter.",
+      afterSectionId: "quick-facts",
+    },
   ],
   activeRecallQuestions: [
     {

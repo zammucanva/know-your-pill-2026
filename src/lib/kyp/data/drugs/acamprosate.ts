@@ -890,6 +890,32 @@ export const acamprosate: Drug = {
       explanation: "Acamprosate's molecular actions centre on the glutamate-GABA balance - weak NMDA-receptor antagonism with GABAA activation - which targets the hyperglutamatergic craving state left after chronic ethanol (Katzung ch.23). Opioid-replenishment framing describes the system naltrexone modulates (by blocking, not replacing), dopamine-receptor blockade is antipsychotic pharmacology, and acetaldehyde oxidation is disulfiram's target - which it inhibits rather than accelerates.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-acamprosate-01",
+      question: "Acamprosate is used in alcohol dependence. What is its role and timing of initiation?",
+      options: [
+        "It treats acute alcohol withdrawal and is given during withdrawal",
+        "It precipitates a disulfiram-like reaction when alcohol is consumed",
+        "It maintains abstinence in patients who have already stopped drinking, so it is started after withdrawal is complete",
+        "It reverses opioid overdose"
+      ],
+      correctIndex: 2,
+      explanation: "Acamprosate is an anti-craving agent that helps maintain abstinence and reduce drinking days, but it does not treat withdrawal and is started once the patient is abstinent. It is thought to modulate glutamatergic NMDA transmission, which is upregulated after chronic alcohol exposure.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-acamprosate-02",
+      question: "Which practical pharmacokinetic fact about acamprosate matters clinically?",
+      options: [
+        "It is heavily metabolised by the liver and requires dose reduction in cirrhosis",
+        "It is not metabolised and is excreted unchanged by the kidney, so the dose is reduced in renal impairment",
+        "It requires regular blood monitoring for agranulocytosis",
+        "It has a very short half-life requiring four-times-daily dosing"
+      ],
+      correctIndex: 1,
+      explanation: "Acamprosate is not hepatically metabolised - it is eliminated renally unchanged - which makes it attractive in patients with alcoholic liver disease, but the dose must be halved in moderate renal impairment. The standard dose is 666 mg three times daily, and diarrhoea is the most common adverse effect.",
+      afterSectionId: "quick-facts",
+    },
   ],
   activeRecallQuestions: [
     {

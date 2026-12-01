@@ -1853,6 +1853,32 @@ export const bupropion: Drug = {
       explanation: "Bupropion precipitates seizures more than any other standard antidepressant — the risk is dose-related (sharply rising above about 450 mg/day of the older immediate-release form) and concentrated in eating disorders, seizure history and alcohol withdrawal. Mirtazapine's watch-item is sedation and weight gain, sertraline's is GI upset and hyponatraemia, and trazodone's is priapism and orthostasis.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-bupropion-01",
+      question: "Bupropion is contraindicated in a patient with which condition, because of a dose-dependent risk?",
+      options: [
+        "Hypothyroidism",
+        "Bulimia or anorexia nervosa, because of an increased risk of seizures",
+        "Mild hypertension",
+        "Psoriasis"
+      ],
+      correctIndex: 1,
+      explanation: "Bupropion lowers the seizure threshold in a dose-dependent way, and eating disorders are a specific contraindication because of the associated electrolyte disturbance and dramatically increased seizure risk; a history of seizures or abrupt alcohol or benzodiazepine withdrawal is also a contraindication. The seizure risk is why sustained-release doses are capped and why the drug must not be crushed.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-bupropion-02",
+      question: "Which combination of properties makes bupropion an attractive antidepressant for many patients?",
+      options: [
+        "It is a potent SSRI with marked sedation",
+        "It is a MAO inhibitor with dietary restrictions",
+        "It causes the highest rate of weight gain in the class",
+        "It is a norepinephrine-dopamine reuptake inhibitor that does not impair sexual function or cause weight gain, and it aids smoking cessation"
+      ],
+      correctIndex: 3,
+      explanation: "Bupropion inhibits noradrenaline and dopamine reuptake and has no direct serotonergic action, so it is notably free of sexual dysfunction and weight gain - often desirable after SSRI-related problems. It also has approved indications for smoking cessation and seasonal affective disorder, and it is an activating rather than sedating antidepressant.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
 
   /* End-of-page active recall questions */

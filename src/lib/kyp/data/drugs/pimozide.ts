@@ -908,6 +908,32 @@ export const pimozide: Drug = {
       explanation: "Tripathi's preparation table lists pimozide in India as ORAP, NEURAP and PIMODAC 2 and 4 mg tablets. Loxapac is loxapine, Fluanxol is flupenthixol, and Sulpitac is sulpiride — each a real brand of a different batch-mate drug. Small-milligram tablets suit pimozide's high potency and 1 mg/day style titration.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-pimozide-01",
+      question: "Pimozide, a diphenylbutylpiperidine, has a specific niche indication distinct from most antipsychotics. What is it?",
+      options: [
+        "Bipolar depression",
+        "Treatment-resistant schizophrenia",
+        "Delirium in the elderly",
+        "Tourette syndrome with severe tics"
+      ],
+      correctIndex: 3,
+      explanation: "Pimozide is approved for Tourette syndrome and is useful in severe tic disorders refractory to other agents. It also blocks calcium channels, but the clinically important safety point is QTc prolongation - so ECG monitoring is required and CYP3A4 inhibitors such as macrolides are contraindicated.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-pimozide-02",
+      question: "Pimozide must not be co-prescribed with erythromycin or ketoconazole. Why?",
+      options: [
+        "They inhibit CYP3A4, raising pimozide levels and QTc, risking torsades de pointes",
+        "They displace pimozide from protein binding",
+        "They induce CYP3A4 and render pimozide ineffective",
+        "They cause additive agranulocytosis"
+      ],
+      correctIndex: 0,
+      explanation: "Pimozide is metabolised by CYP3A4 and already prolongs the QT interval, so strong CYP3A4 inhibitors such as erythromycin and ketoconazole markedly increase its plasma concentration. The result is greater QTc prolongation and a substantially higher risk of torsades de pointes and sudden cardiac death, which is why these combinations are contraindicated and why baseline and on-treatment ECGs are advised.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

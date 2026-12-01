@@ -984,6 +984,32 @@ export const chlorpromazine: Drug = {
       explanation: "Katzung's overdose profile of phenothiazines: drowsiness proceeding to coma, MIOTIC pupils, decreased reflexes, hypotension and hypothermia - and unlike tricyclics, rarely fatal (the exceptions being thioridazine and mesoridazine). Options A and B are the tricyclic anticholinergic-cardiotoxic picture (mydriasis, QRS widening responsive to bicarbonate). Seizures can occur in both poisonings, so they do not discriminate.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-chlorpromazine-01",
+      question: "Which cluster of adverse effects is characteristic of the low-potency phenothiazine chlorpromazine?",
+      options: [
+        "Sedation, anticholinergic effects, orthostatic hypotension, photosensitivity and corneal/lenticular deposits",
+        "Marked extrapyramidal rigidity with no sedation",
+        "Agranulocytosis and myocarditis",
+        "Hyperprolactinaemia with minimal sedation"
+      ],
+      correctIndex: 0,
+      explanation: "Chlorpromazine is a low-potency phenothiazine, so it produces its effects only at high milligram doses, where its H1, muscarinic and alpha-1 receptor blockade dominates. This gives the characteristic cluster of sedation, anticholinergic effects (dry mouth, constipation, blurred vision, urinary retention), orthostatic hypotension, photosensitivity with dermatitis, and pigmentary corneal and lenticular deposits. High-potency agents such as haloperidol show the opposite profile, with prominent extrapyramidal effects and little of this anticholinergic or sedative burden.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-chlorpromazine-02",
+      question: "Chlorpromazine has a distinctive non-psychiatric use that is examined. Which one?",
+      options: [
+        "Treatment of Parkinson disease tremor",
+        "Intractable hiccough and as an antiemetic",
+        "Treatment of hyperprolactinaemia",
+        "Management of opioid withdrawal"
+      ],
+      correctIndex: 1,
+      explanation: "Chlorpromazine is used for intractable hiccough and as a powerful antiemetic acting on the chemoreceptor trigger zone - a well-known NEET-PG pairing. It worsens rather than treats parkinsonism, since it blocks D2 receptors.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

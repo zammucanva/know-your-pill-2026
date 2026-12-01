@@ -923,6 +923,19 @@ export const zonisamide: Drug = {
       explanation: "Tripathi lists zonisamide as ZONISEP, ZONICARE and ZONIT 50 and 100 mg capsules at 25-100 mg BD with an explicit paediatric caution. Katzung's adult maintenance range is 200-400 mg/day (maximum 600); the monthly SR product and the zidovudine attribution are inventions.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-zonisamide-01",
+      question: "Zonisamide shares a carbonic anhydrase action with topiramate. Which adverse effect is particularly associated with zonisamide in children?",
+      options: [
+        "Agranulocytosis",
+        "Tardive dyskinesia",
+        "Oligohidrosis (reduced sweating), with risk of heat stroke and hyperthermia",
+        "Severe hypertension"
+      ],
+      correctIndex: 2,
+      explanation: "Zonisamide's carbonic anhydrase inhibition reduces sweat production, so children are especially prone to oligohidrosis and dangerous hyperthermia in hot weather - an important counselling point in tropical climates. Like topiramate it also causes weight loss and kidney stones, and it carries a sulfonamide allergy warning.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -1210,6 +1210,32 @@ export const olanzapine: Drug = {
       explanation: "Olanzapine is a broad antagonist at D2, 5-HT2/5-HT3, H1 and M1 receptors, covering several emesis pathways simultaneously — the rationale for its oncology role in refractory CINV. NK1 blockade is aprepitant's mechanism, 5-HT4 agonism is prokinetic (metoclopramide-like) pharmacology, and 5-HT1A agonism misstates olanzapine's serotonergic action.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-olanzapine-01",
+      question: "Among the second-generation antipsychotics, olanzapine carries the highest risk of which adverse effect?",
+      options: [
+        "Agranulocytosis",
+        "QTc prolongation",
+        "Weight gain, hyperglycaemia and dyslipidaemia",
+        "Galactorrhoea"
+      ],
+      correctIndex: 2,
+      explanation: "Olanzapine has the greatest metabolic liability of the second-generation agents, producing substantial weight gain, new-onset diabetes and dyslipidaemia, and requires baseline and periodic monitoring of weight, glucose and lipids. Agranulocytosis belongs to clozapine and hyperprolactinaemia to risperidone.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-olanzapine-02",
+      question: "Olanzapine pamoate is a long-acting injectable with a unique boxed warning. What does it warn about?",
+      options: [
+        "Severe hepatic necrosis",
+        "Agranulocytosis occurring within 24 hours",
+        "Post-injection delirium/sedation syndrome occurring after inadvertent intravascular injection",
+        "Fatal arrhythmia requiring ECG monitoring for 6 months"
+      ],
+      correctIndex: 2,
+      explanation: "Olanzapine pamoate must be given by deep intramuscular gluteal injection with an observation period of at least 3 hours, because inadvertent intravascular delivery can cause post-injection delirium/sedation syndrome - a rapid onset of heavy sedation, confusion and sometimes delirium. The mechanism relates to the drug's high peak levels and its vascular effects.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

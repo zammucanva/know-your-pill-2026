@@ -1717,6 +1717,32 @@ export const sertraline: Drug = {
       explanation: "Tele-MANAS — the Government of India's national tele-mental-health service — runs on 14416, with crisis care escalatable to 112. Know Your Pill's crisis strip carries exactly this trio: 112 (emergency), 14416 (Tele-MANAS), 1800-222-2222 (Poison Control). 104 is the general health helpline, 181 the women's helpline, 1097 the AIDS helpline.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-sertraline-01",
+      question: "A 58-year-old man develops persistent low mood 6 weeks after an acute myocardial infarction. His cardiologist is willing to start an antidepressant but wants the agent with the best cardiac safety evidence. Which SSRI is the drug of choice?",
+      options: [
+        "Citalopram",
+        "Paroxetine",
+        "Sertraline",
+        "Fluvoxamine"
+      ],
+      correctIndex: 2,
+      explanation: "Sertraline is the SSRI of choice in ischaemic heart disease: the SADHART trial showed it is well tolerated with no significant effect on left ventricular ejection fraction or QTc. Citalopram is the wrong choice here because of dose-dependent QTc prolongation, and paroxetine adds anticholinergic burden in a patient who may already be on beta-blockers and nitrates.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-sertraline-02",
+      question: "A 29-year-old woman with recurrent major depressive disorder is 9 weeks pregnant and needs to continue antidepressant therapy. Of the SSRIs, which has the largest body of evidence for safety in pregnancy and is generally preferred?",
+      options: [
+        "Sertraline",
+        "Paroxetine",
+        "Fluoxetine",
+        "Citalopram"
+      ],
+      correctIndex: 0,
+      explanation: "Sertraline has the most extensive pregnancy safety data and the lowest placental transfer of the SSRIs, making it the usual first choice. Paroxetine is specifically avoided in the first trimester because of an association with cardiac septal defects, and fluoxetine has a very long half-life that complicates late-trimester management of neonatal adaptation.",
+      afterSectionId: "top",
+    },
   ],
 
   /* End-of-page active recall questions */

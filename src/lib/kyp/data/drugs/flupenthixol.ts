@@ -909,6 +909,19 @@ export const flupenthixol: Drug = {
       explanation: "The classic teaching separates flupenthixol's low-dose dopaminergic activation — an antidepressant-flavoured effect in withdrawn patients — from full-dose postsynaptic D2 blockade; no serotonergic, MAO-inhibiting or benzodiazepine-receptor mechanism exists for this drug. The same dose-dependence theme is how the benzamide sulpiride changes character with dose.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-flupenthixol-01",
+      question: "Flupenthixol, a thioxanthene, is used at low dose for a paradoxical indication. Which one?",
+      options: [
+        "Low doses are used for Tourette syndrome",
+        "Low-dose flupenthixol has an activating, 'energising' effect used for depressed patients with apathy and fatigue",
+        "Low doses are used for obsessive-compulsive disorder",
+        "Low doses are used for substance withdrawal"
+      ],
+      correctIndex: 1,
+      explanation: "In low doses (often 1-2 mg/day) flupenthixol is used as an activating, mildly thymoleptic agent for depression with apathy or withdrawal, whereas higher doses are antipsychotic. Flupenthixol decanoate is a widely used depot preparation for schizophrenia.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

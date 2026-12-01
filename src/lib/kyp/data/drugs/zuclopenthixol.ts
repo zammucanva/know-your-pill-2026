@@ -909,6 +909,19 @@ export const zuclopenthixol: Drug = {
       explanation: "Zuclopenthixol is Clopixol, supplied as short-acting acetate (Acuphase) and long-acting decanoate formulations — the twin-ester thioxanthene. Fluanxol is flupenthixol's brand, Navane is thiothixene in the USA, and Sulpitac is an Indian sulpiride brand.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-zuclopenthixol-01",
+      question: "Zuclopenthixol is available as both an acetate and a decanoate ester. What is the clinical rationale for the two forms?",
+      options: [
+        "The acetate is the oral form and the decanoate is intravenous",
+        "Both are depots differing only in dose",
+        "The acetate gives rapid, short-lasting sedation for acute agitation, while the decanoate is a long-acting depot for maintenance",
+        "The acetate is a prodrug requiring hepatic activation"
+      ],
+      correctIndex: 2,
+      explanation: "Zuclopenthixol acetate (Acuphase) acts within hours and wears off over 2-3 days, making it useful for acute behavioural disturbance, while zuclopenthixol decanoate releases over weeks for maintenance treatment. Having two esters of the same molecule for acute and maintenance use is the key distinguishing fact.",
+      afterSectionId: "timeline",
+    },
   ],
   activeRecallQuestions: [
     {

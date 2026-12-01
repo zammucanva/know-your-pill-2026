@@ -901,6 +901,19 @@ export const molindone: Drug = {
       explanation: "Parkinsonism appearing 1-4 weeks into antipsychotic therapy (Tripathi) is dose-related D2 blockade in the nigrostriatal pathway — manage with dose reduction, an anticholinergic or a switch. Levodopa is ineffective while D2 receptors are blocked, raising the dose worsens the picture, and NMS requires fever with a marked CPK rise.",
       afterSectionId: "brain-regions",
     },
+    {
+      id: "ds-molindone-01",
+      question: "Molindone, a dihydroindolone, is often described as weight-neutral. Which adverse effect pattern does it show?",
+      options: [
+        "Less weight gain and metabolic disturbance, but a relatively high incidence of extrapyramidal effects",
+        "Very high weight gain with minimal EPS",
+        "No extrapyramidal effects at any dose",
+        "Predominantly anticholinergic with sedation"
+      ],
+      correctIndex: 0,
+      explanation: "Molindone is comparatively free of weight gain and metabolic adverse effects, but because it still blocks D2 receptors in the basal ganglia it carries a significant rate of extrapyramidal effects - a dissociation that makes it a useful example of separated antipsychotic side-effect axes.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

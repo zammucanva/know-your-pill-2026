@@ -845,6 +845,32 @@ export const eszopiclone: Drug = {
       explanation: "Katzung specifically notes that inducers of CYP3A4 such as rifampin increase the hepatic metabolism of eszopiclone, so the hypnotic effect weakens and the dose may need review. Inhibition would raise levels rather than lower them, and renal excretion of unchanged drug is not eszopiclone's route. Grapefruit juice is an intestinal 3A4 inhibitor that raises levels of drugs like suvorexant; it does not rescue an induction interaction.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-eszopiclone-01",
+      question: "Compared with zolpidem, eszopiclone is more useful for which sleep problem because of its longer half-life?",
+      options: [
+        "Sleep-onset initiation only",
+        "Sleep maintenance - reducing nocturnal and early-morning awakenings",
+        "Circadian rhythm disorder in the blind",
+        "Narcolepsy with cataplexy"
+      ],
+      correctIndex: 1,
+      explanation: "Eszopiclone is the S-enantiomer of zopiclone with a half-life of about 6 hours, so it maintains sleep through the night rather than only initiating it. That longer duration also means more next-day sedation, so it is not ideal in older adults or in those who must drive early.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-eszopiclone-02",
+      question: "Which adverse effect is most characteristic of eszopiclone and its parent compound zopiclone?",
+      options: [
+        "Metallic or bitter unpleasant taste",
+        "Agranulocytosis",
+        "Severe constipation",
+        "Photosensitivity rash"
+      ],
+      correctIndex: 0,
+      explanation: "A metallic or bitter taste is the signature adverse effect of the cyclopyrrolone Z-drugs, eszopiclone and zopiclone, reported by a large proportion of patients and a common reason for discontinuation. It reflects the drugs' distinct cyclopyrrolone structure rather than any GABA-related effect.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -999,6 +999,32 @@ export const lurasidone: Drug = {
       explanation: "Strong CYP3A4 inducers — rifampicin, carbamazepine — are contraindicated with lurasidone because induced metabolism drops exposure below therapeutic range: the mirror image of the ketoconazole interaction. Paroxetine's 2D6 inhibition is the brexpiprazole issue, and omeprazole's 2C19 effect is irrelevant to this drug.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-lurasidone-01",
+      question: "Lurasidone is particularly favoured in bipolar depression partly because of which combination of properties?",
+      options: [
+        "Marked sedation and weight gain with strong anticholinergic action",
+        "Strong hyperprolactinaemic effect useful in mania",
+        "Very long half-life allowing once-monthly dosing",
+        "Good evidence in bipolar depression with a comparatively low metabolic burden"
+      ],
+      correctIndex: 3,
+      explanation: "Lurasidone has a solid evidence base in bipolar depression with relatively little weight gain, hyperglycaemia or lipid disturbance, and it also produces minimal prolactin elevation. Its practical drawback is that it must be taken with food, typically at least 350 calories, to be adequately absorbed.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-lurasidone-02",
+      question: "What is the essential administration instruction for lurasidone?",
+      options: [
+        "Take on an empty stomach at least 2 hours before food",
+        "Take with a meal providing at least 350 calories - absorption roughly doubles with food",
+        "Crush the tablet and mix with water",
+        "Take only at bedtime because of sedation"
+      ],
+      correctIndex: 1,
+      explanation: "Lurasidone's oral bioavailability rises substantially when it is taken with food, so it must be given with a meal of at least 350 calories; taking it fasting can markedly reduce exposure. This food requirement is a practical counselling point that patients commonly get wrong.",
+      afterSectionId: "quick-facts",
+    },
   ],
   activeRecallQuestions: [
     {

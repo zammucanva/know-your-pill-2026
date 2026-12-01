@@ -897,6 +897,32 @@ export const nefazodone: Drug = {
       explanation: "For SSRI-induced sexual dysfunction the switch trio is bupropion, mirtazapine or nefazodone; with prominent insomnia and normal LFTs, nefazodone's sedation plus minimal sexual dysfunction makes it the textbook pick. Fluoxetine and venlafaxine would reproduce the sexual problem, and clomipramine — a potent SERT-blocking TCA — is among the worst offenders.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-nefazodone-01",
+      question: "Nefazodone was largely withdrawn from European markets because of which serious adverse effect?",
+      options: [
+        "Torsades de pointes",
+        "Agranulocytosis",
+        "Hepatotoxicity, including rare fulminant hepatic failure",
+        "Interstitial nephritis"
+      ],
+      correctIndex: 2,
+      explanation: "Nefazodone carries a boxed warning for hepatotoxicity and was withdrawn in Europe after reports of liver failure; in the US it remains available but is rarely used. Its mechanism is 5-HT2A antagonism combined with serotonin and noradrenaline reuptake blockade.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-nefazodone-02",
+      question: "Nefazodone is a potent inhibitor of which enzyme, creating a clinically important interaction with drugs such as simvastatin and triazolam?",
+      options: [
+        "CYP1A2",
+        "CYP2C9",
+        "CYP3A4",
+        "CYP2E1"
+      ],
+      correctIndex: 2,
+      explanation: "Nefazodone strongly inhibits CYP3A4, so it raises levels of CYP3A4 substrates such as simvastatin (myopathy/rhabdomyolysis), triazolam (excess sedation) and certain calcium channel blockers. This makes it one of the most interaction-prone antidepressants.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

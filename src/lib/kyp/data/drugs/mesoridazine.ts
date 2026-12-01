@@ -894,6 +894,19 @@ export const mesoridazine: Drug = {
       explanation: "Antipsychotic poisonings are rarely fatal, with the exception of mesoridazine and thioridazine, whose lethal effects are ventricular tachyarrhythmias — managed like TCA overdose (Katzung). Fulminant hepatic failure is the nefazodone story, and the other pairs misattribute toxicities.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-mesoridazine-01",
+      question: "Mesoridazine was withdrawn from the US market in 2004. Why?",
+      options: [
+        "Cardiotoxicity - dose-related QTc prolongation and serious ventricular arrhythmias",
+        "Hepatotoxicity",
+        "Agranulocytosis",
+        "Severe aplastic anaemia"
+      ],
+      correctIndex: 0,
+      explanation: "Mesoridazine - actually the active metabolite of thioridazine - was withdrawn because of dose-dependent QTc prolongation and reports of serious ventricular arrhythmias. Its withdrawal is a landmark example of drug safety action taken for cardiac rather than hepatic or haematological reasons.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

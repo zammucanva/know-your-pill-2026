@@ -1017,6 +1017,19 @@ export const mianserin: Drug = {
       explanation: "Tripathi's key point: mianserin has caused seizures in overdose, but its overdose fatality is low — management is supportive, in sharp contrast to TCA overdose with QRS-widening arrhythmias. There is no specific antidote for mianserin and diuresis plays no role; the contrast with TCAs is exactly what the exam is testing.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-mianserin-01",
+      question: "Mianserin is a tetracyclic antidepressant whose therapeutic action relies mainly on alpha-2 adrenergic autoreceptor antagonism. Which rare but serious adverse effect requires blood count monitoring?",
+      options: [
+        "Aplastic anaemia only in overdose",
+        "Methaemoglobinaemia",
+        "Agranulocytosis",
+        "Haemolytic anaemia"
+      ],
+      correctIndex: 2,
+      explanation: "Mianserin can cause agranulocytosis, typically in the first few months of treatment, so patients are advised to report fever or sore throat and blood counts are checked if that occurs. Mirtazapine, its closely related successor, essentially lacks this risk.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

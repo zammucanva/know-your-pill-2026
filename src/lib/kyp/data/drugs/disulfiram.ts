@@ -952,6 +952,32 @@ export const disulfiram: Drug = {
       explanation: "Tripathi teaches a disulfiram-like intolerance to alcohol with metronidazole (manufacturers advise against drinking during therapy) and describes hot flushing with a disulfiram-like reaction when procarbazine meets alcohol - the classic exam pair. Paracetamol, ondansetron, the antidiabetics and the plain beta-lactam/macrolide antibiotics carry no such alcohol-reaction teaching, making each distractor a real drug but wrong for this question.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-disulfiram-01",
+      question: "Disulfiram deters drinking by which mechanism?",
+      options: [
+        "It blocks opioid receptors",
+        "It blocks dopamine D2 receptors",
+        "It enhances GABA-A receptor activity",
+        "It irreversibly inhibits aldehyde dehydrogenase, so acetaldehyde accumulates after alcohol and produces flushing, tachycardia, hypotension and vomiting"
+      ],
+      correctIndex: 3,
+      explanation: "Disulfiram inhibits aldehyde dehydrogenase, the enzyme that clears acetaldehyde; drinking then produces a rapid acetaldehyde surge with flushing, throbbing headache, tachycardia, hypotension, nausea and vomiting - the disulfiram reaction. It is a deterrent requiring full commitment, since it is ineffective if the patient simply stops taking it.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-disulfiram-02",
+      question: "Which hidden source of alcohol can trigger an unintended disulfiram reaction, and what else must be avoided?",
+      options: [
+        "Only beer and wine matter",
+        "Only spirits cause a reaction",
+        "No other substances interact with disulfiram",
+        "Alcohol-containing preparations such as cough syrups, mouthwashes, aftershaves and some sauces, plus metronidazole and other interacting drugs"
+      ],
+      correctIndex: 3,
+      explanation: "Even small amounts of alcohol in cough syrups, mouthwash, sauces, vinegars or topical preparations can provoke a reaction, so patients must be counselled explicitly. Disulfiram also inhibits other enzymes, causing serious interactions with metronidazole, warfarin, phenytoin and isoniazid, and it is itself hepatotoxic.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

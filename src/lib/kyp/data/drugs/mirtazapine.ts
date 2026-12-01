@@ -1816,6 +1816,32 @@ export const mirtazapine: Drug = {
       explanation: "The classic weight contrast: mirtazapine drives appetite and weight UP (H1 plus 5-HT2C blockade) — ideal for the cachectic-anorexic patient, hazardous in metabolic syndrome; bupropion is weight-neutral-to-LOSS and even helps obesity, but would deepen the underweight patient's problem. Asserting weight-neutrality for either drug ignores their most examinable metabolic signatures.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-mirtazapine-01",
+      question: "Mirtazapine is a NaSSA. Which mechanism explains its antidepressant action?",
+      options: [
+        "Direct SERT inhibition",
+        "Irreversible MAO-A inhibition",
+        "Dopamine D2 partial agonism",
+        "Blockade of alpha-2 adrenergic autoreceptors, which increases noradrenaline and serotonin release, plus 5-HT2 and 5-HT3 blockade"
+      ],
+      correctIndex: 3,
+      explanation: "Mirtazapine blocks presynaptic alpha-2 autoreceptors, removing the negative feedback on noradrenaline and serotonin release; it also blocks 5-HT2 and 5-HT3 receptors, which is why it causes little nausea or sexual dysfunction but marked sedation. It does not inhibit monoamine reuptake at clinically relevant concentrations.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-mirtazapine-02",
+      question: "A 61-year-old with depression has severe insomnia, poor appetite and 6 kg weight loss, and is troubled by sexual dysfunction on his previous SSRI. Which antidepressant offers the most appropriate combination of effects?",
+      options: [
+        "Mirtazapine",
+        "Fluoxetine",
+        "Bupropion",
+        "Sertraline"
+      ],
+      correctIndex: 0,
+      explanation: "Mirtazapine's H1 blockade promotes sleep and appetite with weight gain, and its lack of meaningful SERT inhibition means minimal sexual dysfunction - a rational choice for a depressed, underweight, insomniac patient. Bupropion would worsen insomnia and weight loss, while SSRIs commonly impair sexual function.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
 
   /* End-of-page active recall questions */

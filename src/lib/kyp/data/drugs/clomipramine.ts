@@ -1960,6 +1960,32 @@ export const clomipramine: Drug = {
       explanation: "Clomipramine brings anticholinergic load, weight gain, dose-related seizures, cardiac conduction risk and lethal overdose potential — a poor trade for a small efficacy margin, and a frankly poor choice for this seizure-history patient. Anti-OCD onset is similarly delayed (weeks to months) for both drug types, there is no under-40 contraindication, and clomipramine's placebo-controlled evidence is extensive. The transferable principle: first-line status in psychiatry is usually decided by the safety-tolerability column, not the efficacy column.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-clomipramine-01",
+      question: "Which TCA is the most serotonergic member of the class and has the strongest evidence base in obsessive-compulsive disorder?",
+      options: [
+        "Desipramine",
+        "Nortriptyline",
+        "Clomipramine",
+        "Amoxapine"
+      ],
+      correctIndex: 2,
+      explanation: "Clomipramine is the most potent SERT blocker among the TCAs and is the one with a long-standing OCD indication, tested against placebo in the classic clomipramine collaborative studies. SSRIs have since become first-line because of their better tolerability, but clomipramine remains a recognised second-line agent.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-clomipramine-02",
+      question: "At doses above roughly 250 mg per day, clomipramine carries a notably increased risk of which serious adverse effect?",
+      options: [
+        "Agranulocytosis",
+        "Generalised seizures",
+        "Priapism",
+        "Pulmonary fibrosis"
+      ],
+      correctIndex: 1,
+      explanation: "Clomipramine lowers the seizure threshold, and the risk of generalised seizures rises steeply above about 250 mg/day, so the dose is capped. Priapism is the signature risk of trazodone, not clomipramine, and agranulocytosis belongs to mianserin and clozapine.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
 
   /* End-of-page active recall questions */

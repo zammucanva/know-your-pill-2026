@@ -1011,6 +1011,19 @@ export const trimipramine: Drug = {
       explanation: "Overdose danger comes from the same receptor actions and myocardial sodium-channel blockade that produce side effects — none of which requires reuptake inhibition — so trimipramine overdose still demands ECG monitoring and bicarbonate if conduction widens. 'Weak reuptake, weak toxicity' is the seductive trap this question exists to kill; the metabolite claim and the sedation-only claim are both false. Class membership, not transporter potency, sets the overdose protocol.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-trimipramine-01",
+      question: "Trimipramine is an unusual TCA because its antidepressant effect is not primarily explained by reuptake inhibition. Which description fits?",
+      options: [
+        "It is a selective SERT inhibitor like an SSRI",
+        "It is a MAO-A inhibitor",
+        "It is a dopamine D2 partial agonist",
+        "It strongly blocks H1 and muscarinic receptors with minimal monoamine reuptake blockade, and is used mainly for its sedative properties"
+      ],
+      correctIndex: 3,
+      explanation: "Trimipramine is a sedating TCA whose reuptake inhibition is weak; its clinical use rests largely on strong H1 and muscarinic blockade, giving marked sedation and good sleep effects. Its prominent sedative action also helps with treatment-emergent insomnia rather than through classic monoamine mechanisms.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

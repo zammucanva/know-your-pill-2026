@@ -858,6 +858,19 @@ export const milnacipran: Drug = {
       explanation: "Noradrenergic SNRIs raise BP; starting one on top of uncontrolled hypertension invites strokes and cardiac strain — control the BP first (or choose a class without noradrenergic load), then reassess. Rechecking in a month concedes a month of uncontrolled hypertension, routine beta-blocker 'cover' is not standard practice, and duloxetine at 120 mg is neither BP-neutral nor an MDD dosing point. Cardiovascular safety gates every SNRI prescription.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-milnacipran-01",
+      question: "How does milnacipran differ from the other SNRIs such as venlafaxine and duloxetine?",
+      options: [
+        "It is the only SNRI that blocks dopamine reuptake",
+        "It is relatively more noradrenergic than serotonergic - it blocks NE reuptake more potently than 5-HT reuptake",
+        "It is a prodrug requiring hepatic activation",
+        "It is a selective D2 receptor partial agonist"
+      ],
+      correctIndex: 1,
+      explanation: "Most SNRIs are more serotonergic than noradrenergic, but milnacipran reverses this - it inhibits noradrenaline reuptake more potently than serotonin reuptake. That profile underlies its use in fibromyalgia, where noradrenergic descending inhibition of pain is the therapeutic target.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

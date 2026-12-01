@@ -101,14 +101,14 @@ describe("NEET PG question session (authored questions only)", () => {
     return b;
   };
 
-  test("every medication has a session built only from its authored quizzes and Stahl questions (1824 questions)", () => {
+  test("every medication has a session built only from its authored quizzes and Stahl questions (2008 questions)", () => {
     let quiz = 0;
     let bank = 0;
     for (const { d, l } of all) {
       const b = qs(l);
       expect(b.skipped).toBe(0);
       expect(b.questions.length).toBeGreaterThanOrEqual(12);
-      expect(b.questions.length).toBeLessThanOrEqual(21);
+      expect(b.questions.length).toBeLessThanOrEqual(23); // sertraline: 20 quizzes + 3 Stahl
       quiz += b.questions.filter((q) => q.origin === "authored-quiz").length;
       bank += b.questions.filter((q) => q.origin === "stahl-bank").length;
       expect(b.questions.filter((q) => q.origin === "authored-quiz").length).toBe(d.microQuizzes?.length ?? 0);
@@ -118,7 +118,7 @@ describe("NEET PG question session (authored questions only)", () => {
         expect(q.correctIndex).toBeLessThan(q.options.length);
       }
     }
-    expect([quiz, bank]).toEqual([1644, 180]);
+    expect([quiz, bank]).toEqual([1828, 180]);
   });
 
   test("answer keys, options and rationales are the authored values; none is invented or null today", () => {
@@ -496,7 +496,7 @@ describe("topic feedback, revision path and labelled sources", () => {
         if (q.category?.basis === "quiz-section") expect(["mechanism", "timeline", "side-effects", "monitoring", "contraindications", "interactions", "clinical-uses", "evidence-practice"]).toContain(q.category.id);
       }
     }
-    expect(total).toBe(1824);
+    expect(total).toBe(2008); // 1,824 + 184 reviewed
     expect(tagged).toBeGreaterThan(0);
     expect(tagged).toBeLessThan(total); // untagged questions stay ungrouped, not guessed
   });

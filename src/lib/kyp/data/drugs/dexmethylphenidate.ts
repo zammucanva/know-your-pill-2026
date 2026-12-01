@@ -894,6 +894,19 @@ export const dexmethylphenidate: Drug = {
       explanation: "The teachable core is the enantiomer franchise: d-threo isolation, half-dose equivalence and unchanged indication — the same reasoning template as escitalopram and levomilnacipran. Pregnancy categorisation of stimulants is not the pearl here, the anti-misuse prodrug story is lisdexamfetamine's, and irreversible transporter/VMAT2 blockade describes no clinical drug in this class.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-dexmethylphenidate-01",
+      question: "Dexmethylphenidate is used at about half the dose of racemic methylphenidate. Why?",
+      options: [
+        "It is a different drug class entirely",
+        "It has much lower potency but better absorption",
+        "It is a prodrug",
+        "It is the d-threo enantiomer, which is the pharmacologically active form; the l-isomer contributes little"
+      ],
+      correctIndex: 3,
+      explanation: "Methylphenidate is a racemate of threo enantiomers, and essentially all the dopamine transporter blocking activity resides in the d-threo enantiomer - marketed as dexmethylphenidate. Because the inactive l-isomer is removed, a roughly half-sized dose gives equivalent effect with a similar adverse-effect profile.",
+      afterSectionId: "quick-facts",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -860,6 +860,32 @@ export const ketamine: Drug = {
       explanation: "Katzung: ketamine relaxes bronchial smooth muscle and spares respiratory reflexes — a desirable adjunct in reactive airways — while centrally mediated sympathetic stimulation transiently raises blood pressure, heart rate and cardiac output, and it is a cerebral vasodilator increasing CBF and CMRO2, hence caution with raised intracranial pressure. The other options invert both the respiratory and the haemodynamic profile.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-ketamine-01",
+      question: "Ketamine has attracted major interest in psychiatry for which property?",
+      options: [
+        "A slow antidepressant effect requiring 6 weeks like SSRIs",
+        "A rapid antidepressant effect, often evident within hours, in treatment-resistant depression",
+        "Anxiolysis without any psychoactive effect",
+        "Reversal of antipsychotic-induced parkinsonism"
+      ],
+      correctIndex: 1,
+      explanation: "A single sub-anaesthetic dose of ketamine can produce substantial antidepressant effects within hours to a day, unlike conventional antidepressants which take weeks - supporting glutamatergic and neuroplasticity hypotheses of depression. Esketamine, the S-enantiomer, is approved as an intranasal adjunct for treatment-resistant depression under supervision.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-ketamine-02",
+      question: "A patient receiving ketamine for depression develops vivid disembodied sensations and a feeling of floating outside the body. What is this effect called and how is a similar effect managed during anaesthesia?",
+      options: [
+        "Emergence delirium (dissociation); it is blunted by co-administering a benzodiazepine such as midazolam",
+        "Neuroleptic malignant syndrome; treat with dantrolene",
+        "Serotonin syndrome; treat with cyproheptadine",
+        "Tardive dyskinesia; treat with benztropine"
+      ],
+      correctIndex: 0,
+      explanation: "Ketamine produces dissociative, out-of-body experiences via NMDA blockade, termed emergence reactions, which can be distressing and are attenuated by benzodiazepines such as midazolam. Other key concerns are transient blood pressure elevation, abuse potential, and ketamine-associated cystitis with chronic use.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

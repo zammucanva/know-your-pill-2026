@@ -966,6 +966,19 @@ export const gabapentin: Drug = {
       explanation: "Tripathi lists gabapentin as NEURONTIN 300 and 400 mg capsules and GABANTIN, GABAPIN 100/300/400 mg capsules, with a starting dose of 300 mg once daily titrated to 300-600 mg TDS. The 2 mg tablet and weekly syrup are inventions, and GABANTIN is plain gabapentin, not the enacarbil prodrug.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-gabapentin-01",
+      question: "Gabapentin's name is misleading. What is its actual mechanism of action?",
+      options: [
+        "Direct GABA-B receptor agonism",
+        "Inhibition of GABA transaminase",
+        "Binding to the alpha-2-delta subunit of voltage-gated calcium channels, reducing excitatory neurotransmitter release",
+        "Blockade of sodium channels only"
+      ],
+      correctIndex: 2,
+      explanation: "Despite the name, gabapentin does not act on GABA receptors or alter GABA metabolism measurably; it binds the alpha-2-delta auxiliary subunit of presynaptic voltage-gated calcium channels, reducing calcium influx and excitatory transmitter release. This is the same mechanism as pregabalin and explains its use in neuropathic pain as well as epilepsy.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

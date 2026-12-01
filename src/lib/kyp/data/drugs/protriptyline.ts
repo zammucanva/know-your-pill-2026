@@ -1019,6 +1019,19 @@ export const protriptyline: Drug = {
       explanation: "The correct row is the class table verbatim: clomipramine owns SERT, desipramine owns NET, nortriptyline owns cardiac tolerability. Every distractor swaps exactly one or two tags — desipramine is the least serotonergic of its row, protriptyline the least sedating, maprotiline the seizure champion, doxepin the H1 champion. When three of four options are tag-swapped versions of the truth, only systematic recall of the class table survives.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-protriptyline-01",
+      question: "A patient taking protriptyline complains of insomnia and agitation. Which property of this TCA explains it?",
+      options: [
+        "It is the most sedating TCA and paradoxically causes rebound wakefulness",
+        "It blocks histamine H1 receptors strongly",
+        "It is a potent muscarinic agonist",
+        "It is the most activating, least sedating TCA"
+      ],
+      correctIndex: 3,
+      explanation: "Protriptyline is the least sedating and most activating TCA, so it tends to cause insomnia, restlessness and agitation and is best given in the morning. It is the pharmacodynamic opposite of trimipramine or amitriptyline, which are used at night precisely for their sedation.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

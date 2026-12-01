@@ -785,6 +785,19 @@ export const guanfacine: Drug = {
       explanation: "The non-stimulant, unscheduled nature of guanfacine is the counselling advantage when families fear stimulant dependence — but its cost is the sympatholytic adverse-effect cluster requiring pulse and BP vigilance with slow titration. It is not a stimulant, its adverse effects are real, and its onset is gradual rather than methylphenidate-fast.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-guanfacine-01",
+      question: "Guanfacine is preferred over clonidine for some patients with ADHD because of which property?",
+      options: [
+        "It is a selective alpha-2A agonist with less sedation, less hypotension and fewer withdrawal effects",
+        "It is a dopamine D2 partial agonist",
+        "It has a much shorter half-life, allowing finer titration",
+        "It is a selective noradrenaline reuptake inhibitor"
+      ],
+      correctIndex: 0,
+      explanation: "Guanfacine selectively targets the alpha-2A subtype, and the alpha-2A receptor is the one linked to prefrontal cortical function; this yields better tolerability with less sedation and less hypotension than clonidine's broader alpha-2 action, and it is markedly longer acting. It is an approved non-stimulant option for ADHD.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

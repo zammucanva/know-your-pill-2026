@@ -1265,6 +1265,19 @@ export const clozapine: Drug = {
       explanation: "Hypersalivation (sialorrhoea) is a characteristic paradox of clozapine — despite antimuscarinic properties, Tripathi notes it induces hypersalivation, attributed to central actions and impaired nocturnal swallowing — and it is managed supportively rather than by stopping an otherwise working drug. Marrow failure announces itself as fever and neutropenia, dry mouth is the opposite complaint, and drooling is no seizure prodrome.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-clozapine-02",
+      question: "A patient with schizophrenia has failed adequate trials of two different antipsychotics with persistent auditory hallucinations. What is the evidence-based next step?",
+      options: [
+        "Start clozapine",
+        "Add a second typical antipsychotic",
+        "Increase the current antipsychotic to the maximum dose",
+        "Start lithium augmentation"
+      ],
+      correctIndex: 0,
+      explanation: "Clozapine is the only antipsychotic with established superior efficacy in treatment-resistant schizophrenia, defined as failure of two adequate antipsychotic trials, and it also reduces suicidality. It is underused largely because of the monitoring burden; augmenting a first-generation agent or simply raising the dose is not supported by trial evidence.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

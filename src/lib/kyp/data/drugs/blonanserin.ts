@@ -939,6 +939,19 @@ export const blonanserin: Drug = {
       explanation: "Blonanserin is the receptor-clean D2/5-HT2A antagonist — no 5-HT1A, alpha-1 or H1 — distinguishing it from iloperidone (strong alpha-1), quetiapine (H1/M1-dominant) and cariprazine (D3 partial agonist). Each distractor maps to a real competitor's fingerprint.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-blonanserin-01",
+      question: "Blonanserin is a Japanese-developed antipsychotic whose receptor selectivity differs from most atypicals. What is its profile?",
+      options: [
+        "Broad receptor blockade causing heavy sedation",
+        "Pure 5-HT2A inverse agonism",
+        "Selective D2 and 5-HT2A antagonism with minimal H1, muscarinic and alpha-1 activity, giving comparatively little sedation and weight gain",
+        "Selective D4 agonism"
+      ],
+      correctIndex: 2,
+      explanation: "Blonanserin is a relatively selective D2/5-HT2A antagonist with little affinity for H1, muscarinic or alpha-1 receptors, so sedation and metabolic disturbance are modest compared with olanzapine or quetiapine. Like other D2 blockers it can still raise prolactin and cause extrapyramidal effects.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

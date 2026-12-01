@@ -1034,6 +1034,32 @@ export const doxepin: Drug = {
       explanation: "It is pure receptor-affinity logic: doxepin's H1 affinity is its strongest binding property, so hypnotic H1 occupancy happens at a fraction of the concentration needed to inhibit the monoamine transporters — hence the 3-6 mg hypnotic versus antidepressant doses an order of magnitude higher. Doxepin does have an active demethylated metabolite, but it is not a bedtime-specific 'hypnotic switch'; the barrier and circadian claims are inventions. This question pattern — affinity versus exposure — recurs for every low-dose repurposing story.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-doxepin-01",
+      question: "At a dose of 3-6 mg at bedtime, doxepin has a specific FDA-approved indication. What is it?",
+      options: [
+        "Fibromyalgia",
+        "Panic disorder",
+        "Insomnia, particularly sleep maintenance",
+        "Neuropathic pain"
+      ],
+      correctIndex: 2,
+      explanation: "Very low dose doxepin (3 mg and 6 mg) is FDA-approved for insomnia characterised by difficulty staying asleep - at these doses antihistamine H1 blockade dominates without meaningful reuptake inhibition. The same structure at antidepressant doses (75-300 mg) causes substantial anticholinergic and cardiac effects.",
+      afterSectionId: "top",
+    },
+    {
+      id: "ds-doxepin-02",
+      question: "Among the TCAs, doxepin is distinguished by which receptor property?",
+      options: [
+        "Strong dopamine D2 antagonism",
+        "Selective noradrenaline reuptake inhibition with no sedation",
+        "Irreversible monoamine oxidase inhibition",
+        "The highest histamine H1 receptor affinity, explaining its marked sedation and weight gain"
+      ],
+      correctIndex: 3,
+      explanation: "Doxepin has the highest H1 affinity among the TCAs, which is exactly why it produces prominent sedation and weight gain - and why it could be repurposed at micro-doses for insomnia. That strong H1 binding is a pharmacodynamic hallmark worth remembering for exam questions on sedating antidepressants.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -881,6 +881,32 @@ export const donepezil: Drug = {
       explanation: "Katzung's replacement logic: donepezil keeps tacrine's (marginal) benefit without the hepatic toxicity, adds ~70 h once-daily pharmacokinetics and severity-spanning use. All the newer agents act centrally (option A false), MAO inhibition is not in the profile, and all three modern AChE inhibitors — DONECEPT, GALAMER, RIVAMER — are Indian-market brands per Tripathi.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-donepezil-01",
+      question: "Donepezil is the most widely used cholinesterase inhibitor in Alzheimer disease. Which statement about its indications and adverse effects is correct?",
+      options: [
+        "It is approved only for mild disease and has no cardiac effects",
+        "It is a nicotinic receptor antagonist",
+        "It is used mainly for Parkinson disease psychosis",
+        "It is approved for mild, moderate and severe Alzheimer disease; adverse effects include nausea, diarrhoea, bradycardia and syncope"
+      ],
+      correctIndex: 3,
+      explanation: "Donepezil is approved across all stages of Alzheimer disease and is once daily, which drives its popularity; its cholinergic excess effects are nausea, vomiting, diarrhoea, anorexia and vivid dreams, plus bradycardia and syncope. That cardiac effect means caution in patients with sick sinus syndrome or heart block.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-donepezil-02",
+      question: "A 23 mg sustained-release donepezil formulation exists for severe Alzheimer disease. What is the main practical caveat versus the 10 mg dose?",
+      options: [
+        "It has no additional benefit and no more side effects",
+        "It must be given twice daily",
+        "It produces significantly more gastrointestinal adverse effects such as nausea, vomiting and diarrhoea without clearly greater efficacy",
+        "It is safer than 10 mg"
+      ],
+      correctIndex: 2,
+      explanation: "The 23 mg sustained-release donepezil tablet produces significantly more gastrointestinal adverse effects - especially nausea, vomiting and diarrhoea - while giving only marginal extra cognitive benefit over 10 mg. It is reserved for moderate-to-severe Alzheimer disease in patients already established on 10 mg, so the higher dose trades tolerability for very little additional efficacy.",
+      afterSectionId: "quick-facts",
+    },
   ],
   activeRecallQuestions: [
     {

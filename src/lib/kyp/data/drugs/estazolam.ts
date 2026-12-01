@@ -907,6 +907,19 @@ export const estazolam: Drug = {
       explanation: "Oxidatively-cleared benzodiazepines such as estazolam are CYP3A4 substrates; ketoconazole's strong inhibition raises levels and sedation. The glucuronidation exemption belongs to the LOT trio, induction would need a drug like rifampicin or carbamazepine, and grapefruit is itself a 3A4 inhibitor — the exact thing to avoid.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-estazolam-01",
+      question: "Estazolam belongs to which subgroup of benzodiazepines and is used for what?",
+      options: [
+        "A long-acting anticonvulsant for absence seizures",
+        "A triazolobenzodiazepine used as an intermediate-acting hypnotic for insomnia",
+        "A benzodiazepine antagonist for overdose",
+        "A short-acting agent for procedural sedation"
+      ],
+      correctIndex: 1,
+      explanation: "Estazolam is a triazolobenzodiazepine, structurally related to alprazolam and triazolam, with an intermediate half-life and use as a hypnotic for insomnia. The triazolo ring is responsible for the high potency shared by this subgroup.",
+      afterSectionId: "top",
+    },
   ],
   activeRecallQuestions: [
     {

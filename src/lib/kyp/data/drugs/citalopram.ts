@@ -1773,6 +1773,19 @@ export const citalopram: Drug = {
       explanation: "Citalopram is the overdose outlier among SSRIs: dose-related QTc prolongation with a few recorded fatalities is why Tripathi flags it for patients likely to attempt suicide, and why the FDA imposed the 40 mg/20 mg caps in 2011. Sertraline — not citalopram — actually holds the best cardiac-safety data, and fluoxetine is among the safest in overdose; the SSRIs' overdose safety is what displaced TCAs. Escitalopram's QT signal is smaller than its parent's, though it shares the mechanism.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-citalopram-02",
+      question: "A patient is known to be a CYP2C19 poor metaboliser. What is the appropriate maximum citalopram dose?",
+      options: [
+        "80 mg/day",
+        "20 mg/day",
+        "60 mg/day",
+        "40 mg/day"
+      ],
+      correctIndex: 1,
+      explanation: "CYP2C19 poor metabolisers clear citalopram slowly, so levels - and QTc risk - rise disproportionately; the maximum is therefore halved to 20 mg/day. The same 20 mg cap applies in adults over 60, in hepatic impairment, and with cimetidine.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
 
   /* End-of-page active recall questions */

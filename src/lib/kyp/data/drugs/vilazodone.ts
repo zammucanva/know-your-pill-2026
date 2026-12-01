@@ -883,6 +883,19 @@ export const vilazodone: Drug = {
       explanation: "The tamoxifen claim is the false one: vilazodone is a CYP substrate, not a potent inhibitor — Katzung states it is neither a potent inhibitor nor a strong inducer of any isoenzyme (it may mildly induce CYP2C19). The strong-2D6-inhibitor warning that matters for tamoxifen belongs to paroxetine and fluoxetine. The other statements are all correct: 3A4-dominant metabolism with minor 2C19/2D6 contribution, roughly 1% renal excretion unchanged, and sharply increased absorption with a fatty meal.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-vilazodone-01",
+      question: "Vilazodone is sometimes classified as an SPARI. What combination of actions defines it?",
+      options: [
+        "Serotonin and noradrenaline reuptake inhibition plus alpha-2 antagonism",
+        "MAO inhibition plus 5-HT2A antagonism",
+        "D2 partial agonism plus SERT inhibition",
+        "Selective serotonin reuptake inhibition plus 5-HT1A receptor partial agonism"
+      ],
+      correctIndex: 3,
+      explanation: "Vilazodone combines SERT inhibition with partial agonism at 5-HT1A autoreceptors, aiming for faster onset by blunting the autoreceptor brake - hence 'serotonin partial agonist and reuptake inhibitor'. It must be taken with food, and diarrhoea and nausea are notably common.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

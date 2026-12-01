@@ -914,6 +914,19 @@ export const dexamphetamine: Drug = {
       explanation: "Katzung notes the d-isomer's greater potency and methamphetamine's even higher ratio of central to peripheral actions — the two enantiomer-potency pearls of the family. Option A inverts the pearl, option C ignores methamphetamine's potent CNS abuse profile (Desoxyn even carries ADHD/narcolepsy labels in the US), and option D mislabels dexamphetamine as the levo isomer.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-dexamphetamine-01",
+      question: "Dexamphetamine relates to racemic amphetamine how?",
+      options: [
+        "It is the d-isomer, which carries most of the central stimulant activity, so it is effective at lower doses",
+        "It is the l-isomer with no central activity",
+        "It is a prodrug requiring hepatic activation",
+        "It is a completely unrelated molecule"
+      ],
+      correctIndex: 0,
+      explanation: "Amphetamine is a racemate, and its d-(dextro) isomer has substantially greater central nervous system stimulant potency than the l-isomer, so dexamphetamine achieves comparable effects at roughly half the milligram dose. Lisdexamfetamine is the prodrug designed to deliver this same d-isomer with a smoother, less abusable profile.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

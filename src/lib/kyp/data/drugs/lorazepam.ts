@@ -1035,6 +1035,32 @@ export const lorazepam: Drug = {
       explanation: "Tripathi quantifies lorazepam in status epilepticus: effective in 75-90% of cases, anticonvulsant effect lasting 6-12 hours due to lower lipid solubility and slower redistribution, with less thrombophlebitis than diazepam. The remaining options attach wrong numbers or invented mechanisms — lorazepam acts at the GABA-A benzodiazepine site, not at NMDA receptors.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-lorazepam-01",
+      question: "A 60-year-old with alcohol-related cirrhosis needs a benzodiazepine for acute anxiety. Which agent is preferred because it undergoes only glucuronidation and has no active metabolites?",
+      options: [
+        "Diazepam",
+        "Chlordiazepoxide",
+        "Flurazepam",
+        "Lorazepam"
+      ],
+      correctIndex: 3,
+      explanation: "Lorazepam, oxazepam and temazepam are metabolised only by glucuronidation, which is preserved in liver disease, and they have no active metabolites - so they do not accumulate. Diazepam, chlordiazepoxide and flurazepam all depend on hepatic oxidation and generate long-lived active metabolites, risking oversedation in cirrhosis.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-lorazepam-02",
+      question: "In the emergency management of status epilepticus, which intravenous benzodiazepine is generally preferred as first-line?",
+      options: [
+        "Oral clonazepam",
+        "Intravenous lorazepam",
+        "Intramuscular flurazepam",
+        "Oral alprazolam"
+      ],
+      correctIndex: 1,
+      explanation: "Intravenous lorazepam is the first-line benzodiazepine for status epilepticus in most protocols, with intravenous diazepam as an alternative; both are followed by a longer-acting agent such as phenytoin, fosphenytoin or levetiracetam. Lorazepam is favoured because of its reliable absorption, intermediate duration and lack of active metabolites.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

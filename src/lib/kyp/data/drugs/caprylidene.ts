@@ -709,6 +709,19 @@ export const caprylidene: Drug = {
       explanation: "The MCT-ketogenic medical-food identity belongs to caprylidene; the 5-HT2A inverse agonist is pimavanserin, the sigma-1 antitussive is dextromethorphan, and the NMDA-antagonist anaesthetic/rapid antidepressant is ketamine — each swapped identity is a real signature of another drug in this batch, mislabelled onto caprylidene.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-caprylidene-01",
+      question: "Caprylidene is marketed as a 'medical food' for Alzheimer disease. What is the underlying rationale?",
+      options: [
+        "It is a cholinesterase inhibitor structurally related to donepezil",
+        "It is a medium-chain triglyceride that is metabolised to ketone bodies, providing an alternative cerebral energy substrate when glucose utilisation is impaired",
+        "It is an NMDA receptor antagonist",
+        "It is a direct precursor of acetylcholine"
+      ],
+      correctIndex: 1,
+      explanation: "Caprylidene is a medium-chain triglyceride formulation converted by the liver to ketone bodies, which the brain can use as fuel when glucose metabolism is compromised in Alzheimer disease - a 'medical food' rather than a drug, with limited and inconsistent evidence. It illustrates the distinction between a regulated drug and a dietary medical food.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

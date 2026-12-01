@@ -982,6 +982,32 @@ export const alprazolam: Drug = {
       explanation: "Tripathi describes alprazolam as a high-potency anxiolytic that in addition has some mood-elevating action in mild depression, making it classically useful in anxiety associated with depression. Oxazepam is the short-lasting/elderly anxiolytic, clonazepam is primarily an anticonvulsant, and flurazepam is an obsolete hypnotic — none carries the mood-elevating tag.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-alprazolam-01",
+      question: "Alprazolam's principal approved psychiatric indication is which condition?",
+      options: [
+        "Panic disorder",
+        "Obsessive-compulsive disorder",
+        "Bipolar mania",
+        "Post-traumatic stress disorder"
+      ],
+      correctIndex: 0,
+      explanation: "Alprazolam is approved for panic disorder and generalised anxiety disorder, and it is one of the most commonly prescribed benzodiazepines for panic. Its high potency and short half-life make it effective for acute panic but also make dependence and inter-dose rebound anxiety a real concern.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-alprazolam-02",
+      question: "A patient on alprazolam 1 mg three times daily stops it abruptly and 36 hours later has tremor, sweating, tachycardia and a generalised seizure. What best explains this?",
+      options: [
+        "Alprazolam's short half-life causes rapid loss of GABA-A potentiation, producing severe withdrawal with seizure risk",
+        "Alprazolam has an unusually long half-life causing accumulation",
+        "Alprazolam is a GABA-A antagonist",
+        "Alprazolam causes serotonin syndrome on withdrawal"
+      ],
+      correctIndex: 0,
+      explanation: "Benzodiazepine withdrawal reflects loss of GABA-A potentiation, producing autonomic hyperactivity, tremor, insomnia, perceptual distortion and seizures. Because alprazolam has a short half-life, withdrawal begins early and is more severe, which is why it must be tapered slowly rather than stopped abruptly.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

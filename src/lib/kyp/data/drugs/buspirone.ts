@@ -786,6 +786,32 @@ export const buspirone: Drug = {
       explanation: "Katzung warns that blood pressure may be significantly elevated in patients receiving MAO inhibitors together with buspirone — the recognised hypertensive interaction that this scenario reproduces. Buspirone has no MAO-inhibiting action of its own, phenelzine is an irreversible enzyme inhibitor rather than a substrate for such a conversion, and buspirone does not bind the benzodiazepine receptor at all.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-buspirone-01",
+      question: "Buspirone is used for generalised anxiety disorder but requires two to four weeks for effect. What is its mechanism, and why does it lack dependence liability?",
+      options: [
+        "It is a 5-HT1A receptor partial agonist that does not act on GABA-A receptors, so it causes no tolerance, dependence or cross-tolerance with benzodiazepines",
+        "It is a GABA-A positive allosteric modulator",
+        "It is a D2 antagonist",
+        "It is a beta-blocker"
+      ],
+      correctIndex: 0,
+      explanation: "Buspirone is a partial agonist at 5-HT1A receptors and produces anxiolysis through serotonergic modulation rather than GABA-A potentiation - so it causes no sedation, dependence or withdrawal, but its onset is delayed by 2-4 weeks. It also does not relieve acute anxiety or cover benzodiazepine withdrawal, which is why it cannot simply replace a benzodiazepine.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-buspirone-02",
+      question: "Which co-prescription with buspirone is contraindicated because of serotonin toxicity?",
+      options: [
+        "Metformin",
+        "Atorvastatin",
+        "Monoamine oxidase inhibitors",
+        "Amoxicillin"
+      ],
+      correctIndex: 2,
+      explanation: "Buspirone's serotonergic action combines with MAO inhibition to risk serotonin syndrome, so MAOIs are contraindicated - and buspirone should not be started for 14 days after stopping an MAOI. Strong CYP3A4 inhibitors such as erythromycin and itraconazole also raise buspirone levels substantially.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

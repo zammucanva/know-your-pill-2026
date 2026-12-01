@@ -1024,6 +1024,19 @@ export const amoxapine: Drug = {
       explanation: "Katzung identifies 7-hydroxyamoxapine as a potent D2 blocker with antipsychotic effects — the metabolite, not the parent, drives much of the extrapyramidal and prolactin story. Metabolism runs loxapine to amoxapine, never the reverse, and only about 5% of TCAs leave unchanged in urine while SERT blockade belongs to clomipramine. When an active metabolite outpowers the parent, timing questions (why EPS appears days into treatment) answer themselves.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-amoxapine-01",
+      question: "Amoxapine is unique among antidepressants for producing extrapyramidal effects and neuroleptic malignant syndrome. What explains this?",
+      options: [
+        "It irreversibly inhibits MAO",
+        "Its active metabolite blocks dopamine D2 receptors",
+        "It is a potent muscarinic agonist",
+        "It causes dose-dependent QTc prolongation"
+      ],
+      correctIndex: 1,
+      explanation: "Amoxapine is demethylated to 7-hydroxy-amoxapine, which is a dopamine D2 receptor antagonist - essentially giving it neuroleptic properties. That is why it can cause parkinsonism, akathisia, hyperprolactinaemia and NMS, an adverse-effect profile no other TCA shares.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

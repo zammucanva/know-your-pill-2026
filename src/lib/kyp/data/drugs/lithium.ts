@@ -1144,6 +1144,32 @@ export const lithium: Drug = {
       explanation: "Tripathi lists lithium carbonate as LICAB and LITHOSUN 300 mg tablets with a 400 mg SR option, typical dosing 600-1200 mg/day, and specifies that the serum level is measured 12 hours after the last dose to reflect the steady state. TEGRETOL and MAZETOL are carbamazepine brands, and lithium citrate syrup is an oral formulation — lithium has no injectable antimanic role.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-lithium-01",
+      question: "Lithium has a narrow therapeutic index. Which serum concentration range is the accepted maintenance target, and what happens above it?",
+      options: [
+        "0.6-1.2 mEq/L; above this, coarse tremor, ataxia, vomiting, confusion and seizures indicate toxicity",
+        "0.1-0.3 mEq/L; toxicity begins above 0.5",
+        "2-4 mEq/L; anything lower is ineffective",
+        "5-10 mEq/L; monitored like phenytoin"
+      ],
+      correctIndex: 0,
+      explanation: "Maintenance lithium concentrations are usually kept between 0.6 and 1.2 mEq/L, with toxicity emerging above roughly 1.5 mEq/L and becoming severe above 2 mEq/L. Signs progress from fine tremor and polyuria to coarse tremor, ataxia, vomiting, diarrhoea, confusion, seizures and renal failure - so levels must be checked after any dose change or dehydrating illness.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-lithium-02",
+      question: "Which pair of long-term organ effects is classically associated with chronic lithium therapy?",
+      options: [
+        "Hepatotoxicity and pancreatitis",
+        "Nephrogenic diabetes insipidus and hypothyroidism",
+        "Pulmonary fibrosis and cataract",
+        "Agranulocytosis and aplastic anaemia"
+      ],
+      correctIndex: 1,
+      explanation: "Lithium impairs the kidney's ability to respond to antidiuretic hormone, producing nephrogenic diabetes insipidus with polyuria and polydipsia, and it also inhibits thyroid hormone synthesis causing goitre and hypothyroidism - both requiring periodic monitoring. Hepatotoxicity and pancreatitis are the signatures of valproate, not lithium.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

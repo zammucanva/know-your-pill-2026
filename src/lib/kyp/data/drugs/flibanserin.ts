@@ -752,6 +752,19 @@ export const flibanserin: Drug = {
       explanation: "The labelled common adverse-effect set is dizziness, somnolence, nausea, fatigue and hypotension, concentrated at treatment start — bedtime dosing and time usually mitigate them. Serotonin syndrome, allergy and therapeutic failure are misreadings of a predictable, early, dose-related profile.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-flibanserin-01",
+      question: "Flibanserin is approved for hypoactive sexual desire disorder in premenopausal women. What is its mechanism and key caution?",
+      options: [
+        "5-HT1A agonist and 5-HT2A antagonist acting on sexual desire pathways; it causes hypotension and syncope, especially with alcohol or CYP3A4 inhibitors",
+        "Dopamine D2 agonist increasing libido; it causes hyperprolactinaemia",
+        "Testosterone analogue; it causes virilisation",
+        "Phosphodiesterase-5 inhibitor; it causes priapism"
+      ],
+      correctIndex: 0,
+      explanation: "Flibanserin balances serotonergic signalling toward desire pathways by agonising 5-HT1A and antagonising 5-HT2A receptors. Its prominent risk is hypotension and syncope, which is amplified by alcohol and by strong CYP3A4 inhibitors, so both must be avoided; it must also be stopped if there is no benefit after 8 weeks.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -935,6 +935,19 @@ export const naltrexoneBupropion: Drug = {
       explanation: "Bupropion is the established NDRI with virtually no direct serotonergic action - dopaminergic/noradrenergic appetite and craving control without SSRI-style weight gain or sexual dysfunction, which is what naltrexone's reward-blockade then complements (Katzung ch.30; KYP anchor). 5-HT2C agonism-selectivity was lorcaserin's mechanism, GLP-1 raising belongs to liraglutide's class, and lipase inhibition is orlistat - the distractor set is the rest of the approved weight-loss arsenal wearing bupropion's name.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-naltrexone-bupropion-01",
+      question: "The naltrexone-bupropion fixed-dose combination is used for weight management. What is the rationale?",
+      options: [
+        "Both drugs increase appetite to improve nutrition",
+        "Naltrexone blocks the reward from palatable food via opioid receptors, while bupropion reduces appetite and increases energy expenditure through noradrenergic and dopaminergic action",
+        "Naltrexone increases gastric emptying and bupropion blocks fat absorption",
+        "Both drugs are stimulants that suppress appetite identically"
+      ],
+      correctIndex: 1,
+      explanation: "The combination targets two distinct pathways: naltrexone attenuates the opioid-mediated pleasure and craving associated with eating, while bupropion enhances noradrenergic and dopaminergic tone to reduce appetite and raise energy expenditure. The main cautions are bupropion's seizure risk and naltrexone's hepatotoxicity, plus the need to screen for opioid use.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

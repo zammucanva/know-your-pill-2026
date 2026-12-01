@@ -1001,6 +1001,19 @@ export const brexpiprazole: Drug = {
       explanation: "Carbamazepine is a strong CYP3A4 inducer; brexpiprazole exposure falls, so its dose must rise — the mirror image of the fluoxetine/paroxetine halving rule. Halving applies to strong 2D6 inhibitors, and no routine serum-level service exists for this drug.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-brexpiprazole-01",
+      question: "Brexpiprazole differs from aripiprazole in which meaningful way?",
+      options: [
+        "It is a full D2 antagonist rather than a partial agonist",
+        "It has no serotonergic activity",
+        "It acts primarily as an MAO inhibitor",
+        "It is a D2 partial agonist with lower intrinsic activity than aripiprazole, combined with potent 5-HT2A and alpha-1B antagonism"
+      ],
+      correctIndex: 3,
+      explanation: "Brexpiprazole is a D2 partial agonist with lower intrinsic activity than aripiprazole, plus strong 5-HT2A, 5-HT1A partial agonism and alpha-1B antagonism; it was engineered for better tolerability, with less akathisia but more weight gain. It is used as adjunctive therapy in depression and for schizophrenia.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -931,6 +931,19 @@ export const iloperidone: Drug = {
       explanation: "Because iloperidone levels climb steeply in 2D6 poor metabolisers, the label halves their dose — a classic pharmacogenetic dose-adjustment hook. Quinidine itself blocks 2D6 and would worsen exposure, and doubling the dose amplifies orthostatic danger.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-iloperidone-01",
+      question: "Iloperidone requires slow dose titration and has two notable safety concerns. Which pair is correct?",
+      options: [
+        "Agranulocytosis and hepatotoxicity",
+        "Severe weight gain and hyperprolactinaemia",
+        "Priapism and seizures",
+        "Orthostatic hypotension and QTc prolongation"
+      ],
+      correctIndex: 3,
+      explanation: "Iloperidone's potent alpha-1 blockade causes orthostatic hypotension, requiring slow titration from 1 mg twice daily with BP monitoring, and it also prolongs the QT interval. It is comparatively favourable regarding weight gain and extrapyramidal effects, which makes it an option when those are the main concerns.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

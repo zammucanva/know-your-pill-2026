@@ -826,6 +826,19 @@ export const phentermineTopiramate: Drug = {
       explanation: "Phentermine-topiramate's dual sympathomimetic-plus-anticonvulsant design, its teratogenicity and its Schedule IV status are correctly paired. Naltrexone-bupropion is the opioid-antagonist/NDRI combination (the 2C agonist withdrawn for cancer is lorcaserin), liraglutide is an injected GLP-1 agonist, and orlistat is the peripheral lipase inhibitor — every other pairing mislabels a real drug.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-phentermine-topiramate-01",
+      question: "The phentermine-topiramate extended-release combination is used for chronic weight management. Which safety consideration is most important when prescribing it to a young woman?",
+      options: [
+        "Phentermine causes agranulocytosis",
+        "Topiramate causes galactorrhoea",
+        "Topiramate is teratogenic, with an increased risk of oral clefts, so effective contraception is essential",
+        "Phentermine causes nephrogenic diabetes insipidus"
+      ],
+      correctIndex: 2,
+      explanation: "Topiramate is associated with an increased risk of congenital oral clefts, so pregnancy must be excluded before starting and reliable contraception is essential throughout treatment. The other key issues are phentermine's sympathomimetic effects - raised blood pressure and heart rate, insomnia - and topiramate's cognitive effects and kidney stones.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

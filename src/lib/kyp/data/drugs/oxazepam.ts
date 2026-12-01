@@ -929,6 +929,19 @@ export const oxazepam: Drug = {
       explanation: "Oxazepam neither depends on gastric acid (it is not a prodrug) nor on CYP oxidation (glucuronidation only), so acid-suppression barely moves it. The gastric-acid dependency belongs to clorazepate, whose decarboxylation to desmethyldiazepam is delayed by proton-pump inhibitors — that is the mirror fact this question tests.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-oxazepam-01",
+      question: "Oxazepam is particularly favoured in the elderly and in alcoholic liver disease. Why?",
+      options: [
+        "It is eliminated by glucuronidation with no active metabolites, so it does not accumulate",
+        "It has the most rapid onset of the benzodiazepines",
+        "It does not affect the GABA-A receptor",
+        "It has no sedative effect"
+      ],
+      correctIndex: 0,
+      explanation: "Oxazepam shares the lorazepam/temazepam advantage: direct glucuronidation, no active metabolites and a comparatively short half-life, so it is safer in impaired hepatic function and in older adults. Its slower onset makes it less desirable for acute agitation.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

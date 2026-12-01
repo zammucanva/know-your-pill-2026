@@ -786,6 +786,19 @@ export const armodafinil: Drug = {
       explanation: "The closest full-pattern match is zopiclone to eszopiclone: single enantiomer with a longer half-life and later-acting practical advantages. Escitalopram changes potency and selectivity rather than duration, dexmethylphenidate changes dose equivalence rather than kinetics, and dexamphetamine never gained a new receptor — enantiomers differ in degree, not target identity.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-armodafinil-01",
+      question: "Armodafinil relates to modafinil in which way?",
+      options: [
+        "It is a completely unrelated wake-promoting drug",
+        "It is the S-enantiomer with a shorter half-life",
+        "It is a prodrug of amphetamine",
+        "It is the R-enantiomer of modafinil with a longer half-life, allowing once-daily morning dosing"
+      ],
+      correctIndex: 3,
+      explanation: "Modafinil is a racemate; the R-enantiomer, armodafinil, has a longer half-life and therefore provides higher late-day plasma concentrations, which suits once-daily morning dosing for sleepiness that persists into the afternoon. The two share the same clinical indications and adverse-effect profile.",
+      afterSectionId: "timeline",
+    },
   ],
   activeRecallQuestions: [
     {

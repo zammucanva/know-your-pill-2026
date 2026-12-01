@@ -902,6 +902,19 @@ export const flurazepam: Drug = {
       explanation: "Flurazepam and diazepam (via desmethyldiazepam) head the long-acting tier. Midazolam/triazolam are ultra-short, lorazepam/oxazepam intermediate (the glucuronidation pair), and zaleplon/ezopiclone are Z-drugs, not benzodiazepines at all — the last option is a class-identity trap.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-flurazepam-01",
+      question: "A 78-year-old started on flurazepam for insomnia reports daytime drowsiness, unsteadiness and a fall. Which pharmacokinetic property best explains this?",
+      options: [
+        "The drug is excreted unchanged and accumulates in the kidney",
+        "It forms a long-acting active metabolite, desalkylflurazepam, which accumulates in older adults",
+        "It has an extremely short half-life causing rebound",
+        "It is a benzodiazepine antagonist"
+      ],
+      correctIndex: 1,
+      explanation: "Flurazepam is metabolised to desalkylflurazepam, which has a half-life of tens of hours and accumulates with repeated nightly dosing, producing daytime sedation, ataxia and falls - especially in the elderly. This is why short- or intermediate-acting agents such as zolpidem or temazepam are preferred in older patients.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

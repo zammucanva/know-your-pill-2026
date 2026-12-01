@@ -801,6 +801,19 @@ export const galantamine: Drug = {
       explanation: "This is a half-life scheduling question: shorter plasma PK (rivastigmine's plasma t-half ~2 h with a longer enzymatic effect; galantamine shorter than donepezil) forces twice-daily dosing, while donepezil's ~70 h allows once-daily bedtime dosing. Potency per milligram never dictates frequency, donepezil is exactly the once-daily agent, and galantamine is not hepatotoxic — that was tacrine.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-galantamine-01",
+      question: "Galantamine has a dual mechanism. Besides inhibiting acetylcholinesterase, what else does it do?",
+      options: [
+        "It blocks NMDA receptors",
+        "It inhibits butyrylcholinesterase only",
+        "It is a D2 antagonist",
+        "It acts as an allosteric potentiating ligand at nicotinic acetylcholine receptors, enhancing their response to acetylcholine"
+      ],
+      correctIndex: 3,
+      explanation: "Galantamine both inhibits acetylcholinesterase and binds allosterically to nicotinic receptors to potentiate acetylcholine's effect - a 'dual' action unique among the cholinesterase inhibitors. Its adverse effects are the usual cholinergic ones, with gastrointestinal symptoms prominent, plus bradycardia.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

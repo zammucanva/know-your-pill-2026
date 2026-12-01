@@ -909,6 +909,32 @@ export const amphetamine: Drug = {
       explanation: "Amphetamine-class agents are anchored to ADHD and narcolepsy — the therapeutic pair Katzung lists for the CNS-active sympathomimetics. Appetite suppression never delivered proven long-term weight control and Tripathi bars their use for depression, dementia, obesity or keeping healthy people awake; they carry abuse potential rather than treating dependence, which is naltrexone and buprenorphine territory.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-amphetamine-01",
+      question: "Amphetamine has two long-established approved indications. What are they?",
+      options: [
+        "Schizophrenia and bipolar mania",
+        "Depression and obsessive-compulsive disorder",
+        "ADHD and narcolepsy",
+        "Alzheimer disease and Parkinson disease"
+      ],
+      correctIndex: 2,
+      explanation: "Amphetamine is approved for attention deficit hyperactivity disorder and for narcolepsy, where its wake-promoting action reduces daytime sleep attacks. Its cardiovascular effects, appetite suppression, tolerance and abuse potential all relate to its robust monoamine-releasing action.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-amphetamine-02",
+      question: "Chronic high-dose amphetamine use can produce a syndrome that closely mimics which condition?",
+      options: [
+        "Parkinson disease",
+        "Alzheimer dementia",
+        "Paranoid schizophrenia with hallucinations and delusions (amphetamine psychosis)",
+        "Myasthenia gravis"
+      ],
+      correctIndex: 2,
+      explanation: "Prolonged high-dose amphetamine or methamphetamine use produces a paranoid psychosis with hallucinations and delusions that closely resembles acute schizophrenia, supporting the dopamine hypothesis of psychosis. Symptoms usually remit with abstinence, though sensitisation and residual symptoms can persist, and antipsychotics are used acutely.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

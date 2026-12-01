@@ -37,7 +37,7 @@ beforeAll(async () => {
   // Canonical content counts: 145 medications (12 original + 131 from
   // Stahl 6th ed. + pemoline & tacrine from the 1st-ed. completion pass),
   // 1 disease, 3 substances, 1,650 MCQs (477 pre-bank + the 1,173-question
-  // MCQ bank expansion), and search entries covering the
+  // MCQ bank expansion, then 184 reviewed additions = 1,834), and search entries covering the
   // full registry + the KYP Psychiatry records (hub + library + 109 note
   // entries derived from the canonical note corpus — navigation metadata
   // only; no medical data values changed — provable via
@@ -47,7 +47,7 @@ beforeAll(async () => {
     medications: 145,
     diseases: 1,
     substances: 3,
-    mcqs: 1650,
+    mcqs: 1834,
     searchEntries: 340,
   });
 

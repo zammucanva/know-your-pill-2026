@@ -848,6 +848,19 @@ export const zopiclone: Drug = {
       explanation: "Eszopiclone is the active S-enantiomer of the zopiclone racemate, so the characteristic dysgeusia recurs because both are the same pharmacological entity at different stereochemical purity. An allergic reaction and counterfeit-drug speculation are unnecessary to explain the return of a shared adverse effect, and 1 to 3 mg is the standard eszopiclone range rather than a breach of any ceiling. This enantiomer link is a favourite exam pairing.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-zopiclone-01",
+      question: "Zopiclone is widely prescribed in India for insomnia. Which prescribing caution matters most the next morning?",
+      options: [
+        "It causes marked hypertension requiring beta-blockade",
+        "It causes irreversible retinal damage",
+        "Residual sedation and impaired driving and psychomotor performance, so it should be taken only when a full night's sleep is possible",
+        "It must be taken with food to be absorbed"
+      ],
+      correctIndex: 2,
+      explanation: "Zopiclone's half-life and active metabolite mean residual next-morning sedation, slowed reaction time and impaired driving even when the patient feels awake - a major cause of road traffic injury. Patients must be counselled to take it only when they can get a full night's sleep and never to combine it with alcohol.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

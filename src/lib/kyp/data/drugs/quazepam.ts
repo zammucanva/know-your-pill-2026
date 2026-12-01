@@ -900,6 +900,19 @@ export const quazepam: Drug = {
       explanation: "Three weeks of nightly benzodiazepine is dependence territory; abrupt cessation causes rebound insomnia, autonomic surge and seizures — alpha1 selectivity does not exempt any benzodiazepine from GABA-A down-regulation. Management is reinstatement followed by a graded taper, not dismissal.",
       afterSectionId: "neural-pathways",
     },
+    {
+      id: "ds-quazepam-01",
+      question: "Quazepam's receptor profile differs somewhat from classic benzodiazepines. What is the practical consequence?",
+      options: [
+        "It is a pure benzodiazepine antagonist",
+        "It has relative selectivity for GABA-A receptors containing the alpha-1 subunit and a long half-life with an active metabolite, giving sustained hypnosis but daytime sedation",
+        "It has no sedative effect at all",
+        "It is eliminated entirely by the lung"
+      ],
+      correctIndex: 1,
+      explanation: "Quazepam shows some preference for alpha-1-containing GABA-A receptors, which mediate sedation, and it produces the long-acting active metabolite 2-oxoquazepam - so sleep is sustained but daytime sedation and accumulation are liabilities. It is a useful link between receptor subunit selectivity and clinical sedation profile.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

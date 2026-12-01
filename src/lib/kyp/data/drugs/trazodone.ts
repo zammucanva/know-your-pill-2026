@@ -966,6 +966,32 @@ export const trazodone: Drug = {
       explanation: "Trazodone is rapidly absorbed and hepatically metabolized; its metabolite meta-chlorophenylpiperazine (mCPP) is a potent 5-HT2 antagonist that extends the parent's receptor-based action (and serves as the classic 5-HT2 probe drug). Nefazodone — not trazodone — is the strong CYP3A4 inhibitor, and the 'no metabolism/no metabolites' options contradict its hepatic clearance.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-trazodone-01",
+      question: "Which rare but characteristic adverse effect is associated with trazodone and constitutes a urological emergency?",
+      options: [
+        "Priapism",
+        "Retrograde ejaculation",
+        "Acute urinary retention from anticholinergic action",
+        "Nephrogenic diabetes insipidus"
+      ],
+      correctIndex: 0,
+      explanation: "Trazodone can cause priapism, thought to reflect alpha-1 adrenergic antagonism in cavernosal tissue; it is a true emergency requiring urological intervention to prevent permanent erectile dysfunction. It is the classic 'drug causes priapism' answer alongside intracavernosal vasoactive agents and antipsychotics.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-trazodone-02",
+      question: "At low bedtime doses, trazodone is widely used off-label for insomnia. Which receptor action underlies both its hypnotic effect and its tendency to cause orthostatic hypotension?",
+      options: [
+        "D2 blockade and muscarinic agonism",
+        "5-HT2A antagonism for sleep and alpha-1 adrenergic blockade for hypotension",
+        "H1 agonism and beta-1 agonism",
+        "SERT agonism and NET agonism"
+      ],
+      correctIndex: 1,
+      explanation: "Trazodone antagonises 5-HT2A receptors, which promotes slow-wave sleep, and blocks alpha-1 adrenergic receptors, which causes orthostasis and dizziness - the two effects that dominate at low hypnotic doses. At higher antidepressant doses, serotonin reuptake inhibition also contributes.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

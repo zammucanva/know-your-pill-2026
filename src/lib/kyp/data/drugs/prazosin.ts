@@ -788,6 +788,19 @@ export const prazosin: Drug = {
       explanation: "Tripathi lists miosis, nasal stuffiness and inhibition of ejaculation among the milder alpha-blocking effects of prazosin. The bronchospasm-bradycardia cluster is propranolol's beta-blocker signature, the constipation-retention-glaucoma cluster is the anticholinergic toxidrome of benztropine-like drugs, and hyperkalaemia with dry cough maps to entirely different drug classes.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-prazosin-01",
+      question: "Prazosin has an established adjunctive role in post-traumatic stress disorder. Which target symptom does it address?",
+      options: [
+        "Dissociative flashbacks",
+        "Avoidance behaviour",
+        "Emotional numbing",
+        "Hyperarousal and trauma-related nightmares"
+      ],
+      correctIndex: 3,
+      explanation: "Prazosin, an alpha-1 adrenergic antagonist, reduces trauma-related nightmares and hyperarousal in PTSD, presumably by blocking central noradrenergic surges during sleep. Its main adverse effect is first-dose orthostatic hypotension, so it is titrated at bedtime.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

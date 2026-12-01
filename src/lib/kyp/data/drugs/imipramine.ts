@@ -1042,6 +1042,32 @@ export const imipramine: Drug = {
       explanation: "Uptake blockade is immediate, but the surge of synaptic monoamine initially fires presynaptic alpha-2 and 5-HT1A autoreceptors that suppress neurone firing; only after these desensitise — and receptors remodel — does mood lift, typically after 2-3 weeks. Brain levels stabilise within days, desipramine forms within hours-to-days, and hepatic enzyme induction is irrelevant to amine synthesis. This lag is also why relapse prevention continues at about 100 mg imipramine/day equivalent for months, with withdrawal considered only after 6-12 months of remission.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-imipramine-01",
+      question: "Imipramine is the prototype TCA and is also specifically indicated in children for which condition?",
+      options: [
+        "Nocturnal enuresis",
+        "Attention deficit hyperactivity disorder",
+        "Obsessive-compulsive disorder",
+        "Separation anxiety disorder"
+      ],
+      correctIndex: 0,
+      explanation: "Imipramine carries an approved indication for nocturnal enuresis in children aged 6 years and older, alongside its use in depression. Its mechanism here relates to reduced bladder contractility and altered sleep arousal rather than to mood effects.",
+      afterSectionId: "top",
+    },
+    {
+      id: "ds-imipramine-02",
+      question: "Which combination of receptor actions best describes amitriptyline and imipramine at therapeutic concentrations?",
+      options: [
+        "Selective SERT inhibition only",
+        "MAO-A inhibition plus D2 blockade",
+        "Pure NET inhibition with no anticholinergic effect",
+        "SERT and NET blockade plus muscarinic, H1 and alpha-1 blockade"
+      ],
+      correctIndex: 3,
+      explanation: "The tertiary amine TCAs block both serotonin and noradrenaline reuptake and, crucially, also block muscarinic, histamine H1 and alpha-1 adrenergic receptors. Those off-target actions produce the dry mouth, constipation, sedation, orthostatic hypotension and confusion that make TCAs poorly tolerated in older patients.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

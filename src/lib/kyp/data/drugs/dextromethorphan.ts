@@ -805,6 +805,19 @@ export const dextromethorphan: Drug = {
       explanation: "The approved rapid-onset oral MDD combination exploits sigma-1 plus NMDA signalling from dextromethorphan alongside bupropion's norepinephrine-dopamine reuptake inhibition, with bupropion's strong CYP2D6 inhibition increasing dextromethorphan levels — synergy by design. Cough suppression is irrelevant to antidepressant dosing, the metabolic direction is bupropion inhibiting 2D6 (rather than dextromethorphan blocking 2B6 conversion), and neither drug is a 5-HT2A antagonist.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-dextromethorphan-01",
+      question: "Dextromethorphan has been repurposed in psychiatry when combined with bupropion. What is the basis of this combination?",
+      options: [
+        "Dextromethorphan is a GABA-A agonist and bupropion prevents its metabolism",
+        "Dextromethorphan is an SSRI and bupropion is a D2 antagonist",
+        "Dextromethorphan is an NMDA antagonist and sigma-1 agonist with SERT inhibition; bupropion inhibits CYP2D6 and raises its levels, producing a combined glutamatergic and monoaminergic antidepressant",
+        "Dextromethorphan is an opioid antagonist"
+      ],
+      correctIndex: 2,
+      explanation: "Dextromethorphan blocks NMDA receptors, acts at sigma-1 receptors and inhibits serotonin reuptake; bupropion, a CYP2D6 inhibitor, markedly increases its bioavailability. The fixed combination (dextromethorphan-bupropion) is approved for major depressive disorder and illustrates deliberate pharmacokinetic boosting for a novel mechanism.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

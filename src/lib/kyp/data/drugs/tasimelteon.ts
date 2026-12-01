@@ -790,6 +790,19 @@ export const tasimelteon: Drug = {
       explanation: "Circadian entrainment therapy works only with a fixed nightly dosing time anchored to the intended sleep period; erratic, as-needed or weekend-doubling dosing defeats the very entrainment the drug is meant to provide. Morning dosing inverts the phase signal, and caffeine co-administration has no place. Consistency of the sleep-wake schedule is part of the treatment, not an optional extra.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-tasimelteon-01",
+      question: "Tasimelteon has an approved indication that no other hypnotic shares. What is it?",
+      options: [
+        "Primary insomnia with early-morning awakening",
+        "Narcolepsy with cataplexy",
+        "Restless legs syndrome",
+        "Non-24-hour sleep-wake disorder in totally blind individuals"
+      ],
+      correctIndex: 3,
+      explanation: "Tasimelteon is a melatonin MT1/MT2 agonist approved specifically for non-24-hour sleep-wake rhythm disorder in totally blind people, who cannot receive light entrainment and therefore drift daily. It is the classic example of a drug targeting circadian rhythm rather than sedation itself.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

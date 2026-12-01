@@ -878,6 +878,19 @@ export const isocarboxazid: Drug = {
       explanation: "Starting a classical MAOI demands the complete checklist: washout completion (14 days, or about 5 weeks after fluoxetine), a patient able to sustain the low-tyramine diet, education about the contraindicated co-drugs (SSRIs, SNRIs, TCAs, pethidine, tramadol, dextromethorphan, linezolid, sympathomimetics) and BP vigilance. Overlapping with venlafaxine risks serotonin syndrome, diet counselling is never optional, and daily prophylactic alpha-blockade is not a real strategy.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-isocarboxazid-01",
+      question: "Isocarboxazid belongs to which pharmacological grouping?",
+      options: [
+        "Reversible MAO-B inhibitor",
+        "Hydrazine-derivative, irreversible non-selective MAO inhibitor",
+        "Selective noradrenaline reuptake inhibitor",
+        "5-HT2A antagonist antidepressant"
+      ],
+      correctIndex: 1,
+      explanation: "Isocarboxazid is a hydrazine-derivative MAOI that irreversibly and non-selectively inhibits both MAO-A and MAO-B, sharing the tyramine and serotonin-toxicity hazards of phenelzine. It is one of the older MAOIs used in refractory depression.",
+      afterSectionId: "top",
+    },
   ],
   activeRecallQuestions: [
     {

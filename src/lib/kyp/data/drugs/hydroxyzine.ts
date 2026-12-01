@@ -820,6 +820,19 @@ export const hydroxyzine: Drug = {
       explanation: "Tripathi notes that hydroxyzine, cyclizine and fexofenadine are teratogenic in animals and that caution is exercised in prescribing any antihistaminic during pregnancy, even without proven excess malformations in humans. Calling it the safest choice overstates the data, urticaria does not compel its use, and the abortifacient claim overstates the evidence in the opposite direction. A dermatology-guided safer alternative is the right route.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-hydroxyzine-01",
+      question: "Hydroxyzine is used as a short-term anxiolytic and as an antipruritic. Why is it preferred over a benzodiazepine in some anxious patients?",
+      options: [
+        "It has no central nervous system effects",
+        "It is a benzodiazepine antagonist",
+        "It is an antihistamine with sedative and anxiolytic action but no dependence potential or GABA-A interaction",
+        "It has no sedative effect, so it is non-sedating"
+      ],
+      correctIndex: 2,
+      explanation: "Hydroxyzine is a first-generation H1 antihistamine whose sedative action is exploited for short-term anxiety and pruritus, and it carries no dependence liability because it does not act on GABA-A receptors. Its drawbacks are sedation, anticholinergic effects and dose-dependent QTc prolongation.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

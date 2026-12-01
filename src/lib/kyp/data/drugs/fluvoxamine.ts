@@ -1865,6 +1865,32 @@ export const fluvoxamine: Drug = {
       explanation: "Duloxetine is cleared by CYP1A2 and 2D6; fluvoxamine's potent 1A2 inhibition raises duloxetine exposure, stacking serotonergic toxicity (nausea, tremor, sweating) on top — exactly the pair KYP flags for caution. Neither drug is a paroxetine-class 2D6 inhibitor, the induction story runs backwards, and a hypertensive emergency is an MAOI/tyramine or noradrenergic-overdose picture, not this combination.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-fluvoxamine-01",
+      question: "A patient on fluvoxamine is prescribed tizanidine for spasticity. This combination is contraindicated. Which enzyme mechanism is responsible?",
+      options: [
+        "Fluvoxamine is a potent CYP1A2 inhibitor, and tizanidine is a CYP1A2 substrate with a narrow therapeutic index",
+        "Fluvoxamine induces CYP3A4 and lowers tizanidine levels",
+        "Fluvoxamine inhibits MAO and causes hypertensive crisis with tizanidine",
+        "Fluvoxamine displaces tizanidine from plasma protein binding sites"
+      ],
+      correctIndex: 0,
+      explanation: "Fluvoxamine is the most potent CYP1A2 inhibitor among the SSRIs. Tizanidine is metabolised almost entirely by CYP1A2, so inhibition causes large increases in tizanidine levels with hypotension and sedation - hence the contraindication. The same mechanism raises clozapine and theophylline levels.",
+      afterSectionId: "knowledge-graph",
+    },
+    {
+      id: "ds-fluvoxamine-02",
+      question: "Among the six SSRIs, fluvoxamine is the one whose US FDA approval is restricted to which indication?",
+      options: [
+        "Panic disorder",
+        "Obsessive-compulsive disorder",
+        "Post-traumatic stress disorder",
+        "Generalised anxiety disorder"
+      ],
+      correctIndex: 1,
+      explanation: "Fluvoxamine is FDA-approved only for obsessive-compulsive disorder, which distinguishes it from the other SSRIs with broader mood and anxiety indications. It remains widely used off-label in India and Europe for depression, but is not approved for it in the US.",
+      afterSectionId: "top",
+    },
   ],
 
   /* End-of-page active recall questions */

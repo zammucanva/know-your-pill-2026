@@ -765,6 +765,19 @@ export const lMethylfolate: Drug = {
       explanation: "The rapid-antidepressant framing: ketamine/esketamine act within hours (AMPA-trafficking story), T3 augmentation is the classic rapid adjunct acting over days to a couple of weeks, and l-methylfolate corrects a cofactor supply over weeks. The inverted ladder and the all-fast/all-slow extremes each misstate at least one lane.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-l-methylfolate-01",
+      question: "L-methylfolate is used as an adjunct in depression. What is the rationale, and in which patients is it most relevant?",
+      options: [
+        "It is a monoamine oxidase inhibitor",
+        "It directly blocks serotonin reuptake",
+        "It is the active circulating form of folate that donates methyl groups for monoamine synthesis; it is most relevant in patients with reduced MTHFR enzyme activity or low folate",
+        "It is a form of vitamin B12 used only for anaemia"
+      ],
+      correctIndex: 2,
+      explanation: "L-methylfolate is the biologically active form of folate and a required cofactor for synthesising serotonin, noradrenaline and dopamine; the MTHFR C677T polymorphism reduces conversion of dietary folate to this active form. Supplementing it may benefit depressed patients who are poor converters or folate deficient, though the evidence is modest and it is a supplement rather than a standalone antidepressant.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

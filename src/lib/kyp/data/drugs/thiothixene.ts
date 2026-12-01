@@ -894,6 +894,19 @@ export const thiothixene: Drug = {
       explanation: "Katzung's preparation list pairs thiothixene with the brand Navane. Flupenthixol (Fluanxol) is its thioxanthene cousin with a depot ester, molindone was marketed as Moban, and sulpiride — a benzamide — has never been approved in the USA.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-thiothixene-01",
+      question: "Thiothixene belongs to which chemical class of first-generation antipsychotics?",
+      options: [
+        "Thioxanthene",
+        "Butyrophenone",
+        "Dihydroindolone",
+        "Dibenzoxazepine"
+      ],
+      correctIndex: 0,
+      explanation: "Thiothixene is a thioxanthene, related to flupenthixol and zuclopenthixol, and behaves as a high-potency typical antipsychotic with prominent extrapyramidal effects. Grouping first-generation agents by structure - phenothiazine, thioxanthene, butyrophenone, diphenylbutylpiperidine - is a reliable way to predict potency and side-effect pattern.",
+      afterSectionId: "top",
+    },
   ],
   activeRecallQuestions: [
     {

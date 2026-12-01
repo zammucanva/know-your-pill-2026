@@ -993,6 +993,32 @@ export const methylphenidate: Drug = {
       explanation: "Tripathi lists RETALIN 5, 10, 20, 30 mg as the Indian methylphenidate brand, and Indian ADHD practice centres on methylphenidate (plus atomoxetine), with amphetamine-class products lacking a standard role here. Options A and C import US-market products into India, and option B is the opposite of the actual availability.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-methylphenidate-01",
+      question: "How does methylphenidate differ mechanistically from amphetamine?",
+      options: [
+        "Methylphenidate blocks dopamine and noradrenaline transporters (reuptake inhibition), whereas amphetamine additionally promotes reverse transport and release of monoamines",
+        "Methylphenidate releases dopamine, whereas amphetamine blocks reuptake",
+        "They are pharmacologically identical",
+        "Methylphenidate is a monoamine oxidase inhibitor"
+      ],
+      correctIndex: 0,
+      explanation: "Methylphenidate acts principally as a reuptake inhibitor at dopamine and noradrenaline transporters, raising synaptic monoamine levels, while amphetamine both blocks reuptake and enters the presynaptic terminal to drive reverse transport and vesicular release. That mechanistic difference makes amphetamine more potent per milligram and explains subtle differences in abuse liability and side-effect profile.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-methylphenidate-02",
+      question: "A 9-year-old on methylphenidate is noted to have a reduced height velocity, poor appetite and difficulty falling asleep. Which management approach is most appropriate?",
+      options: [
+        "Stop the drug permanently, as growth suppression is irreversible",
+        "Monitor growth, give doses after meals, and consider drug holidays or dose adjustment, since growth suppression is usually modest and reversible",
+        "Add a benzodiazepine for sleep",
+        "Increase the dose to overcome tolerance"
+      ],
+      correctIndex: 1,
+      explanation: "Stimulants commonly reduce appetite - best managed by dosing after meals - and modestly slow growth velocity, which is usually reversible and rarely an indication to abandon treatment. Growth should be plotted regularly, and weekend or holiday drug breaks help; adding a benzodiazepine for stimulant-induced insomnia is not appropriate.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -822,6 +822,19 @@ export const sodiumOxybate: Drug = {
       explanation: "One molecule, two worlds: prescribed sodium oxybate for narcolepsy under restricted access, and street GHB with euphoria-amnesia misuse and date-rape notoriety (Katzung ch.32; KYP anchor) - the dual-identity line examiners love. It is not an antiepileptic, orexin replacement does not exist, and the spasticity GABAB agent is baclofen, whose identity this distractor borrows.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-sodium-oxybate-01",
+      question: "Sodium oxybate has an approved indication in narcolepsy. Which symptoms does it target, and what is the major safety concern?",
+      options: [
+        "It treats insomnia only, with no abuse potential",
+        "It reduces cataplexy and daytime sleepiness; because it is gamma-hydroxybutyrate (GHB) with potent sedative and abuse potential, it is available only through a strict risk management programme",
+        "It reverses cataplexy by blocking dopamine receptors",
+        "It is a stimulant that also causes hypertension"
+      ],
+      correctIndex: 1,
+      explanation: "Sodium oxybate is the sodium salt of gamma-hydroxybutyrate, taken at night in divided doses to consolidate sleep, and it is effective against cataplexy and excessive daytime sleepiness in narcolepsy. Because GHB causes profound sedation, has abuse potential and has been implicated in drug-facilitated assault, it is dispensed only under a restricted risk evaluation and mitigation programme.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

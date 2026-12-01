@@ -963,6 +963,19 @@ export const chlordiazepoxide: Drug = {
       explanation: "Tripathi describes chlordiazepoxide combinations with antispasmodics (SPASRIL, ARWIN, NORMAXIN, CIBIS) for nervous dyspepsia, IBS, colic and psychosomatic disorders — the benzodiazepine addresses the anxious, stress-driven component. It has no calcium-channel, prokinetic or antibacterial action in the gut.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-chlordiazepoxide-01",
+      question: "Chlordiazepoxide is a long-acting benzodiazepine widely used for which indication because it self-tapers?",
+      options: [
+        "Status epilepticus",
+        "Procedural sedation",
+        "Acute alcohol withdrawal",
+        "ADHD"
+      ],
+      correctIndex: 2,
+      explanation: "Chlordiazepoxide is a standard agent for alcohol withdrawal, usually given as a structured reducing course: its long half-life and active metabolites produce a gradual, self-tapering effect, which smooths withdrawal while limiting rebound symptoms. Fixed-dose or symptom-triggered regimens both use it widely in Indian practice.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

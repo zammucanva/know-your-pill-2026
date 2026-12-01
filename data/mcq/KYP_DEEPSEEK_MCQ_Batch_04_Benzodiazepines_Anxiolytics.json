@@ -1,0 +1,463 @@
+{
+ "questions": [
+  {
+   "id": "ds-diazepam-01",
+   "drugSlug": "diazepam",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Why does diazepam produce a longer-lasting effect than its plasma half-life alone would suggest?",
+   "options": [
+    "It is stored in fat and released slowly only",
+    "It irreversibly inhibits GABA transaminase",
+    "It has 100% oral bioavailability",
+    "It is metabolised to active compounds including desmethyldiazepam (nordiazepam), which has a very long half-life"
+   ],
+   "correctIndex": 3,
+   "explanation": "Diazepam is N-demethylated to desmethyldiazepam, an active metabolite with a half-life of several days, and further to oxazepam - so the clinical effect outlasts the parent drug. This accumulation explains next-day sedation and the gradual self-tapering that makes diazepam useful in alcohol withdrawal."
+  },
+  {
+   "id": "ds-diazepam-02",
+   "drugSlug": "diazepam",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Benzodiazepines such as diazepam produce their effects by which molecular action?",
+   "options": [
+    "Direct agonism at GABA-A receptors, opening the chloride channel without GABA",
+    "Inhibition of GABA transaminase",
+    "Positive allosteric modulation - they increase the frequency of GABA-A chloride channel opening and enhance GABA's effect",
+    "Blockade of the GABA-A receptor chloride channel"
+   ],
+   "correctIndex": 2,
+   "explanation": "Benzodiazepines bind a distinct allosteric site at the alpha-gamma interface of the GABA-A receptor and increase the frequency of chloride channel opening only when GABA is present - hence 'positive allosteric modulators'. This requirement for endogenous GABA gives them a ceiling effect on respiratory depression compared with barbiturates, which act directly and can open the channel without GABA."
+  },
+  {
+   "id": "ds-lorazepam-01",
+   "drugSlug": "lorazepam",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 60-year-old with alcohol-related cirrhosis needs a benzodiazepine for acute anxiety. Which agent is preferred because it undergoes only glucuronidation and has no active metabolites?",
+   "options": [
+    "Diazepam",
+    "Chlordiazepoxide",
+    "Flurazepam",
+    "Lorazepam"
+   ],
+   "correctIndex": 3,
+   "explanation": "Lorazepam, oxazepam and temazepam are metabolised only by glucuronidation, which is preserved in liver disease, and they have no active metabolites - so they do not accumulate. Diazepam, chlordiazepoxide and flurazepam all depend on hepatic oxidation and generate long-lived active metabolites, risking oversedation in cirrhosis."
+  },
+  {
+   "id": "ds-lorazepam-02",
+   "drugSlug": "lorazepam",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "In the emergency management of status epilepticus, which intravenous benzodiazepine is generally preferred as first-line?",
+   "options": [
+    "Oral clonazepam",
+    "Intravenous lorazepam",
+    "Intramuscular flurazepam",
+    "Oral alprazolam"
+   ],
+   "correctIndex": 1,
+   "explanation": "Intravenous lorazepam is the first-line benzodiazepine for status epilepticus in most protocols, with intravenous diazepam as an alternative; both are followed by a longer-acting agent such as phenytoin, fosphenytoin or levetiracetam. Lorazepam is favoured because of its reliable absorption, intermediate duration and lack of active metabolites."
+  },
+  {
+   "id": "ds-midazolam-01",
+   "drugSlug": "midazolam",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Midazolam is the benzodiazepine of choice for procedural sedation and induction of anaesthesia mainly because of which property?",
+   "options": [
+    "It has the longest half-life in the class",
+    "It is the shortest-acting with rapid onset, and produces reliable anterograde amnesia",
+    "It has no respiratory depressant effect",
+    "It is a benzodiazepine antagonist"
+   ],
+   "correctIndex": 1,
+   "explanation": "Midazolam has the shortest half-life (roughly 2-3 hours) and rapid onset after intravenous or intramuscular use, plus useful anterograde amnesia, which makes it ideal for procedures. Its drawback is dose-dependent respiratory depression and hypotension, requiring monitoring - especially in the elderly."
+  },
+  {
+   "id": "ds-midazolam-02",
+   "drugSlug": "midazolam",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "In children with prolonged seizures where intravenous access cannot be obtained, which route of midazolam administration is used?",
+   "options": [
+    "Sublingual only",
+    "Topical",
+    "Intra-articular",
+    "Buccal or intranasal"
+   ],
+   "correctIndex": 3,
+   "explanation": "Buccal and intranasal midazolam are established pre-hospital treatments for paediatric convulsive status epilepticus when no intravenous line is available, because the drug is rapidly absorbed across mucosa. This has substantially changed paediatric emergency practice and is a commonly tested indication."
+  },
+  {
+   "id": "ds-alprazolam-01",
+   "drugSlug": "alprazolam",
+   "domain": "Clinical Uses",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Alprazolam's principal approved psychiatric indication is which condition?",
+   "options": [
+    "Panic disorder",
+    "Obsessive-compulsive disorder",
+    "Bipolar mania",
+    "Post-traumatic stress disorder"
+   ],
+   "correctIndex": 0,
+   "explanation": "Alprazolam is approved for panic disorder and generalised anxiety disorder, and it is one of the most commonly prescribed benzodiazepines for panic. Its high potency and short half-life make it effective for acute panic but also make dependence and inter-dose rebound anxiety a real concern."
+  },
+  {
+   "id": "ds-alprazolam-02",
+   "drugSlug": "alprazolam",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient on alprazolam 1 mg three times daily stops it abruptly and 36 hours later has tremor, sweating, tachycardia and a generalised seizure. What best explains this?",
+   "options": [
+    "Alprazolam's short half-life causes rapid loss of GABA-A potentiation, producing severe withdrawal with seizure risk",
+    "Alprazolam has an unusually long half-life causing accumulation",
+    "Alprazolam is a GABA-A antagonist",
+    "Alprazolam causes serotonin syndrome on withdrawal"
+   ],
+   "correctIndex": 0,
+   "explanation": "Benzodiazepine withdrawal reflects loss of GABA-A potentiation, producing autonomic hyperactivity, tremor, insomnia, perceptual distortion and seizures. Because alprazolam has a short half-life, withdrawal begins early and is more severe, which is why it must be tapered slowly rather than stopped abruptly."
+  },
+  {
+   "id": "ds-chlordiazepoxide-01",
+   "drugSlug": "chlordiazepoxide",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Chlordiazepoxide is a long-acting benzodiazepine widely used for which indication because it self-tapers?",
+   "options": [
+    "Status epilepticus",
+    "Procedural sedation",
+    "Acute alcohol withdrawal",
+    "ADHD"
+   ],
+   "correctIndex": 2,
+   "explanation": "Chlordiazepoxide is a standard agent for alcohol withdrawal, usually given as a structured reducing course: its long half-life and active metabolites produce a gradual, self-tapering effect, which smooths withdrawal while limiting rebound symptoms. Fixed-dose or symptom-triggered regimens both use it widely in Indian practice."
+  },
+  {
+   "id": "ds-clonazepam-01",
+   "drugSlug": "clonazepam",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Clonazepam is a long-acting benzodiazepine with which additional neurological indications?",
+   "options": [
+    "Trigeminal neuralgia only",
+    "Cluster headache prophylaxis",
+    "Myoclonus and absence seizures as adjunctive therapy",
+    "Essential tremor as first-line"
+   ],
+   "correctIndex": 2,
+   "explanation": "Besides panic disorder and anxiety, clonazepam has anti-epileptic uses - particularly against myoclonic seizures and as an adjunct in typical absence seizures - because of its long half-life and sustained effect. Like all benzodiazepines it causes tolerance to the anticonvulsant effect."
+  },
+  {
+   "id": "ds-flunitrazepam-01",
+   "drugSlug": "flunitrazepam",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Flunitrazepam is internationally notorious for a specific misuse pattern. What is it?",
+   "options": [
+    "It is used as a doping agent in athletes",
+    "It is used to treat opioid overdose",
+    "It is abused as an inhaled solvent",
+    "Surreptitious administration to produce sedation and amnesia before sexual assault"
+   ],
+   "correctIndex": 3,
+   "explanation": "Flunitrazepam is highly potent, dissolves readily, and produces marked anterograde amnesia, which has made it a notorious drug-facilitated sexual assault agent. It is tightly controlled and not marketed in the United States; the combination of amnesia and detectability problems complicates forensic investigation."
+  },
+  {
+   "id": "ds-flurazepam-01",
+   "drugSlug": "flurazepam",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 78-year-old started on flurazepam for insomnia reports daytime drowsiness, unsteadiness and a fall. Which pharmacokinetic property best explains this?",
+   "options": [
+    "The drug is excreted unchanged and accumulates in the kidney",
+    "It forms a long-acting active metabolite, desalkylflurazepam, which accumulates in older adults",
+    "It has an extremely short half-life causing rebound",
+    "It is a benzodiazepine antagonist"
+   ],
+   "correctIndex": 1,
+   "explanation": "Flurazepam is metabolised to desalkylflurazepam, which has a half-life of tens of hours and accumulates with repeated nightly dosing, producing daytime sedation, ataxia and falls - especially in the elderly. This is why short- or intermediate-acting agents such as zolpidem or temazepam are preferred in older patients."
+  },
+  {
+   "id": "ds-temazepam-01",
+   "drugSlug": "temazepam",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Temazepam's pharmacokinetic profile makes it a benzodiazepine considered suitable for insomnia in older adults. Which statement fits?",
+   "options": [
+    "It has an intermediate half-life, no active metabolites and is eliminated by glucuronidation",
+    "It is ultra-short acting with strong rebound insomnia",
+    "It has the longest half-life in the class",
+    "It is a benzodiazepine antagonist with no sedative effect"
+   ],
+   "correctIndex": 0,
+   "explanation": "Temazepam has an intermediate half-life and is cleared by glucuronidation without producing active metabolites, so it does not accumulate as much as flurazepam or diazepam, and it remains usable in hepatic impairment. Even so, all benzodiazepines carry fall and delirium risk in the elderly, so non-drug measures come first."
+  },
+  {
+   "id": "ds-triazolam-01",
+   "drugSlug": "triazolam",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Triazolam is an ultra-short-acting hypnotic benzodiazepine. What is its principal clinical drawback?",
+   "options": [
+    "Severe next-day hangover from accumulation",
+    "Daytime sedation lasting 48 hours",
+    "Rapid offset causing rebound insomnia, early-morning awakening and anxiety",
+    "Slow onset making it useless for sleep initiation"
+   ],
+   "correctIndex": 2,
+   "explanation": "Triazolam's very short half-life means it wears off in the middle of the night or early morning, producing rebound insomnia, early awakening and daytime anxiety - so it is unsuitable for sleep maintenance. It was also withdrawn in several countries because of severe psychiatric adverse reactions and interaction concerns."
+  },
+  {
+   "id": "ds-oxazepam-01",
+   "drugSlug": "oxazepam",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Oxazepam is particularly favoured in the elderly and in alcoholic liver disease. Why?",
+   "options": [
+    "It is eliminated by glucuronidation with no active metabolites, so it does not accumulate",
+    "It has the most rapid onset of the benzodiazepines",
+    "It does not affect the GABA-A receptor",
+    "It has no sedative effect"
+   ],
+   "correctIndex": 0,
+   "explanation": "Oxazepam shares the lorazepam/temazepam advantage: direct glucuronidation, no active metabolites and a comparatively short half-life, so it is safer in impaired hepatic function and in older adults. Its slower onset makes it less desirable for acute agitation."
+  },
+  {
+   "id": "ds-estazolam-01",
+   "drugSlug": "estazolam",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "top",
+   "question": "Estazolam belongs to which subgroup of benzodiazepines and is used for what?",
+   "options": [
+    "A long-acting anticonvulsant for absence seizures",
+    "A triazolobenzodiazepine used as an intermediate-acting hypnotic for insomnia",
+    "A benzodiazepine antagonist for overdose",
+    "A short-acting agent for procedural sedation"
+   ],
+   "correctIndex": 1,
+   "explanation": "Estazolam is a triazolobenzodiazepine, structurally related to alprazolam and triazolam, with an intermediate half-life and use as a hypnotic for insomnia. The triazolo ring is responsible for the high potency shared by this subgroup."
+  },
+  {
+   "id": "ds-loflazepate-01",
+   "drugSlug": "loflazepate",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Loflazepate is a benzodiazepine available in some markets such as India and France. Which description is most accurate?",
+   "options": [
+    "An ultra-short-acting hypnotic for sleep onset",
+    "A benzodiazepine antagonist",
+    "A long-acting benzodiazepine with a long half-life, producing active metabolites",
+    "A partial inverse agonist used for memory enhancement"
+   ],
+   "correctIndex": 2,
+   "explanation": "Loflazepate (ethyl loflazepate) is a long-acting benzodiazepine whose half-life is measured in days and which produces long-lived active metabolites. That makes it suitable for maintaining anxiolysis but prone to accumulation, particularly in the elderly."
+  },
+  {
+   "id": "ds-quazepam-01",
+   "drugSlug": "quazepam",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Quazepam's receptor profile differs somewhat from classic benzodiazepines. What is the practical consequence?",
+   "options": [
+    "It is a pure benzodiazepine antagonist",
+    "It has relative selectivity for GABA-A receptors containing the alpha-1 subunit and a long half-life with an active metabolite, giving sustained hypnosis but daytime sedation",
+    "It has no sedative effect at all",
+    "It is eliminated entirely by the lung"
+   ],
+   "correctIndex": 1,
+   "explanation": "Quazepam shows some preference for alpha-1-containing GABA-A receptors, which mediate sedation, and it produces the long-acting active metabolite 2-oxoquazepam - so sleep is sustained but daytime sedation and accumulation are liabilities. It is a useful link between receptor subunit selectivity and clinical sedation profile."
+  },
+  {
+   "id": "ds-flumazenil-01",
+   "drugSlug": "flumazenil",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "mechanism",
+   "question": "A patient with a mixed overdose of amitriptyline and diazepam is drowsy. Why is flumazenil use in this situation hazardous?",
+   "options": [
+    "It has no effect on benzodiazepines and only wastes time",
+    "It causes hypertensive crisis directly",
+    "It irreversibly blocks GABA-A receptors",
+    "It may precipitate seizures, particularly in mixed overdose with tricyclics or in benzodiazepine-dependent patients"
+   ],
+   "correctIndex": 3,
+   "explanation": "Flumazenil is a competitive benzodiazepine antagonist at the allosteric site and can reverse benzodiazepine-induced sedation, but sudden removal of a benzodiazepine's anticonvulsant protection can precipitate seizures - especially in mixed overdose with a proconvulsant such as a tricyclic. Its short half-life also means resedation can recur after initial reversal."
+  },
+  {
+   "id": "ds-buspirone-01",
+   "drugSlug": "buspirone",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Buspirone is used for generalised anxiety disorder but requires two to four weeks for effect. What is its mechanism, and why does it lack dependence liability?",
+   "options": [
+    "It is a 5-HT1A receptor partial agonist that does not act on GABA-A receptors, so it causes no tolerance, dependence or cross-tolerance with benzodiazepines",
+    "It is a GABA-A positive allosteric modulator",
+    "It is a D2 antagonist",
+    "It is a beta-blocker"
+   ],
+   "correctIndex": 0,
+   "explanation": "Buspirone is a partial agonist at 5-HT1A receptors and produces anxiolysis through serotonergic modulation rather than GABA-A potentiation - so it causes no sedation, dependence or withdrawal, but its onset is delayed by 2-4 weeks. It also does not relieve acute anxiety or cover benzodiazepine withdrawal, which is why it cannot simply replace a benzodiazepine."
+  },
+  {
+   "id": "ds-buspirone-02",
+   "drugSlug": "buspirone",
+   "domain": "Drug Interactions",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "Which co-prescription with buspirone is contraindicated because of serotonin toxicity?",
+   "options": [
+    "Metformin",
+    "Atorvastatin",
+    "Monoamine oxidase inhibitors",
+    "Amoxicillin"
+   ],
+   "correctIndex": 2,
+   "explanation": "Buspirone's serotonergic action combines with MAO inhibition to risk serotonin syndrome, so MAOIs are contraindicated - and buspirone should not be started for 14 days after stopping an MAOI. Strong CYP3A4 inhibitors such as erythromycin and itraconazole also raise buspirone levels substantially."
+  },
+  {
+   "id": "ds-propranolol-01",
+   "drugSlug": "propranolol",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A medical student develops tremor, palpitations and sweating only when speaking at a podium, and needs help for an upcoming viva. Which drug is most appropriate?",
+   "options": [
+    "Benzodiazepine taken daily for a month",
+    "Propranolol as a low dose shortly before the event, for situational (performance) anxiety",
+    "Buspirone taken on the day of the viva",
+    "Low-dose haloperidol"
+   ],
+   "correctIndex": 1,
+   "explanation": "Low-dose propranolol given 30-60 minutes before a discrete performance is the classic treatment for situational performance anxiety, controlling tremor, tachycardia and sweating without sedation. It is not indicated for generalised anxiety disorder and is contraindicated in asthma and heart block, while buspirone would be useless taken on the day because of its delayed onset."
+  },
+  {
+   "id": "ds-prazosin-01",
+   "drugSlug": "prazosin",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Prazosin has an established adjunctive role in post-traumatic stress disorder. Which target symptom does it address?",
+   "options": [
+    "Dissociative flashbacks",
+    "Avoidance behaviour",
+    "Emotional numbing",
+    "Hyperarousal and trauma-related nightmares"
+   ],
+   "correctIndex": 3,
+   "explanation": "Prazosin, an alpha-1 adrenergic antagonist, reduces trauma-related nightmares and hyperarousal in PTSD, presumably by blocking central noradrenergic surges during sleep. Its main adverse effect is first-dose orthostatic hypotension, so it is titrated at bedtime."
+  },
+  {
+   "id": "ds-clonidine-01",
+   "drugSlug": "clonidine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Clonidine is an alpha-2 adrenergic agonist used in psychiatry for which set of indications?",
+   "options": [
+    "Psychotic delusions",
+    "Tics and ADHD symptoms, and adjunctive treatment of agitation and substance withdrawal",
+    "Bipolar mania as monotherapy",
+    "Obsessive-compulsive disorder"
+   ],
+   "correctIndex": 1,
+   "explanation": "Clonidine acts on presynaptic alpha-2 autoreceptors to reduce central noradrenergic outflow, which helps tics, ADHD-related hyperactivity and opiate or nicotine withdrawal, and lowers blood pressure. Abrupt discontinuation can cause rebound hypertension and tachycardia, so it must be tapered."
+  },
+  {
+   "id": "ds-guanfacine-01",
+   "drugSlug": "guanfacine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Guanfacine is preferred over clonidine for some patients with ADHD because of which property?",
+   "options": [
+    "It is a selective alpha-2A agonist with less sedation, less hypotension and fewer withdrawal effects",
+    "It is a dopamine D2 partial agonist",
+    "It has a much shorter half-life, allowing finer titration",
+    "It is a selective noradrenaline reuptake inhibitor"
+   ],
+   "correctIndex": 0,
+   "explanation": "Guanfacine selectively targets the alpha-2A subtype, and the alpha-2A receptor is the one linked to prefrontal cortical function; this yields better tolerability with less sedation and less hypotension than clonidine's broader alpha-2 action, and it is markedly longer acting. It is an approved non-stimulant option for ADHD."
+  },
+  {
+   "id": "ds-diphenhydramine-01",
+   "drugSlug": "diphenhydramine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "An elderly patient taking over-the-counter diphenhydramine nightly for sleep presents with confusion, urinary retention and dry mouth. What is the concern?",
+   "options": [
+    "It is a strong cholinergic agonist causing bradycardia",
+    "It causes agranulocytosis",
+    "It is a benzodiazepine derivative causing dependence",
+    "Its anticholinergic burden causes delirium and retention, and anticholinergics are best avoided in the elderly"
+   ],
+   "correctIndex": 3,
+   "explanation": "Diphenhydramine is a first-generation H1 antihistamine with substantial muscarinic blockade; in older adults this causes delirium, urinary retention, constipation, blurred vision and falls. Its sedative effect also shows tolerance within days, so it is a poor long-term hypnotic - a well-known issue in geriatric prescribing."
+  },
+  {
+   "id": "ds-hydroxyzine-01",
+   "drugSlug": "hydroxyzine",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Hydroxyzine is used as a short-term anxiolytic and as an antipruritic. Why is it preferred over a benzodiazepine in some anxious patients?",
+   "options": [
+    "It has no central nervous system effects",
+    "It is a benzodiazepine antagonist",
+    "It is an antihistamine with sedative and anxiolytic action but no dependence potential or GABA-A interaction",
+    "It has no sedative effect, so it is non-sedating"
+   ],
+   "correctIndex": 2,
+   "explanation": "Hydroxyzine is a first-generation H1 antihistamine whose sedative action is exploited for short-term anxiety and pruritus, and it carries no dependence liability because it does not act on GABA-A receptors. Its drawbacks are sedation, anticholinergic effects and dose-dependent QTc prolongation."
+  }
+ ]
+}

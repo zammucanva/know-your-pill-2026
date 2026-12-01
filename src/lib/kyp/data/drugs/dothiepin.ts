@@ -1003,6 +1003,19 @@ export const dothiepin: Drug = {
       explanation: "UK fatal-toxicity analyses put dosulepin at the head of the TCA lethality table, and Indian texts pair it with amitriptyline as particularly dangerous in overdose — the single biggest clinical argument that displaced TCAs from first-line use. Tardive dyskinesia is dopamine-blockade territory (antipsychotics, amoxapine), hepatotoxicity fame belongs to duloxetine and the MAOI hydrazines historically, and venlafaxine's dose-related hypertension is real but neither unique nor dosulepin's. One number-free superlative, endlessly examined: dosulepin = most lethal TCA.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-dothiepin-01",
+      question: "Dothiepin (dosulepin) is used less than other TCAs largely because of which concern?",
+      options: [
+        "High risk of agranulocytosis",
+        "Irreversible MAO inhibition",
+        "Marked cardiotoxicity in overdose, with a narrow safety margin",
+        "Strong dopamine antagonism"
+      ],
+      correctIndex: 2,
+      explanation: "Dothiepin is as sedative as amitriptyline but has an especially narrow margin in overdose, being strongly associated with fatal arrhythmias, which led UK regulators to restrict its use. It is a good example of why TCA choice considers overdose lethality, not just efficacy.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

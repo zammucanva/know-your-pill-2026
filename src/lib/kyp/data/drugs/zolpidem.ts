@@ -918,6 +918,32 @@ export const zolpidem: Drug = {
       explanation: "Z-drugs such as zolpidem retain benzodiazepine-like dependence potential and are scheduled (C-IV in the USA), while ramelteon's melatonergic mechanism produces no euphoria or dependence and the drug is unscheduled, which is why it is the textbook choice for the insomniac with a substance-use history. Amphetamine-level Schedule II status is wrong for both, and zolpidem is prescription-only rather than an over-the-counter sale. Keeping the scheduled-versus-unscheduled contrast in mind is a recurring exam theme.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-zolpidem-01",
+      question: "Zolpidem is a 'Z-drug' that shares the benzodiazepine binding site. What makes it pharmacologically distinct from benzodiazepines?",
+      options: [
+        "It blocks GABA-A receptors directly",
+        "It binds preferentially to GABA-A receptors containing the alpha-1 subunit, giving more selective hypnotic action with less anxiolytic, myorelaxant and anticonvulsant effect",
+        "It is a melatonin receptor agonist",
+        "It is a histamine H1 agonist"
+      ],
+      correctIndex: 1,
+      explanation: "Zolpidem is an imidazopyridine with relative selectivity for alpha-1-containing GABA-A receptors, which mediate sedation; hence it is hypnotic rather than anxiolytic or anticonvulsant at usual doses. It is not a benzodiazepine chemically, yet the FDA requires the same boxed warnings about dependence and complex sleep behaviours.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-zolpidem-02",
+      question: "A patient on zolpidem is found to have driven a car at night with no memory of it the next morning. Which adverse effect is this, and what is the regulatory consequence?",
+      options: [
+        "Rebound insomnia; no action needed",
+        "Serotonin syndrome; give cyproheptadine",
+        "Tardive dyskinesia; reduce the dose",
+        "Complex sleep behaviour (sleep-driving/sleep-walking) - a boxed warning exists, and the drug should be stopped"
+      ],
+      correctIndex: 3,
+      explanation: "Zolpidem can produce 'complex sleep behaviours' - sleep-walking, sleep-driving, sleep-eating and even phone calls - with complete anterograde amnesia, and this carries an FDA boxed warning. The drug must be stopped permanently, because continuing risks serious harm and the behaviour can recur at the same or even lower doses.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

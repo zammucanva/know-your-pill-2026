@@ -1,0 +1,310 @@
+{
+ "questions": [
+  {
+   "id": "ds-sertraline-01",
+   "drugSlug": "sertraline",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 58-year-old man develops persistent low mood 6 weeks after an acute myocardial infarction. His cardiologist is willing to start an antidepressant but wants the agent with the best cardiac safety evidence. Which SSRI is the drug of choice?",
+   "options": [
+    "Citalopram",
+    "Paroxetine",
+    "Sertraline",
+    "Fluvoxamine"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sertraline is the SSRI of choice in ischaemic heart disease: the SADHART trial showed it is well tolerated with no significant effect on left ventricular ejection fraction or QTc. Citalopram is the wrong choice here because of dose-dependent QTc prolongation, and paroxetine adds anticholinergic burden in a patient who may already be on beta-blockers and nitrates."
+  },
+  {
+   "id": "ds-sertraline-02",
+   "drugSlug": "sertraline",
+   "domain": "Indian Practice",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "top",
+   "question": "A 29-year-old woman with recurrent major depressive disorder is 9 weeks pregnant and needs to continue antidepressant therapy. Of the SSRIs, which has the largest body of evidence for safety in pregnancy and is generally preferred?",
+   "options": [
+    "Sertraline",
+    "Paroxetine",
+    "Fluoxetine",
+    "Citalopram"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sertraline has the most extensive pregnancy safety data and the lowest placental transfer of the SSRIs, making it the usual first choice. Paroxetine is specifically avoided in the first trimester because of an association with cardiac septal defects, and fluoxetine has a very long half-life that complicates late-trimester management of neonatal adaptation."
+  },
+  {
+   "id": "ds-fluoxetine-01",
+   "drugSlug": "fluoxetine",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "A patient stopping fluoxetine abruptly reports far less discontinuation syndrome than a friend who stopped paroxetine abruptly. Which pharmacokinetic property best explains this?",
+   "options": [
+    "Fluvoxamine has very high bioavailability but a short half-life",
+    "Paroxetine is a potent CYP2D6 inhibitor",
+    "Fluoxetine has a long half-life with a long-lived active metabolite (norfluoxetine)",
+    "Sertraline has a short half-life and no active metabolite"
+   ],
+   "correctIndex": 2,
+   "explanation": "Fluoxetine's parent half-life of 4-6 days and norfluoxetine's half-life of 4-16 days mean the drug effectively tapers itself after stopping, blunting discontinuation symptoms. This same long half-life is why it takes weeks to wash out before starting an MAOI, and why switching away from fluoxetine needs more caution than switching away from most SSRIs."
+  },
+  {
+   "id": "ds-fluoxetine-02",
+   "drugSlug": "fluoxetine",
+   "domain": "Drug Interactions",
+   "difficulty": "Advanced",
+   "style": "vignette",
+   "afterSectionId": "knowledge-graph",
+   "question": "A 44-year-old woman with breast cancer is taking tamoxifen. Her oncologist must treat her depression but is concerned about reducing tamoxifen's efficacy. Which SSRI is most problematic?",
+   "options": [
+    "Fluvoxamine",
+    "Sertraline",
+    "Escitalopram",
+    "Fluoxetine"
+   ],
+   "correctIndex": 3,
+   "explanation": "Fluoxetine is a potent CYP2D6 inhibitor, and CYP2D6 converts tamoxifen to its active metabolite endoxifen; inhibition can therefore reduce tamoxifen efficacy and has been linked to higher recurrence risk. Sertraline, escitalopram and citalopram are far weaker CYP2D6 inhibitors and are the preferred antidepressants in this setting."
+  },
+  {
+   "id": "ds-escitalopram-01",
+   "drugSlug": "escitalopram",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Escitalopram shows greater antidepressant potency than citalopram despite both being SERT blockers. What accounts for this difference?",
+   "options": [
+    "Escitalopram additionally blocks NET at therapeutic doses",
+    "Escitalopram has active metabolites that citalopram lacks",
+    "Escitalopram has much higher plasma protein binding",
+    "Escitalopram is the pure S-enantiomer; the R-enantiomer in citalopram antagonises the allosteric SERT site and opposes the S-enantiomer"
+   ],
+   "correctIndex": 3,
+   "explanation": "Citalopram is a racemate. The S-enantiomer (escitalopram) carries the SERT-blocking activity, while the R-enantiomer binds the allosteric site and partially antagonises the S-enantiomer's effect. Removing it from the racemate increases potency, allowing effective treatment at roughly half the milligram dose."
+  },
+  {
+   "id": "ds-paroxetine-01",
+   "drugSlug": "paroxetine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Foundation",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 68-year-old man on paroxetine develops dry mouth, constipation, blurred vision and urinary hesitancy. Which SSRI property explains this cluster?",
+   "options": [
+    "Potent muscarinic (anticholinergic) blockade",
+    "Potent alpha-1 adrenergic blockade",
+    "Strong H1 histamine blockade causing sedation",
+    "Dopamine D2 receptor blockade"
+   ],
+   "correctIndex": 0,
+   "explanation": "Paroxetine is the most anticholinergic of the SSRIs, producing classical atropinic effects - dry mouth, constipation, blurred vision, urinary retention and cognitive fog. This makes it the least suitable SSRI in older adults and in men with prostatic enlargement, where sertraline or escitalopram are preferred."
+  },
+  {
+   "id": "ds-citalopram-02",
+   "drugSlug": "citalopram",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient is known to be a CYP2C19 poor metaboliser. What is the appropriate maximum citalopram dose?",
+   "options": [
+    "80 mg/day",
+    "20 mg/day",
+    "60 mg/day",
+    "40 mg/day"
+   ],
+   "correctIndex": 1,
+   "explanation": "CYP2C19 poor metabolisers clear citalopram slowly, so levels - and QTc risk - rise disproportionately; the maximum is therefore halved to 20 mg/day. The same 20 mg cap applies in adults over 60, in hepatic impairment, and with cimetidine."
+  },
+  {
+   "id": "ds-fluvoxamine-01",
+   "drugSlug": "fluvoxamine",
+   "domain": "Drug Interactions",
+   "difficulty": "Advanced",
+   "style": "vignette",
+   "afterSectionId": "knowledge-graph",
+   "question": "A patient on fluvoxamine is prescribed tizanidine for spasticity. This combination is contraindicated. Which enzyme mechanism is responsible?",
+   "options": [
+    "Fluvoxamine is a potent CYP1A2 inhibitor, and tizanidine is a CYP1A2 substrate with a narrow therapeutic index",
+    "Fluvoxamine induces CYP3A4 and lowers tizanidine levels",
+    "Fluvoxamine inhibits MAO and causes hypertensive crisis with tizanidine",
+    "Fluvoxamine displaces tizanidine from plasma protein binding sites"
+   ],
+   "correctIndex": 0,
+   "explanation": "Fluvoxamine is the most potent CYP1A2 inhibitor among the SSRIs. Tizanidine is metabolised almost entirely by CYP1A2, so inhibition causes large increases in tizanidine levels with hypotension and sedation - hence the contraindication. The same mechanism raises clozapine and theophylline levels."
+  },
+  {
+   "id": "ds-fluvoxamine-02",
+   "drugSlug": "fluvoxamine",
+   "domain": "Clinical Uses",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "top",
+   "question": "Among the six SSRIs, fluvoxamine is the one whose US FDA approval is restricted to which indication?",
+   "options": [
+    "Panic disorder",
+    "Obsessive-compulsive disorder",
+    "Post-traumatic stress disorder",
+    "Generalised anxiety disorder"
+   ],
+   "correctIndex": 1,
+   "explanation": "Fluvoxamine is FDA-approved only for obsessive-compulsive disorder, which distinguishes it from the other SSRIs with broader mood and anxiety indications. It remains widely used off-label in India and Europe for depression, but is not approved for it in the US."
+  },
+  {
+   "id": "ds-venlafaxine-01",
+   "drugSlug": "venlafaxine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 47-year-old woman with depression is titrated from venlafaxine 75 mg to 225 mg daily. At the higher dose she develops sustained blood pressure elevation of 158/98 mmHg. What best explains this?",
+   "options": [
+    "Serotonin excess causing vasoconstriction at all doses",
+    "Venlafaxine is a potent alpha-1 agonist",
+    "Noradrenergic reuptake blockade becomes clinically significant at higher doses",
+    "Venlafaxine inhibits MAO at high doses"
+   ],
+   "correctIndex": 2,
+   "explanation": "Venlafaxine has dose-dependent pharmacology: at low doses it is predominantly serotonergic, while noradrenergic reuptake blockade emerges at higher doses and produces dose-related hypertension. Blood pressure should be monitored on the higher dose range - a classic NEET-PG discriminator for venlafaxine among the SNRIs."
+  },
+  {
+   "id": "ds-venlafaxine-02",
+   "drugSlug": "venlafaxine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Which antidepressant has the highest incidence of a severe discontinuation syndrome, with symptoms often appearing within 24 hours of a missed dose?",
+   "options": [
+    "Venlafaxine",
+    "Fluoxetine",
+    "Sertraline",
+    "Escitalopram"
+   ],
+   "correctIndex": 0,
+   "explanation": "Venlafaxine's very short half-life (about 5 hours for the parent drug) makes it the antidepressant most notorious for an early and severe discontinuation syndrome - dizziness, nausea, electric-shock-like paraesthesias, irritability and anxiety. Fluoxetine, by contrast, is the least likely because of its long half-life."
+  },
+  {
+   "id": "ds-duloxetine-01",
+   "drugSlug": "duloxetine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 55-year-old diabetic man has painful burning feet with reduced monofilament sensation, plus coexisting depression. Which SNRI has a specific FDA-approved indication for both his pain and his mood?",
+   "options": [
+    "Venlafaxine",
+    "Milnacipran",
+    "Duloxetine",
+    "Desvenlafaxine"
+   ],
+   "correctIndex": 2,
+   "explanation": "Duloxetine is approved for diabetic peripheral neuropathic pain as well as depression, generalised anxiety disorder and fibromyalgia, making it a rational single agent here. Venlafaxine, milnacipran and desvenlafaxine do not carry the diabetic neuropathy indication."
+  },
+  {
+   "id": "ds-duloxetine-02",
+   "drugSlug": "duloxetine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "In which group of patients should duloxetine be avoided because of a hepatotoxicity risk?",
+   "options": [
+    "Patients with hepatic impairment or heavy alcohol use",
+    "Patients with chronic kidney disease",
+    "Patients with controlled hypothyroidism",
+    "Patients with mild asthma"
+   ],
+   "correctIndex": 0,
+   "explanation": "Duloxetine undergoes extensive hepatic metabolism, and substantial alcohol use together with duloxetine has been associated with clinically evident hepatic injury; it is therefore not recommended in hepatic impairment or heavy drinkers. Renal impairment matters, but for duloxetine the boxed concern is hepatotoxicity."
+  },
+  {
+   "id": "ds-desvenlafaxine-01",
+   "drugSlug": "desvenlafaxine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Desvenlafaxine is best described as which of the following?",
+   "options": [
+    "The active metabolite of venlafaxine (O-desmethylvenlafaxine)",
+    "A novel SERT-selective agent unrelated to venlafaxine",
+    "A prodrug of venlafaxine",
+    "A mixed SERT and D2 antagonist"
+   ],
+   "correctIndex": 0,
+   "explanation": "Desvenlafaxine is the major active metabolite of venlafaxine - O-desmethylvenlafaxine - and is marketed as the succinate salt in a fixed 50 mg dose. It is not a prodrug; it is the already-active compound that venlafaxine is converted into."
+  },
+  {
+   "id": "ds-desvenlafaxine-02",
+   "drugSlug": "desvenlafaxine",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "What is a practical pharmacokinetic advantage of desvenlafaxine over venlafaxine?",
+   "options": [
+    "It is not protein bound at all",
+    "It has no hepatic metabolism whatsoever",
+    "It is excreted entirely by the lungs",
+    "It is cleared largely unchanged by renal excretion and conjugation, so it is less dependent on CYP2D6"
+   ],
+   "correctIndex": 3,
+   "explanation": "Desvenlafaxine is eliminated mainly unchanged in urine plus by glucuronidation, so it is far less dependent on CYP2D6 than venlafaxine, which is a CYP2D6 substrate. That reduces the potential for CYP2D6-related interaction variability - though the trade-off is that dose adjustment is needed in renal impairment."
+  },
+  {
+   "id": "ds-milnacipran-01",
+   "drugSlug": "milnacipran",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "How does milnacipran differ from the other SNRIs such as venlafaxine and duloxetine?",
+   "options": [
+    "It is the only SNRI that blocks dopamine reuptake",
+    "It is relatively more noradrenergic than serotonergic - it blocks NE reuptake more potently than 5-HT reuptake",
+    "It is a prodrug requiring hepatic activation",
+    "It is a selective D2 receptor partial agonist"
+   ],
+   "correctIndex": 1,
+   "explanation": "Most SNRIs are more serotonergic than noradrenergic, but milnacipran reverses this - it inhibits noradrenaline reuptake more potently than serotonin reuptake. That profile underlies its use in fibromyalgia, where noradrenergic descending inhibition of pain is the therapeutic target."
+  },
+  {
+   "id": "ds-atomoxetine-01",
+   "drugSlug": "atomoxetine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 10-year-old boy with ADHD has a history of stimulant misuse in an older sibling and the family wants to avoid a controlled substance. Which agent is the appropriate non-stimulant option?",
+   "options": [
+    "Methylphenidate",
+    "Atomoxetine",
+    "Lisdexamfetamine",
+    "Modafinil"
+   ],
+   "correctIndex": 1,
+   "explanation": "Atomoxetine is a selective noradrenaline reuptake inhibitor, is not a scheduled controlled substance, and has no abuse potential - the usual reason it is chosen when stimulant diversion is a concern. Its boxed warning is for suicidal ideation in children, not for dependence."
+  },
+  {
+   "id": "ds-reboxetine-01",
+   "drugSlug": "reboxetine",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "top",
+   "question": "Reboxetine is best characterised by which statement?",
+   "options": [
+    "A potent SERT inhibitor marketed as an SSRI",
+    "A MAO-A inhibitor used for atypical depression",
+    "A 5-HT2C antagonist with weight-loss indications",
+    "A selective noradrenaline reuptake inhibitor approved in Europe but not by the US FDA for depression"
+   ],
+   "correctIndex": 3,
+   "explanation": "Reboxetine is a selective noradrenaline reuptake inhibitor used as an antidepressant in Europe and parts of Asia, but it was not approved by the US FDA for depression. It shares the class profile of the NRIs - noradrenergic rather than serotonergic effects."
+  }
+ ]
+}

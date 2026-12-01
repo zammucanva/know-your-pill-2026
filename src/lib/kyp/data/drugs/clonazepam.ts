@@ -1014,6 +1014,19 @@ export const clonazepam: Drug = {
       explanation: "Tripathi states clonazepam blocks PTZ seizures at mildly sedating doses but is singularly ineffective in GTCS, while being primarily employed in absence seizures and useful as a myoclonic adjuvant. The other options invert or inflate its spectrum.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-clonazepam-01",
+      question: "Clonazepam is a long-acting benzodiazepine with which additional neurological indications?",
+      options: [
+        "Trigeminal neuralgia only",
+        "Cluster headache prophylaxis",
+        "Myoclonus and absence seizures as adjunctive therapy",
+        "Essential tremor as first-line"
+      ],
+      correctIndex: 2,
+      explanation: "Besides panic disorder and anxiety, clonazepam has anti-epileptic uses - particularly against myoclonic seizures and as an adjunct in typical absence seizures - because of its long half-life and sustained effect. Like all benzodiazepines it causes tolerance to the anticonvulsant effect.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {
