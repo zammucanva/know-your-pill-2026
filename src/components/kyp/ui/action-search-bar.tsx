@@ -302,6 +302,9 @@ export function ActionSearchBar({ className }: { className?: string }) {
               </div>
             ) : (
               <motion.ul
+                // Remounted per query: rows added to an already-shown list
+                // stay at the "hidden" variant and are invisible.
+                key={debounced}
                 id={listId}
                 role="listbox"
                 aria-label={typed ? "Search results" : "Quick actions"}
