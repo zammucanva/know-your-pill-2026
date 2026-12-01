@@ -58,6 +58,9 @@ export function matchKypStructure(name: string) {
     .replace(/^(left|right)\s+/, "")
     .trim();
 
+  // The liver is modelled as its segments, so each of them shows the liver notes.
+  if (lower.includes("segment of liver")) return getStructureById("liver");
+
   // Direct name match (original + stripped)
   for (const candidate of [lower, stripped]) {
     const byName = getStructureById(candidate.replace(/\s+/g, "-"));
