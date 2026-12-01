@@ -4,6 +4,7 @@ import * as React from "react";
 import { Canvas } from "@react-three/fiber";
 import { Suspense } from "react";
 import { AnatomyScene } from "./anatomy-scene";
+import { BASE_FOV } from "@/lib/anatomy/explode";
 import { useDeviceTier } from "@/lib/hooks/use-device-tier";
 import { useModelLoadingStore } from "@/lib/anatomy/store/model-loading-store";
 
@@ -49,7 +50,7 @@ export function AnatomyCanvas() {
 
   return (
     <Canvas
-      camera={{ position: [0, 0.9, 3.6], fov: 34, near: 0.01, far: 100 }}
+      camera={{ position: [0, 0.9, 3.6], fov: BASE_FOV, near: 0.01, far: 100 }}
       gl={{
         antialias: tier !== "low",
         alpha: false,

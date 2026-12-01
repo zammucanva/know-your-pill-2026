@@ -204,6 +204,29 @@ export function computeBrainExplodeOffsets(
   });
 }
 
+/**
+ * Field of view while exploded. The parts spread sideways, so the view widens
+ * with them. The camera does not move, so zoom and rotation are unaffected.
+ */
+export const BASE_FOV = 34;
+export const EXPLODED_FOV = 44;
+export const explodeFov = (level: number) => BASE_FOV + (EXPLODED_FOV - BASE_FOV) * Math.max(0, Math.min(1, level));
+
+/** How quickly the shown explode level closes on the requested one (per second). */
+export const EXPLODE_SMOOTHING = 7;
+
+/**
+ * One animation frame of the explode: ease `current` towards `target`.
+ * Frame-rate independent, never overshoots, and lands exactly on the target.
+ * `delta` is capped because an on-demand render loop reports the whole idle
+ * time as the first frame's delta, which would otherwise jump straight there.
+ */
+export function stepExplodeLevel(current: number, target: number, delta: number): number {
+  const dt = Math.min(Math.max(delta, 0), 1 / 30);
+  const next = target + (current - target) * Math.exp(-EXPLODE_SMOOTHING * dt);
+  return Math.abs(next - target) < 0.001 ? target : next;
+}
+
 export function isFiniteOffset(offset: [number, number, number]): boolean {
   return Number.isFinite(offset[0]) && Number.isFinite(offset[1]) && Number.isFinite(offset[2]);
 }
