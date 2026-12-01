@@ -12,7 +12,9 @@ models from the University of Washington and "Cranial Nerves and Foramina" by th
 Adaptations: FBX files exported with Blender, axes converted to Y-up metres, welded and simplified (quadric
 decimation, per-system triangle budgets), smooth normals quantized to signed 16-bit, packed into binary chunks;
 label stubs, origin/insertion markers and sulcus-only filler meshes omitted; side suffixes (.l/.r) rewritten as
-"Left"/"Right" names. The non-commercial Z-Anatomy parts (inner ear, kidney) are NOT included. Rebuild with
+"Left"/"Right" names. Muscle attachment patches are listed as their own layer, named by the side they sit on; the
+duplicate BodyParts3D lacrimal bones and the whole-liver mesh (its segments are kept) are left out of the manifests
+(`scripts/anatomy/clean_manifest.py`). The non-commercial Z-Anatomy parts (inner ear, kidney) are NOT included. Rebuild with
 `scripts/anatomy/export_zanatomy.py` and `scripts/anatomy/build_atlas.py`.
 
 **ShareAlike:** the adapted geometry files in this folder (`atlas.json`, `body-*.bin.gz`) are distributed under

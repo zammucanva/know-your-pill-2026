@@ -1,7 +1,7 @@
 import type { AnatomicalSystem, SystemId } from "./types";
 
 /**
- * The 15 anatomical systems from BodyParts3D.
+ * The 15 anatomical systems from BodyParts3D, plus the muscle attachment layer.
  *
  * These match the `system` field in each BodyParts3D part, so the
  * SystemsPanel can directly toggle visibility on the real model.
@@ -143,6 +143,15 @@ export const systems: AnatomicalSystem[] = [
     color: "#aec3bb",
     defaultVisible: false,
     icon: "Link",
+  },
+  {
+    id: "attachments",
+    name: "Muscle Attachments",
+    description:
+      "Patches marking where muscles attach to bones. They are surface markings, not separate structures of their own.",
+    color: "#a9705f",
+    defaultVisible: false,
+    icon: "MapPin",
   },
 ];
 

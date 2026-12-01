@@ -76,7 +76,7 @@ export function AnatomyWorkspace() {
 
       <p className="mt-4 text-xs leading-relaxed text-[var(--muted-foreground)]">
         Anatomy: Z-Anatomy (CC BY-SA 4.0) and BodyParts3D, © The Database Center for Life Science
-        (CC BY 4.0); adult male reference model, 3,101 structures. Educational use only, not a
+        (CC BY 4.0); adult male reference model, 3,098 structures. Educational use only, not a
         clinical tool.
         {quality === "lite" && (
           <>

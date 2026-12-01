@@ -36,10 +36,10 @@ export interface AssetManifest {
 
 export const assetManifest: AssetManifest = {
   kind: "real",
-  statusLabel: "Z-Anatomy + BodyParts3D, 3,101 structures loaded",
+  statusLabel: "Z-Anatomy + BodyParts3D, 3,098 structures loaded",
   draco: false,
   meshopt: true,
   license: "CC BY-SA 4.0 (Z-Anatomy) and CC BY 4.0 (BodyParts3D, © The Database Center for Life Science)",
   sourceUrl: "https://github.com/LluisV/Z-Anatomy",
-  structureCount: 3101,
+  structureCount: 3098,
 };

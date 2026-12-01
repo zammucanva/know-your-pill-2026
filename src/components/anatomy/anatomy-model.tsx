@@ -23,13 +23,14 @@ const SYSTEM_COLORS: Record<string, string> = {
   arterial: "#c05245", venous: "#527c9f", nervous: "#d9b8aa", respiratory: "#b98991",
   digestive: "#b8916b", urinary: "#b47961", lymphatic: "#879f7c", endocrine: "#c5a09a",
   reproductive: "#bda098", integumentary: "#ba9b7d", connective: "#aec3bb",
+  attachments: "#a9705f",
 };
 
 const SYSTEM_ORDER = [
   "integumentary", "connective", "muscular", "skeletal",
   "arterial", "venous", "cardiac", "respiratory",
   "digestive", "urinary", "endocrine", "reproductive",
-  "lymphatic", "sensory", "nervous",
+  "lymphatic", "sensory", "nervous", "attachments",
 ];
 
 export function AnatomyModel() {
