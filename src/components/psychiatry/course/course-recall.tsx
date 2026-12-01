@@ -1,6 +1,7 @@
 "use client";
 
-import { ExternalLink, ArrowLeft, ArrowRight, Library } from "lucide-react";
+import { isWebsiteReference } from "@/lib/kyp/display-sources";
+import { ArrowLeft, ArrowRight, Library } from "lucide-react";
 import Link from "next/link";
 import { Container } from "@/components/kyp/ui/container";
 import { Section } from "@/components/kyp/ui/section";
@@ -83,7 +84,9 @@ export function CourseReferences({ course }: { course: PsychiatryCourse }) {
         />
         <div className="mt-10 space-y-6">
           {categories.map(({ key, label }) => {
-            const refs = course.references[key] as { source: string; section?: string; url?: string }[];
+            const refs = (course.references[key] as { source: string; section?: string }[]).filter(
+              (r) => !isWebsiteReference(key, r.source)
+            );
             if (refs.length === 0) return null;
             return (
               <div key={key}>
@@ -103,16 +106,6 @@ export function CourseReferences({ course }: { course: PsychiatryCourse }) {
                         </p>
                         {reference.section && (
                           <p className="mt-0.5 text-caption text-muted-foreground">{reference.section}</p>
-                        )}
-                        {reference.url && (
-                          <a
-                            href={reference.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="mt-1 inline-flex items-center gap-0.5 text-caption text-brand underline-offset-4 hover:underline"
-                          >
-                            Open source <ExternalLink className="h-2.5 w-2.5" />
-                          </a>
                         )}
                       </div>
                     </li>

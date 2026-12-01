@@ -157,7 +157,7 @@ describe("evidence layer: rendering and honesty", () => {
     expect(h).toContain("data-jurisdiction-note");
     expect(h).toContain("US product label. Indian product information has not been checked");
     expect(h).toContain("tyramine");
-    expect(h).toContain("DailyMed set id b72d8187-dfcc-4ea0-b5e9-c0be95b69a27");
+    expect(h).toContain("US label reference b72d8187-dfcc-4ea0-b5e9-c0be95b69a27");
     expect(h).toMatch(/Accessed \d{4}-\d{2}-\d{2}/);
     expect(h).toContain("Not clinically reviewed");
     expect(h).toContain("data-claim-passage");

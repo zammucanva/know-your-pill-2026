@@ -95,7 +95,7 @@ export const EXPLANATION_COPY = {
       "These statements come from the product label or leaflet named under each one. They are rewritten in plain words, have not been reviewed by a clinician, and do not replace advice from your pharmacist or prescriber.",
     jurisdiction: {
       US: "This is a US product label. Indian product information has not been checked, and Indian labels may differ.",
-      USINFO: "This is a US drug-information page for patients (MedlinePlus), not a product label. Indian product information has not been checked, and Indian labels may differ.",
+      USINFO: "This is a US drug-information page for patients, not a product label. Indian product information has not been checked, and Indian labels may differ.",
       UK: "This is a UK package leaflet. Indian product information has not been checked, and Indian leaflets may differ.",
       INSAFETY: "This is an Indian drug safety alert (Indian Pharmacopoeia Commission, PvPI). It is an Indian source, but it is a signal from reports of suspected reactions, not a product label: it gives no rate, cause or dosing advice.",
       CA: "This is a Canadian product monograph (Health Canada), which is written for clinicians. Indian product information has not been checked, and Indian labels may differ.",
@@ -133,7 +133,7 @@ export const EXPLANATION_COPY = {
       "registry-wording": "Patient wording from this guide's own records. Not clinically reviewed.",
       "standard-wording": "Standard wording used for many medicines. Not specific to this one.",
       "general-direction": "A general direction, not information about this medicine.",
-      "info-page-only": "Only a patient information page (MedlinePlus, US National Library of Medicine) supports this part. It is not a product label and not an Indian source, and it describes the medicine in general, not one product or strength.",
+      "info-page-only": "Only a patient information page (US National Library of Medicine) supports this part. It is not a product label and not an Indian source, and it describes the medicine in general, not one product or strength.",
       "safety-alert-only": "Only an Indian drug safety alert list entry supports this part. That list records safety signals from reports. It is not a product label and does not describe the medicine fully.",
       unavailable: "Nothing supported to show here. This is not a sign that nothing applies.",
     },

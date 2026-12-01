@@ -63,11 +63,11 @@ describe("MedlinePlus drug-information pages as a gap-filling US source", () => 
     expect(claimsFor("mesoridazine").length).toBeGreaterThan(5);
   });
 
-  test("the page names MedlinePlus, not a product label, and keeps the page's own words", () => {
+  test("the page says it is a patient-information page, not a product label, and keeps the page's own words", () => {
     const h = html("mesoridazine");
-    expect(h).toContain("MedlinePlus Drug Information");
+    expect(h).not.toContain("MedlinePlus"); // no website names are shown
     expect(h).toContain("US drug-information page for patients");
-    expect(h).toContain("This is a US drug-information page for patients (MedlinePlus), not a product label.");
+    expect(h).toContain("This is a US drug-information page for patients, not a product label.");
     expect(h).not.toContain("This is a US product label.");
     expect(h.replace(/<[^>]+>/g, " ")).toContain("This drug must be taken regularly for a few weeks before its full effect is felt.");
     expect(h).not.toContain("data-claim-form"); // no 'written for this form' chip on a page that names no product
