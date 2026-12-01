@@ -46,6 +46,18 @@ The commit, push and remote check for each milestone are recorded in the log at 
 | Curated cross-specialty relationships | 0 |
 | Medical claims researched and verified in this project | 0 |
 
+## 3D Anatomy
+
+Added to the programme on 2026-12-01. Branch `fix/anatomy-smooth-explode` (own pull request).
+
+| Item | State |
+|---|---|
+| Exploded view moves all systems together, eased | implemented, tested, checked in a browser |
+| View widens so the exploded model stays in frame | implemented, checked in a browser at desktop size |
+| Reduced-motion preference respected | implemented, not checked in a browser |
+| Clicking a muscle while exploded selects the right one | planned: picking still uses the unexploded positions |
+| Frame rate on a real phone | not measured |
+
 ## Open decisions for the owner
 
 1. Correct the Mazetol (mirtazapine) and Zosert (ziprasidone) brand entries? See `SERVICE-INVENTORY.md` section 4.
