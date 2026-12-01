@@ -55,7 +55,7 @@ Added to the programme on 2026-12-01. Branch `fix/anatomy-smooth-explode` (own p
 | Exploded view moves all systems together, eased | implemented, tested, checked in a browser |
 | View widens so the exploded model stays in frame | implemented, checked in a browser at desktop size |
 | Reduced-motion preference respected | implemented, not checked in a browser |
-| Clicking a muscle while exploded selects the right one | planned: picking still uses the unexploded positions |
+| Clicking a muscle while exploded picks it where it is drawn | implemented, tested, spot-checked in a browser |
 | Frame rate on a real phone | not measured |
 
 ## Open decisions for the owner
