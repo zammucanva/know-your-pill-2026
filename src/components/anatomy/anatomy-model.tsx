@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import * as THREE from "three";
-import { useThree, type ThreeEvent } from "@react-three/fiber";
+import { useFrame, useThree, type ThreeEvent } from "@react-three/fiber";
 import { useAnatomyModel, type BP3DAtlas } from "@/lib/hooks/use-anatomy-model";
 import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { useCameraStore } from "@/lib/anatomy/store/camera-store";
@@ -11,9 +11,12 @@ import {
   computeExplodeOffsets,
   computeBrainExplodeOffsets,
   classifyMusclePart,
+  stepExplodeLevel,
+  explodeFov,
   type ExplodableSystem,
   DEFAULT_EXPLODE_DISTANCE,
 } from "@/lib/anatomy/explode";
+import { createExplodedRaycast } from "@/lib/anatomy/exploded-raycast";
 
 const SYSTEM_COLORS: Record<string, string> = {
   skeletal: "#e8dfc4", muscular: "#9c3f38", cardiac: "#b96760", sensory: "#b0c8ce",
@@ -36,7 +39,6 @@ export function AnatomyModel() {
   const hoveredStructureId = useAnatomyStore((s) => s.hoveredStructureId);
   const selectStructure = useAnatomyStore((s) => s.selectStructure);
   const setHovered = useAnatomyStore((s) => s.setHovered);
-  const explodeLevel = useCameraStore((s) => s.explodeLevel);
   const brainModeActive = useAnatomyStore((s) => s.brainModeActive);
   const activeBrainPreset = useAnatomyStore((s) => s.activeBrainPreset);
 
@@ -46,7 +48,35 @@ export function AnatomyModel() {
     [systemVisibility]
   );
 
-  // System-level explode offsets (mesh.position for all systems except muscular)
+  // One eased explode level drives every system and the muscle shader, so they
+  // move together. It is a ref, not state: dragging the slider re-renders nothing.
+  const explodeLevelRef = React.useRef({ value: useCameraStore.getState().explodeLevel });
+  const invalidate = useThree((s) => s.invalidate);
+  React.useEffect(() => useCameraStore.subscribe(() => invalidate()), [invalidate]);
+  // Coming back to the page with the model already exploded: start at that view.
+  const get = useThree((s) => s.get);
+  React.useEffect(() => {
+    const { camera } = get();
+    if (!(camera instanceof THREE.PerspectiveCamera)) return;
+    camera.fov = explodeFov(explodeLevelRef.current.value);
+    camera.updateProjectionMatrix();
+    invalidate();
+  }, [get, invalidate]);
+  // Priority -1: runs before the meshes read the value in the same frame.
+  useFrame(({ camera }, delta) => {
+    const shown = explodeLevelRef.current;
+    const target = useCameraStore.getState().explodeLevel;
+    if (shown.value === target) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    shown.value = reduced ? target : stepExplodeLevel(shown.value, target, delta);
+    if (camera instanceof THREE.PerspectiveCamera) {
+      camera.fov = explodeFov(shown.value);
+      camera.updateProjectionMatrix();
+    }
+    invalidate();
+  }, -1);
+
+  // Fully exploded offsets per system (mesh.position for all systems except muscular)
   const explodeOffsets = React.useMemo<Map<string, [number, number, number]>>(() => {
     const result = new Map<string, [number, number, number]>();
     if (!geometries) return result;
@@ -65,13 +95,13 @@ export function AnatomyModel() {
       });
     }
     const offsets = brainModeActive
-      ? computeBrainExplodeOffsets(explodable, explodeLevel)
-      : computeExplodeOffsets(explodable, explodeLevel, DEFAULT_EXPLODE_DISTANCE);
+      ? computeBrainExplodeOffsets(explodable, 1)
+      : computeExplodeOffsets(explodable, 1, DEFAULT_EXPLODE_DISTANCE);
     for (const o of offsets) result.set(o.systemId, o.offset);
     // Muscular system-level offset is ALWAYS zero when per-part explode is active
     if (!brainModeActive) result.set("muscular", [0, 0, 0]);
     return result;
-  }, [geometries, isSystemVisible, brainModeActive, explodeLevel]);
+  }, [geometries, isSystemVisible, brainModeActive]);
 
   // Compute per-part explode DataTexture data for the muscular system
   const muscleExplodeData = React.useMemo<Float32Array<ArrayBuffer> | null>(() => {
@@ -122,7 +152,7 @@ export function AnatomyModel() {
             selectedPartId={selectedStructureId}
             hoveredPartId={hoveredStructureId}
             explodeOffset={offset}
-            explodeLevel={explodeLevel}
+            explodeLevelRef={explodeLevelRef}
             muscleExplodeData={muscleData}
             brainModeActive={brainModeActive}
             brainPreset={activeBrainPreset}
@@ -144,7 +174,7 @@ interface SystemMeshProps {
   selectedPartId: string | null;
   hoveredPartId: string | null;
   explodeOffset: [number, number, number];
-  explodeLevel: number;
+  explodeLevelRef: React.RefObject<{ value: number }>;
   muscleExplodeData: Float32Array<ArrayBuffer> | null;
   brainModeActive: boolean;
   brainPreset: string | null;
@@ -154,7 +184,7 @@ interface SystemMeshProps {
 
 function SystemMesh({
   systemId, geometry, parts, color, visible,
-  selectedPartId, hoveredPartId, explodeOffset, explodeLevel,
+  selectedPartId, hoveredPartId, explodeOffset, explodeLevelRef,
   muscleExplodeData, brainModeActive, brainPreset,
   onSelect, onHover,
 }: SystemMeshProps) {
@@ -204,15 +234,6 @@ function SystemMesh({
     return tex;
   }, [muscleExplodeData, textureWidth]);
 
-  // ── SHARED explode-level uniform (the race-free pattern) ─────────
-  //
-  // A single stable uniform object is handed to EVERY compiled shader
-  // program via onBeforeCompile. Because all programs reference the
-  // same object, updating .value propagates instantly regardless of
-  // when (or whether) Three.js recompiles — no shaderRef, no
-  // setTimeout fallback, no lost updates.
-  const explodeLevelUniform = React.useRef({ value: 0 });
-
   // ── GPU resource disposal ────────────────────────────────────────
   React.useEffect(() => {
     return () => {
@@ -242,32 +263,16 @@ function SystemMesh({
     invalidate();
   }, [stateReady, parts, selectedPartId, hoveredPartId, brainModeActive, brainPreset, systemId, invalidate]);
 
-  // ── Update the shared explode uniform (no recompile, no race) ────
-  React.useEffect(() => {
-    explodeLevelUniform.current.value = explodeLevel;
-    invalidate();
-  }, [explodeLevel, invalidate]);
-
-  // ── System-level explode animation (mesh.position) ───────────────
-  React.useEffect(() => {
+  // ── Follow the shared eased explode level ────────────────────────
+  useFrame(() => {
     const mesh = meshRef.current;
     if (!mesh) return;
-    const target = new THREE.Vector3(explodeOffset[0], explodeOffset[1], explodeOffset[2]);
-    const startPos = mesh.position.clone();
-    const duration = 400;
-    const startTime = performance.now();
-    let raf = 0;
-    const animate = () => {
-      const t = Math.min(1, (performance.now() - startTime) / duration);
-      const eased = 1 - Math.pow(1 - t, 3);
-      mesh.position.lerpVectors(startPos, target, eased);
-      invalidate();
-      if (t < 1) raf = requestAnimationFrame(animate);
-      else { mesh.position.copy(target); invalidate(); }
-    };
-    raf = requestAnimationFrame(animate);
-    return () => cancelAnimationFrame(raf);
-  }, [explodeOffset, invalidate]);
+    const level = explodeLevelRef.current.value;
+    mesh.position.set(explodeOffset[0] * level, explodeOffset[1] * level, explodeOffset[2] * level);
+  });
+  React.useEffect(() => {
+    invalidate();
+  }, [explodeOffset, visible, invalidate]);
 
   // ── Separate shader program per explode variant ──────────────────
   //
@@ -279,6 +284,17 @@ function SystemMesh({
     () => () => (hasPerPartExplode ? "kyp-per-part-explode-v1" : "kyp-standard-v1"),
     [hasPerPartExplode]
   );
+
+  // Muscles are moved apart by the shader, so picking has to move them too.
+  // The mesh is only mounted once visible and ready, hence those dependencies.
+  React.useEffect(() => {
+    const mesh = meshRef.current;
+    if (!mesh || !muscleExplodeData) return;
+    mesh.raycast = createExplodedRaycast(muscleExplodeData, explodeLevelRef);
+    return () => {
+      mesh.raycast = THREE.Mesh.prototype.raycast;
+    };
+  }, [muscleExplodeData, explodeLevelRef, visible, stateReady]);
 
   // ── Raycast handlers (typed) ─────────────────────────────────────
   const handleClick = React.useCallback((e: ThreeEvent<MouseEvent>) => {
@@ -366,7 +382,7 @@ function SystemMesh({
             // Shared uniform object: updating .value later updates every
             // compiled program that received this reference.
             shader.uniforms.uExplodeState = { value: explodeTexture };
-            shader.uniforms.uExplodeLevel = explodeLevelUniform.current;
+            shader.uniforms.uExplodeLevel = explodeLevelRef.current;
           }
           shader.vertexShader = shaderHeader + shader.vertexShader;
           shader.vertexShader = shader.vertexShader.replace("#include <begin_vertex>", vertexReplace);

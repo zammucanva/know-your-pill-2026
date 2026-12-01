@@ -4,6 +4,7 @@ import {
   boundsCenter, isFiniteOffset, MAX_DISPLACEMENT,
   EXPLODE_LAYOUT, FALLBACK_LAYOUT, MUSCLE_GROUP_EXPLODE, classifyMusclePart,
   type ExplodableSystem,
+  stepExplodeLevel,
 } from "@/lib/anatomy/explode";
 
 const ALL_SYSTEMS: ExplodableSystem[] = [
@@ -158,5 +159,32 @@ describe("Muscle per-part classification", () => {
   it("classifyMusclePart leaves a part on the body axis where it is", () => {
     const config = classifyMusclePart({ bounds: [[-0.01, 1.0, 0.02], [0.01, 1.1, 0.04]] as [number[], number[]], conceptId: "ZA-x" }, "deep muscle");
     expect(config.distance).toBe(0);
+  });
+});
+
+describe("Explode easing", () => {
+  const frames = (from: number, to: number, delta: number, count: number) => {
+    const seen = [from];
+    for (let i = 0; i < count; i++) seen.push(stepExplodeLevel(seen[i], to, delta));
+    return seen;
+  };
+
+  it("moves steadily towards the target without overshooting, then lands exactly", () => {
+    const seen = frames(0, 1, 1 / 60, 120);
+    for (let i = 1; i < seen.length; i++) expect(seen[i]).toBeGreaterThanOrEqual(seen[i - 1]);
+    expect(Math.max(...seen)).toBe(1);
+    expect(seen.at(-1)).toBe(1);
+  });
+
+  it("does the same distance in the same time at 30 and 60 frames a second", () => {
+    expect(frames(0, 1, 1 / 60, 18).at(-1)!).toBeCloseTo(frames(0, 1, 1 / 30, 9).at(-1)!, 6);
+  });
+
+  it("does not jump when an idle on-demand loop reports a long first frame", () => {
+    expect(stepExplodeLevel(0, 1, 5)).toBeLessThan(0.3);
+  });
+
+  it("eases back down as well", () => {
+    expect(frames(1, 0, 1 / 60, 120).at(-1)).toBe(0);
   });
 });
