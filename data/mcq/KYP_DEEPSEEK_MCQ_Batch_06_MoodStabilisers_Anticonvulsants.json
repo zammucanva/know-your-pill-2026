@@ -1,0 +1,259 @@
+{
+ "questions": [
+  {
+   "id": "ds-lithium-01",
+   "drugSlug": "lithium",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Lithium has a narrow therapeutic index. Which serum concentration range is the accepted maintenance target, and what happens above it?",
+   "options": [
+    "0.6-1.2 mEq/L; above this, coarse tremor, ataxia, vomiting, confusion and seizures indicate toxicity",
+    "0.1-0.3 mEq/L; toxicity begins above 0.5",
+    "2-4 mEq/L; anything lower is ineffective",
+    "5-10 mEq/L; monitored like phenytoin"
+   ],
+   "correctIndex": 0,
+   "explanation": "Maintenance lithium concentrations are usually kept between 0.6 and 1.2 mEq/L, with toxicity emerging above roughly 1.5 mEq/L and becoming severe above 2 mEq/L. Signs progress from fine tremor and polyuria to coarse tremor, ataxia, vomiting, diarrhoea, confusion, seizures and renal failure - so levels must be checked after any dose change or dehydrating illness."
+  },
+  {
+   "id": "ds-lithium-02",
+   "drugSlug": "lithium",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which pair of long-term organ effects is classically associated with chronic lithium therapy?",
+   "options": [
+    "Hepatotoxicity and pancreatitis",
+    "Nephrogenic diabetes insipidus and hypothyroidism",
+    "Pulmonary fibrosis and cataract",
+    "Agranulocytosis and aplastic anaemia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lithium impairs the kidney's ability to respond to antidiuretic hormone, producing nephrogenic diabetes insipidus with polyuria and polydipsia, and it also inhibits thyroid hormone synthesis causing goitre and hypothyroidism - both requiring periodic monitoring. Hepatotoxicity and pancreatitis are the signatures of valproate, not lithium."
+  },
+  {
+   "id": "ds-valproate-01",
+   "drugSlug": "valproate",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 24-year-old woman with bipolar disorder on valproate becomes pregnant. Which fetal risk is the most important reason valproate is avoided in pregnancy?",
+   "options": [
+    "Neural tube defects, particularly spina bifida, plus neurodevelopmental impairment",
+    "Ebstein cardiac anomaly",
+    "Cleft palate only",
+    "Limb reduction defects only"
+   ],
+   "correctIndex": 0,
+   "explanation": "Valproate is the most teratogenic of the mood stabilisers, producing a markedly increased risk of neural tube defects (especially spina bifida) together with cognitive and behavioural neurodevelopmental impairment in the child. Because of this, valproate is contraindicated in pregnancy for bipolar disorder and migraine in many jurisdictions, and effective contraception is mandatory in women of childbearing age. Ebstein anomaly is the lithium-associated defect."
+  },
+  {
+   "id": "ds-valproate-02",
+   "drugSlug": "valproate",
+   "domain": "Drug Interactions",
+   "difficulty": "Advanced",
+   "style": "vignette",
+   "afterSectionId": "knowledge-graph",
+   "question": "A patient on lamotrigine is started on valproate and develops a widespread blistering rash. What is the mechanism of this interaction?",
+   "options": [
+    "Valproate inhibits lamotrigine glucuronidation, roughly doubling lamotrigine levels and sharply raising the risk of Stevens-Johnson syndrome",
+    "Valproate induces lamotrigine metabolism, causing withdrawal seizures",
+    "Valproate displaces lamotrigine from plasma proteins only",
+    "The two drugs are chemically identical"
+   ],
+   "correctIndex": 0,
+   "explanation": "Valproate inhibits the glucuronidation of lamotrigine, so the same lamotrigine dose produces roughly double the concentration - and lamotrigine's already-present risk of serious rash, Stevens-Johnson syndrome and toxic epidermal necrolysis rises sharply. The correct approach is to halve the starting and target lamotrigine dose and titrate more slowly when valproate is co-prescribed."
+  },
+  {
+   "id": "ds-carbamazepine-01",
+   "drugSlug": "carbamazepine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Carbamazepine is the first-line drug for which of the following conditions?",
+   "options": [
+    "Absence seizures",
+    "Trigeminal neuralgia",
+    "Bipolar depression",
+    "Juvenile myoclonic epilepsy"
+   ],
+   "correctIndex": 1,
+   "explanation": "Carbamazepine is the established first-line treatment for trigeminal neuralgia, as well as being used in partial seizures and bipolar disorder. It is ineffective and even harmful in absence seizures (which it can worsen) and in juvenile myoclonic epilepsy, where valproate or levetiracetam is preferred."
+  },
+  {
+   "id": "ds-carbamazepine-02",
+   "drugSlug": "carbamazepine",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "Carbamazepine's plasma levels fall during the first weeks of treatment despite an unchanged dose. What explains this?",
+   "options": [
+    "It causes aplastic anaemia reducing blood levels",
+    "Its half-life lengthens over time",
+    "Autoinduction - the drug induces its own CYP3A4 metabolism",
+    "It is excreted by the lungs"
+   ],
+   "correctIndex": 2,
+   "explanation": "Carbamazepine is a potent CYP3A4 inducer that induces its own metabolism, so levels fall over the first two to four weeks and the dose often needs increasing - the phenomenon of autoinduction. The same enzyme induction accelerates the metabolism of oral contraceptives, warfarin and many other drugs, causing therapeutic failure."
+  },
+  {
+   "id": "ds-lamotrigine-01",
+   "drugSlug": "lamotrigine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Lamotrigine occupies a distinctive place among mood stabilisers. Which effect is it best known for?",
+   "options": [
+    "Rapid control of acute mania",
+    "Treatment of opioid withdrawal",
+    "Acute sedation of the agitated patient",
+    "Prophylaxis of bipolar depression, with relatively weak action against acute mania"
+   ],
+   "correctIndex": 3,
+   "explanation": "Lamotrigine is effective at preventing and treating the depressive pole of bipolar disorder but is comparatively weak against acute mania - the mirror image of lithium and valproate, which act mainly on mania. This asymmetry is a classic NEET-PG discriminator when choosing a mood stabiliser for a patient with predominantly depressive relapses."
+  },
+  {
+   "id": "ds-lamotrigine-02",
+   "drugSlug": "lamotrigine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Why must lamotrigine be started at a low dose and titrated very slowly over several weeks?",
+   "options": [
+    "To avoid rebound seizures",
+    "Because it causes agranulocytosis in the first month",
+    "Because it is hepatotoxic at any dose",
+    "To reduce the risk of serious rash, including Stevens-Johnson syndrome and toxic epidermal necrolysis"
+   ],
+   "correctIndex": 3,
+   "explanation": "Slow titration is required because the risk of serious rash - Stevens-Johnson syndrome and toxic epidermal necrolysis - falls substantially when lamotrigine is started low and escalated gradually over several weeks. Any rash during titration needs immediate assessment and usually withdrawal of the drug, and escalation must be even slower when valproate is co-prescribed."
+  },
+  {
+   "id": "ds-oxcarbazepine-01",
+   "drugSlug": "oxcarbazepine",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "Oxcarbazepine relates to carbamazepine how, and what practical advantage does that give?",
+   "options": [
+    "It is identical to carbamazepine and has no advantage",
+    "It is a more potent CYP3A4 inducer",
+    "It is a prodrug rapidly converted to a 10-hydroxy metabolite (licarbazepine) with much less CYP enzyme induction",
+    "It is an inactive compound with no clinical effect"
+   ],
+   "correctIndex": 2,
+   "explanation": "Oxcarbazepine is a keto-analogue of carbamazepine that acts as a prodrug, being rapidly reduced to its active 10-hydroxy metabolite (licarbazepine), so the parent drug itself is barely detectable. Because it causes much less CYP enzyme induction than carbamazepine, it disturbs the metabolism of other drugs far less and does not show autoinduction, though it shares the hyponatraemia and HLA-B*1502 rash risks."
+  },
+  {
+   "id": "ds-gabapentin-01",
+   "drugSlug": "gabapentin",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Gabapentin's name is misleading. What is its actual mechanism of action?",
+   "options": [
+    "Direct GABA-B receptor agonism",
+    "Inhibition of GABA transaminase",
+    "Binding to the alpha-2-delta subunit of voltage-gated calcium channels, reducing excitatory neurotransmitter release",
+    "Blockade of sodium channels only"
+   ],
+   "correctIndex": 2,
+   "explanation": "Despite the name, gabapentin does not act on GABA receptors or alter GABA metabolism measurably; it binds the alpha-2-delta auxiliary subunit of presynaptic voltage-gated calcium channels, reducing calcium influx and excitatory transmitter release. This is the same mechanism as pregabalin and explains its use in neuropathic pain as well as epilepsy."
+  },
+  {
+   "id": "ds-pregabalin-01",
+   "drugSlug": "pregabalin",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Pregabalin is used in several conditions beyond epilepsy. Which set is correct?",
+   "options": [
+    "Essential tremor and Parkinson disease",
+    "Bipolar mania and psychosis",
+    "Obsessive-compulsive disorder and panic only",
+    "Neuropathic pain, fibromyalgia and generalised anxiety disorder"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pregabalin is approved for painful diabetic neuropathy, postherpetic neuralgia, fibromyalgia and generalised anxiety disorder in addition to adjunctive epilepsy use. Because of its alpha-2-delta mechanism and its abuse potential - similar to gabapentin - it is a controlled substance in many countries."
+  },
+  {
+   "id": "ds-tiagabine-01",
+   "drugSlug": "tiagabine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Tiagabine acts on which target and carries which characteristic hazard?",
+   "options": [
+    "GABA-A receptor agonist; agranulocytosis",
+    "Inhibits the GAT-1 GABA transporter, increasing synaptic GABA; it lowers the seizure threshold in non-epileptic individuals and caused seizures in off-label psychiatric use",
+    "NMDA antagonist; psychosis",
+    "Sodium channel blocker; aplastic anaemia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Tiagabine blocks GAT-1, the neuronal GABA transporter, prolonging GABA action in the synapse; it is used as an adjunct in partial seizures. Off-label psychiatric prescribing caused generalised seizures in people without epilepsy, a prominent safety lesson that illustrates the danger of extrapolating GABAergic mechanisms to anxiety treatments."
+  },
+  {
+   "id": "ds-topiramate-01",
+   "drugSlug": "topiramate",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which cluster of adverse effects is most characteristic of topiramate?",
+   "options": [
+    "Weight gain, sedation and hypersalivation",
+    "Kidney stones and metabolic acidosis from carbonic anhydrase inhibition, plus word-finding difficulty and cognitive slowing",
+    "Agranulocytosis and aplastic anaemia",
+    "Pulmonary fibrosis and hypothyroidism"
+   ],
+   "correctIndex": 1,
+   "explanation": "Topiramate inhibits carbonic anhydrase, promoting calcium phosphate renal stones and a hyperchloraemic metabolic acidosis, while its cognitive effects - especially word-finding difficulty and psychomotor slowing - are notorious enough to cause non-adherence. Uniquely, it typically causes weight loss rather than gain, which is exploited in migraine prophylaxis and in the phentermine-topiramate combination."
+  },
+  {
+   "id": "ds-topiramate-02",
+   "drugSlug": "topiramate",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which non-epilepsy indication is topiramate approved for, and what makes it useful in Indian practice?",
+   "options": [
+    "Migraine prophylaxis, with the added benefit of promoting weight loss",
+    "Acute migraine abortion",
+    "Cluster headache",
+    "Trigeminal neuralgia"
+   ],
+   "correctIndex": 0,
+   "explanation": "Topiramate is approved for migraine prophylaxis and is attractive where weight gain is a concern, since it usually causes weight loss and appetite suppression. It is not used to abort an established attack, and it is a known teratogen (cleft lip and palate), so it must be avoided in pregnancy."
+  },
+  {
+   "id": "ds-zonisamide-01",
+   "drugSlug": "zonisamide",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Zonisamide shares a carbonic anhydrase action with topiramate. Which adverse effect is particularly associated with zonisamide in children?",
+   "options": [
+    "Agranulocytosis",
+    "Tardive dyskinesia",
+    "Oligohidrosis (reduced sweating), with risk of heat stroke and hyperthermia",
+    "Severe hypertension"
+   ],
+   "correctIndex": 2,
+   "explanation": "Zonisamide's carbonic anhydrase inhibition reduces sweat production, so children are especially prone to oligohidrosis and dangerous hyperthermia in hot weather - an important counselling point in tropical climates. Like topiramate it also causes weight loss and kidney stones, and it carries a sulfonamide allergy warning."
+  }
+ ]
+}

@@ -976,6 +976,32 @@ export const buprenorphine: Drug = {
       explanation: "Tripathi lists NORPHIN, TIDIGESIC and BUPRIGESIC 0.3 mg/mL injections and 0.2 mg sublingual tablets, with buprenorphine recommended for pain as well as the treatment of morphine dependence - the basis of Indian opioid-substitution practice. There is no depot-only reality (monthly IM depots belong to naltrexone and antipsychotics), it is not an antitussive, and its use extends far beyond the operating theatre.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-buprenorphine-01",
+      question: "Why is buprenorphine safer than full agonist opioids in maintenance therapy?",
+      options: [
+        "It is a pure mu antagonist with no agonist activity",
+        "It does not bind opioid receptors",
+        "It is a partial mu-opioid agonist with high receptor affinity, producing a ceiling effect on respiratory depression",
+        "It is a kappa agonist only"
+      ],
+      correctIndex: 2,
+      explanation: "Buprenorphine is a partial mu-opioid agonist (and kappa antagonist) with very high receptor affinity but limited intrinsic efficacy, so increasing the dose does not progressively depress respiration - the ceiling effect that makes overdose in opioid-naive users unlikely. The same high affinity means it can displace full agonists and precipitate withdrawal if given too early.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-buprenorphine-02",
+      question: "A patient on high-dose heroin is given buprenorphine 8 mg sublingually 4 hours after last use and develops severe agitation, sweating, vomiting and mydriasis. What has happened?",
+      options: [
+        "Precipitated withdrawal - buprenorphine's high affinity displaces the full agonist while providing only partial activation",
+        "Opioid overdose; give naloxone",
+        "Serotonin syndrome",
+        "Anaphylaxis to buprenorphine"
+      ],
+      correctIndex: 0,
+      explanation: "Buprenorphine has much higher mu-receptor affinity than full agonists but lower intrinsic activity, so giving it while a full agonist is still on board abruptly displaces that agonist and produces precipitated withdrawal. This is why induction requires the patient to be in mild withdrawal already - and why the combination product adds naloxone to deter injection.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

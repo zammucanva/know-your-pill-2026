@@ -1,0 +1,548 @@
+{
+ "questions": [
+  {
+   "id": "ds-methylphenidate-01",
+   "drugSlug": "methylphenidate",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "How does methylphenidate differ mechanistically from amphetamine?",
+   "options": [
+    "Methylphenidate blocks dopamine and noradrenaline transporters (reuptake inhibition), whereas amphetamine additionally promotes reverse transport and release of monoamines",
+    "Methylphenidate releases dopamine, whereas amphetamine blocks reuptake",
+    "They are pharmacologically identical",
+    "Methylphenidate is a monoamine oxidase inhibitor"
+   ],
+   "correctIndex": 0,
+   "explanation": "Methylphenidate acts principally as a reuptake inhibitor at dopamine and noradrenaline transporters, raising synaptic monoamine levels, while amphetamine both blocks reuptake and enters the presynaptic terminal to drive reverse transport and vesicular release. That mechanistic difference makes amphetamine more potent per milligram and explains subtle differences in abuse liability and side-effect profile."
+  },
+  {
+   "id": "ds-methylphenidate-02",
+   "drugSlug": "methylphenidate",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 9-year-old on methylphenidate is noted to have a reduced height velocity, poor appetite and difficulty falling asleep. Which management approach is most appropriate?",
+   "options": [
+    "Stop the drug permanently, as growth suppression is irreversible",
+    "Monitor growth, give doses after meals, and consider drug holidays or dose adjustment, since growth suppression is usually modest and reversible",
+    "Add a benzodiazepine for sleep",
+    "Increase the dose to overcome tolerance"
+   ],
+   "correctIndex": 1,
+   "explanation": "Stimulants commonly reduce appetite - best managed by dosing after meals - and modestly slow growth velocity, which is usually reversible and rarely an indication to abandon treatment. Growth should be plotted regularly, and weekend or holiday drug breaks help; adding a benzodiazepine for stimulant-induced insomnia is not appropriate."
+  },
+  {
+   "id": "ds-amphetamine-01",
+   "drugSlug": "amphetamine",
+   "domain": "Clinical Uses",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Amphetamine has two long-established approved indications. What are they?",
+   "options": [
+    "Schizophrenia and bipolar mania",
+    "Depression and obsessive-compulsive disorder",
+    "ADHD and narcolepsy",
+    "Alzheimer disease and Parkinson disease"
+   ],
+   "correctIndex": 2,
+   "explanation": "Amphetamine is approved for attention deficit hyperactivity disorder and for narcolepsy, where its wake-promoting action reduces daytime sleep attacks. Its cardiovascular effects, appetite suppression, tolerance and abuse potential all relate to its robust monoamine-releasing action."
+  },
+  {
+   "id": "ds-amphetamine-02",
+   "drugSlug": "amphetamine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Chronic high-dose amphetamine use can produce a syndrome that closely mimics which condition?",
+   "options": [
+    "Parkinson disease",
+    "Alzheimer dementia",
+    "Paranoid schizophrenia with hallucinations and delusions (amphetamine psychosis)",
+    "Myasthenia gravis"
+   ],
+   "correctIndex": 2,
+   "explanation": "Prolonged high-dose amphetamine or methamphetamine use produces a paranoid psychosis with hallucinations and delusions that closely resembles acute schizophrenia, supporting the dopamine hypothesis of psychosis. Symptoms usually remit with abstinence, though sensitisation and residual symptoms can persist, and antipsychotics are used acutely."
+  },
+  {
+   "id": "ds-dexamphetamine-01",
+   "drugSlug": "dexamphetamine",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Dexamphetamine relates to racemic amphetamine how?",
+   "options": [
+    "It is the d-isomer, which carries most of the central stimulant activity, so it is effective at lower doses",
+    "It is the l-isomer with no central activity",
+    "It is a prodrug requiring hepatic activation",
+    "It is a completely unrelated molecule"
+   ],
+   "correctIndex": 0,
+   "explanation": "Amphetamine is a racemate, and its d-(dextro) isomer has substantially greater central nervous system stimulant potency than the l-isomer, so dexamphetamine achieves comparable effects at roughly half the milligram dose. Lisdexamfetamine is the prodrug designed to deliver this same d-isomer with a smoother, less abusable profile."
+  },
+  {
+   "id": "ds-dexmethylphenidate-01",
+   "drugSlug": "dexmethylphenidate",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "quick-facts",
+   "question": "Dexmethylphenidate is used at about half the dose of racemic methylphenidate. Why?",
+   "options": [
+    "It is a different drug class entirely",
+    "It has much lower potency but better absorption",
+    "It is a prodrug",
+    "It is the d-threo enantiomer, which is the pharmacologically active form; the l-isomer contributes little"
+   ],
+   "correctIndex": 3,
+   "explanation": "Methylphenidate is a racemate of threo enantiomers, and essentially all the dopamine transporter blocking activity resides in the d-threo enantiomer - marketed as dexmethylphenidate. Because the inactive l-isomer is removed, a roughly half-sized dose gives equivalent effect with a similar adverse-effect profile."
+  },
+  {
+   "id": "ds-lisdexamfetamine-01",
+   "drugSlug": "lisdexamfetamine",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Lisdexamfetamine is a prodrug with a practical advantage over immediate-release amphetamine. Which statements are both correct?",
+   "options": [
+    "It is activated in the liver by CYP3A4 and has no abuse liability",
+    "It is converted to d-amphetamine by red cell hydrolysis, giving gradual release and lower abuse potential; it is also approved for binge-eating disorder",
+    "It is an inactive compound with no approved use",
+    "It is converted to methylphenidate in the gut"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lisdexamfetamine is L-lysine-d-amphetamine, hydrolysed by enzymes in red blood cells to release d-amphetamine gradually, which smooths the effect and makes the drug difficult to abuse by crushing or snorting. It is approved for ADHD and for moderate-to-severe binge-eating disorder."
+  },
+  {
+   "id": "ds-pemoline-01",
+   "drugSlug": "pemoline",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Pemoline was used for ADHD but was withdrawn from the market in the mid-2000s. Why?",
+   "options": [
+    "It caused agranulocytosis",
+    "It caused severe hypertension",
+    "It caused rebound psychosis",
+    "It caused fatal hepatic failure, requiring frequent liver function monitoring before withdrawal"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pemoline caused liver failure, including fatalities, which is why it required frequent serum transaminase monitoring and was ultimately withdrawn from the market. It is a cautionary example of an oxazolidinone stimulant whose hepatotoxic risk outweighed its modest clinical benefit."
+  },
+  {
+   "id": "ds-bupropion-01",
+   "drugSlug": "bupropion",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "Bupropion is contraindicated in a patient with which condition, because of a dose-dependent risk?",
+   "options": [
+    "Hypothyroidism",
+    "Bulimia or anorexia nervosa, because of an increased risk of seizures",
+    "Mild hypertension",
+    "Psoriasis"
+   ],
+   "correctIndex": 1,
+   "explanation": "Bupropion lowers the seizure threshold in a dose-dependent way, and eating disorders are a specific contraindication because of the associated electrolyte disturbance and dramatically increased seizure risk; a history of seizures or abrupt alcohol or benzodiazepine withdrawal is also a contraindication. The seizure risk is why sustained-release doses are capped and why the drug must not be crushed."
+  },
+  {
+   "id": "ds-bupropion-02",
+   "drugSlug": "bupropion",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which combination of properties makes bupropion an attractive antidepressant for many patients?",
+   "options": [
+    "It is a potent SSRI with marked sedation",
+    "It is a MAO inhibitor with dietary restrictions",
+    "It causes the highest rate of weight gain in the class",
+    "It is a norepinephrine-dopamine reuptake inhibitor that does not impair sexual function or cause weight gain, and it aids smoking cessation"
+   ],
+   "correctIndex": 3,
+   "explanation": "Bupropion inhibits noradrenaline and dopamine reuptake and has no direct serotonergic action, so it is notably free of sexual dysfunction and weight gain - often desirable after SSRI-related problems. It also has approved indications for smoking cessation and seasonal affective disorder, and it is an activating rather than sedating antidepressant."
+  },
+  {
+   "id": "ds-modafinil-01",
+   "drugSlug": "modafinil",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Modafinil is a wake-promoting agent approved for which conditions?",
+   "options": [
+    "ADHD as first-line therapy",
+    "Bipolar mania",
+    "Insomnia with sleep maintenance difficulty",
+    "Narcolepsy, obstructive sleep apnoea residual sleepiness, and shift work sleep disorder"
+   ],
+   "correctIndex": 3,
+   "explanation": "Modafinil is approved for excessive daytime sleepiness in narcolepsy, for residual sleepiness in treated obstructive sleep apnoea, and for shift work sleep disorder - not for initiating or maintaining sleep. Its mechanism is not fully understood but involves dopamine transporter inhibition and downstream effects on orexin pathways, and it is a controlled substance in many countries."
+  },
+  {
+   "id": "ds-armodafinil-01",
+   "drugSlug": "armodafinil",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Armodafinil relates to modafinil in which way?",
+   "options": [
+    "It is a completely unrelated wake-promoting drug",
+    "It is the S-enantiomer with a shorter half-life",
+    "It is a prodrug of amphetamine",
+    "It is the R-enantiomer of modafinil with a longer half-life, allowing once-daily morning dosing"
+   ],
+   "correctIndex": 3,
+   "explanation": "Modafinil is a racemate; the R-enantiomer, armodafinil, has a longer half-life and therefore provides higher late-day plasma concentrations, which suits once-daily morning dosing for sleepiness that persists into the afternoon. The two share the same clinical indications and adverse-effect profile."
+  },
+  {
+   "id": "ds-acamprosate-01",
+   "drugSlug": "acamprosate",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Acamprosate is used in alcohol dependence. What is its role and timing of initiation?",
+   "options": [
+    "It treats acute alcohol withdrawal and is given during withdrawal",
+    "It precipitates a disulfiram-like reaction when alcohol is consumed",
+    "It maintains abstinence in patients who have already stopped drinking, so it is started after withdrawal is complete",
+    "It reverses opioid overdose"
+   ],
+   "correctIndex": 2,
+   "explanation": "Acamprosate is an anti-craving agent that helps maintain abstinence and reduce drinking days, but it does not treat withdrawal and is started once the patient is abstinent. It is thought to modulate glutamatergic NMDA transmission, which is upregulated after chronic alcohol exposure."
+  },
+  {
+   "id": "ds-acamprosate-02",
+   "drugSlug": "acamprosate",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "quick-facts",
+   "question": "Which practical pharmacokinetic fact about acamprosate matters clinically?",
+   "options": [
+    "It is heavily metabolised by the liver and requires dose reduction in cirrhosis",
+    "It is not metabolised and is excreted unchanged by the kidney, so the dose is reduced in renal impairment",
+    "It requires regular blood monitoring for agranulocytosis",
+    "It has a very short half-life requiring four-times-daily dosing"
+   ],
+   "correctIndex": 1,
+   "explanation": "Acamprosate is not hepatically metabolised - it is eliminated renally unchanged - which makes it attractive in patients with alcoholic liver disease, but the dose must be halved in moderate renal impairment. The standard dose is 666 mg three times daily, and diarrhoea is the most common adverse effect."
+  },
+  {
+   "id": "ds-buprenorphine-01",
+   "drugSlug": "buprenorphine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Why is buprenorphine safer than full agonist opioids in maintenance therapy?",
+   "options": [
+    "It is a pure mu antagonist with no agonist activity",
+    "It does not bind opioid receptors",
+    "It is a partial mu-opioid agonist with high receptor affinity, producing a ceiling effect on respiratory depression",
+    "It is a kappa agonist only"
+   ],
+   "correctIndex": 2,
+   "explanation": "Buprenorphine is a partial mu-opioid agonist (and kappa antagonist) with very high receptor affinity but limited intrinsic efficacy, so increasing the dose does not progressively depress respiration - the ceiling effect that makes overdose in opioid-naive users unlikely. The same high affinity means it can displace full agonists and precipitate withdrawal if given too early."
+  },
+  {
+   "id": "ds-buprenorphine-02",
+   "drugSlug": "buprenorphine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient on high-dose heroin is given buprenorphine 8 mg sublingually 4 hours after last use and develops severe agitation, sweating, vomiting and mydriasis. What has happened?",
+   "options": [
+    "Precipitated withdrawal - buprenorphine's high affinity displaces the full agonist while providing only partial activation",
+    "Opioid overdose; give naloxone",
+    "Serotonin syndrome",
+    "Anaphylaxis to buprenorphine"
+   ],
+   "correctIndex": 0,
+   "explanation": "Buprenorphine has much higher mu-receptor affinity than full agonists but lower intrinsic activity, so giving it while a full agonist is still on board abruptly displaces that agonist and produces precipitated withdrawal. This is why induction requires the patient to be in mild withdrawal already - and why the combination product adds naloxone to deter injection."
+  },
+  {
+   "id": "ds-disulfiram-01",
+   "drugSlug": "disulfiram",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Disulfiram deters drinking by which mechanism?",
+   "options": [
+    "It blocks opioid receptors",
+    "It blocks dopamine D2 receptors",
+    "It enhances GABA-A receptor activity",
+    "It irreversibly inhibits aldehyde dehydrogenase, so acetaldehyde accumulates after alcohol and produces flushing, tachycardia, hypotension and vomiting"
+   ],
+   "correctIndex": 3,
+   "explanation": "Disulfiram inhibits aldehyde dehydrogenase, the enzyme that clears acetaldehyde; drinking then produces a rapid acetaldehyde surge with flushing, throbbing headache, tachycardia, hypotension, nausea and vomiting - the disulfiram reaction. It is a deterrent requiring full commitment, since it is ineffective if the patient simply stops taking it."
+  },
+  {
+   "id": "ds-disulfiram-02",
+   "drugSlug": "disulfiram",
+   "domain": "Drug Interactions",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "Which hidden source of alcohol can trigger an unintended disulfiram reaction, and what else must be avoided?",
+   "options": [
+    "Only beer and wine matter",
+    "Only spirits cause a reaction",
+    "No other substances interact with disulfiram",
+    "Alcohol-containing preparations such as cough syrups, mouthwashes, aftershaves and some sauces, plus metronidazole and other interacting drugs"
+   ],
+   "correctIndex": 3,
+   "explanation": "Even small amounts of alcohol in cough syrups, mouthwash, sauces, vinegars or topical preparations can provoke a reaction, so patients must be counselled explicitly. Disulfiram also inhibits other enzymes, causing serious interactions with metronidazole, warfarin, phenytoin and isoniazid, and it is itself hepatotoxic."
+  },
+  {
+   "id": "ds-naltrexone-01",
+   "drugSlug": "naltrexone",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Naltrexone has two principal approved uses in addiction medicine. What are they?",
+   "options": [
+    "Nicotine dependence and cannabis dependence",
+    "Benzodiazepine withdrawal and stimulant dependence",
+    "Acute alcohol withdrawal and delirium tremens",
+    "Alcohol dependence and opioid dependence (after detoxification)"
+   ],
+   "correctIndex": 3,
+   "explanation": "Naltrexone, a long-acting mu-opioid antagonist, reduces alcohol's rewarding effects and helps maintain abstinence, and it also blocks opioid effects in opioid dependence once detoxification is complete. Because it precipitates withdrawal in opioid-dependent patients, it must never be started while opioids are still present."
+  },
+  {
+   "id": "ds-naltrexone-02",
+   "drugSlug": "naltrexone",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which adverse effect requires monitoring with high-dose oral naltrexone for alcohol dependence?",
+   "options": [
+    "Dose-related hepatotoxicity, with elevated transaminases",
+    "Agranulocytosis",
+    "Nephrogenic diabetes insipidus",
+    "Pulmonary fibrosis"
+   ],
+   "correctIndex": 0,
+   "explanation": "Oral naltrexone at higher doses (around 300 mg daily) is associated with dose-related hepatotoxicity, reflected as elevated serum transaminases, so baseline and periodic liver function tests are advised, particularly in patients with pre-existing liver disease. At the 50 mg dose used for alcohol dependence this risk is much lower."
+  },
+  {
+   "id": "ds-nalmefene-01",
+   "drugSlug": "nalmefene",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Nalmefene differs from naltrexone in its approved strategy for alcohol problems. What is it used for?",
+   "options": [
+    "Reduction of alcohol consumption in patients who do not require immediate abstinence, taken as needed before drinking",
+    "Abstinence-only therapy like disulfiram",
+    "Treatment of acute alcohol withdrawal seizures",
+    "Prevention of alcohol-induced hypoglycaemia"
+   ],
+   "correctIndex": 0,
+   "explanation": "Nalmefene is approved in Europe for reducing alcohol consumption rather than mandating abstinence, and it can be taken as needed when the patient anticipates drinking - a 'targeted' approach. It is an opioid antagonist with a longer half-life than naltrexone and greater kappa-receptor affinity."
+  },
+  {
+   "id": "ds-naltrexone-bupropion-01",
+   "drugSlug": "naltrexone-bupropion",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "The naltrexone-bupropion fixed-dose combination is used for weight management. What is the rationale?",
+   "options": [
+    "Both drugs increase appetite to improve nutrition",
+    "Naltrexone blocks the reward from palatable food via opioid receptors, while bupropion reduces appetite and increases energy expenditure through noradrenergic and dopaminergic action",
+    "Naltrexone increases gastric emptying and bupropion blocks fat absorption",
+    "Both drugs are stimulants that suppress appetite identically"
+   ],
+   "correctIndex": 1,
+   "explanation": "The combination targets two distinct pathways: naltrexone attenuates the opioid-mediated pleasure and craving associated with eating, while bupropion enhances noradrenergic and dopaminergic tone to reduce appetite and raise energy expenditure. The main cautions are bupropion's seizure risk and naltrexone's hepatotoxicity, plus the need to screen for opioid use."
+  },
+  {
+   "id": "ds-varenicline-01",
+   "drugSlug": "varenicline",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Varenicline is the most effective single agent for smoking cessation. What is its mechanism?",
+   "options": [
+    "It is a nicotinic antagonist with no agonist activity",
+    "It is a partial agonist at the alpha-4-beta-2 nicotinic acetylcholine receptor - providing some dopamine release to reduce craving while blocking nicotine's reinforcing effect",
+    "It is a monoamine oxidase inhibitor",
+    "It is a GABA-B agonist"
+   ],
+   "correctIndex": 1,
+   "explanation": "Varenicline partially activates the alpha-4-beta-2 nicotinic receptor, giving enough dopamine release to ease craving and withdrawal, while occupying the receptor so that inhaled nicotine cannot produce its usual reward. That dual action - partial agonism plus functional antagonism - underlies its superior quit rates."
+  },
+  {
+   "id": "ds-varenicline-02",
+   "drugSlug": "varenicline",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which statement best summarises the current safety position on varenicline's psychiatric effects?",
+   "options": [
+    "The most common adverse effect is nausea; the earlier boxed warning for neuropsychiatric events was removed in 2016 after large trials showed no increased risk",
+    "It is absolutely contraindicated in anyone with a psychiatric history",
+    "It causes agranulocytosis requiring weekly blood counts",
+    "It has no adverse effects at all"
+   ],
+   "correctIndex": 0,
+   "explanation": "Nausea, insomnia and abnormal dreams are the common adverse effects. In 2016 the FDA removed the boxed warning for serious neuropsychiatric events after large randomised trials (EAGLES) showed no significant excess compared with placebo or nicotine patch, although patients are still monitored; it remains the most effective monotherapy for cessation."
+  },
+  {
+   "id": "ds-lorcaserin-01",
+   "drugSlug": "lorcaserin",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Lorcaserin was approved for weight management but was withdrawn worldwide in 2020. Why?",
+   "options": [
+    "It caused valvulopathy",
+    "It caused severe hepatotoxicity",
+    "A safety trial showed an increased incidence of cancer, particularly pancreatic, colorectal and lung, prompting FDA withdrawal",
+    "It was ineffective and never marketed"
+   ],
+   "correctIndex": 2,
+   "explanation": "Lorcaserin, a selective 5-HT2C agonist, was withdrawn in February 2020 after a large post-marketing trial showed numerically increased cancers, notably pancreatic, colorectal and lung. It is a valuable contrast with the older 5-HT2B-active fenfluramines, which caused valvulopathy - two distinct serotonergic receptor mechanisms of harm."
+  },
+  {
+   "id": "ds-phentermine-topiramate-01",
+   "drugSlug": "phentermine-topiramate",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "The phentermine-topiramate extended-release combination is used for chronic weight management. Which safety consideration is most important when prescribing it to a young woman?",
+   "options": [
+    "Phentermine causes agranulocytosis",
+    "Topiramate causes galactorrhoea",
+    "Topiramate is teratogenic, with an increased risk of oral clefts, so effective contraception is essential",
+    "Phentermine causes nephrogenic diabetes insipidus"
+   ],
+   "correctIndex": 2,
+   "explanation": "Topiramate is associated with an increased risk of congenital oral clefts, so pregnancy must be excluded before starting and reliable contraception is essential throughout treatment. The other key issues are phentermine's sympathomimetic effects - raised blood pressure and heart rate, insomnia - and topiramate's cognitive effects and kidney stones."
+  },
+  {
+   "id": "ds-caprylidene-01",
+   "drugSlug": "caprylidene",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Caprylidene is marketed as a 'medical food' for Alzheimer disease. What is the underlying rationale?",
+   "options": [
+    "It is a cholinesterase inhibitor structurally related to donepezil",
+    "It is a medium-chain triglyceride that is metabolised to ketone bodies, providing an alternative cerebral energy substrate when glucose utilisation is impaired",
+    "It is an NMDA receptor antagonist",
+    "It is a direct precursor of acetylcholine"
+   ],
+   "correctIndex": 1,
+   "explanation": "Caprylidene is a medium-chain triglyceride formulation converted by the liver to ketone bodies, which the brain can use as fuel when glucose metabolism is compromised in Alzheimer disease - a 'medical food' rather than a drug, with limited and inconsistent evidence. It illustrates the distinction between a regulated drug and a dietary medical food."
+  },
+  {
+   "id": "ds-l-methylfolate-01",
+   "drugSlug": "l-methylfolate",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "L-methylfolate is used as an adjunct in depression. What is the rationale, and in which patients is it most relevant?",
+   "options": [
+    "It is a monoamine oxidase inhibitor",
+    "It directly blocks serotonin reuptake",
+    "It is the active circulating form of folate that donates methyl groups for monoamine synthesis; it is most relevant in patients with reduced MTHFR enzyme activity or low folate",
+    "It is a form of vitamin B12 used only for anaemia"
+   ],
+   "correctIndex": 2,
+   "explanation": "L-methylfolate is the biologically active form of folate and a required cofactor for synthesising serotonin, noradrenaline and dopamine; the MTHFR C677T polymorphism reduces conversion of dietary folate to this active form. Supplementing it may benefit depressed patients who are poor converters or folate deficient, though the evidence is modest and it is a supplement rather than a standalone antidepressant."
+  },
+  {
+   "id": "ds-sodium-oxybate-01",
+   "drugSlug": "sodium-oxybate",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Sodium oxybate has an approved indication in narcolepsy. Which symptoms does it target, and what is the major safety concern?",
+   "options": [
+    "It treats insomnia only, with no abuse potential",
+    "It reduces cataplexy and daytime sleepiness; because it is gamma-hydroxybutyrate (GHB) with potent sedative and abuse potential, it is available only through a strict risk management programme",
+    "It reverses cataplexy by blocking dopamine receptors",
+    "It is a stimulant that also causes hypertension"
+   ],
+   "correctIndex": 1,
+   "explanation": "Sodium oxybate is the sodium salt of gamma-hydroxybutyrate, taken at night in divided doses to consolidate sleep, and it is effective against cataplexy and excessive daytime sleepiness in narcolepsy. Because GHB causes profound sedation, has abuse potential and has been implicated in drug-facilitated assault, it is dispensed only under a restricted risk evaluation and mitigation programme."
+  },
+  {
+   "id": "ds-flibanserin-01",
+   "drugSlug": "flibanserin",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Flibanserin is approved for hypoactive sexual desire disorder in premenopausal women. What is its mechanism and key caution?",
+   "options": [
+    "5-HT1A agonist and 5-HT2A antagonist acting on sexual desire pathways; it causes hypotension and syncope, especially with alcohol or CYP3A4 inhibitors",
+    "Dopamine D2 agonist increasing libido; it causes hyperprolactinaemia",
+    "Testosterone analogue; it causes virilisation",
+    "Phosphodiesterase-5 inhibitor; it causes priapism"
+   ],
+   "correctIndex": 0,
+   "explanation": "Flibanserin balances serotonergic signalling toward desire pathways by agonising 5-HT1A and antagonising 5-HT2A receptors. Its prominent risk is hypotension and syncope, which is amplified by alcohol and by strong CYP3A4 inhibitors, so both must be avoided; it must also be stopped if there is no benefit after 8 weeks."
+  },
+  {
+   "id": "ds-benztropine-01",
+   "drugSlug": "benztropine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient develops a sustained neck spasm with jaw deviation 2 days after starting haloperidol. What is the best immediate treatment?",
+   "options": [
+    "Increase the haloperidol dose",
+    "Switch to clozapine immediately",
+    "Intramuscular benztropine (or promethazine), an anticholinergic that corrects the dopaminergic-cholinergic imbalance",
+    "Add a benzodiazepine for sedation only"
+   ],
+   "correctIndex": 2,
+   "explanation": "Acute dystonia reflects striatal dopamine blockade with unopposed cholinergic activity, so anticholinergics such as benztropine or promethazine given intramuscularly or intravenously relieve it quickly. Benztropine combines anticholinergic and antihistaminic actions, which is why it is preferred over levodopa-like agents for acute dystonia."
+  },
+  {
+   "id": "ds-trihexyphenidyl-01",
+   "drugSlug": "trihexyphenidyl",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Trihexyphenidyl is used to treat antipsychotic-induced parkinsonism. Which adverse effect is also a recognised reason it is sometimes misused?",
+   "options": [
+    "It causes euphoria and hallucinations at higher doses, giving it abuse potential",
+    "It causes severe hypertension",
+    "It causes hypoglycaemia",
+    "It causes agranulocytosis"
+   ],
+   "correctIndex": 0,
+   "explanation": "Trihexyphenidyl's strong central anticholinergic action can produce euphoria, hallucinations and confusion at higher doses, which is why it is sometimes misused - particularly in patients with other substance use. Its ordinary adverse effects are the anticholinergic cluster: dry mouth, blurred vision, constipation, urinary retention and cognitive impairment, all worse in the elderly."
+  }
+ ]
+}

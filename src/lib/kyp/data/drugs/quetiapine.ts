@@ -1240,6 +1240,19 @@ export const quetiapine: Drug = {
       explanation: "Quetiapine is largely CYP3A4-cleared (Katzung 3A4 substrate list), and carbamazepine is a potent 3A4 inducer, so quetiapine exposure falls substantially — the classic interaction behind breakthrough psychosis on this pairing. Inhibition via 2D6 inverts both direction and enzyme (2D6 is risperidone's route), receptor-level competition is not how the interaction works, and renal clearance is paliperidone's pathway, not quetiapine's.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-quetiapine-02",
+      question: "Quetiapine produces fewer extrapyramidal effects than high-potency antipsychotics largely because of which property?",
+      options: [
+        "It does not block D2 receptors at all",
+        "It binds D2 receptors loosely and dissociates rapidly ('fast dissociation'), with low striatal D2 occupancy at clinical doses",
+        "It is a D2 partial agonist",
+        "It blocks muscarinic receptors and masks EPS"
+      ],
+      correctIndex: 1,
+      explanation: "Quetiapine shares the fast-dissociation D2 binding characteristic attributed to clozapine: it occupies striatal D2 receptors only transiently and at low levels at usual doses, which keeps EPS and prolactin elevation low. The trade-off is that its alpha-1 and H1 blockade cause sedation and orthostatic hypotension.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

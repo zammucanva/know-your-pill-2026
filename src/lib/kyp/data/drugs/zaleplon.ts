@@ -843,6 +843,19 @@ export const zaleplon: Drug = {
       explanation: "Tripathi notes that zaleplon's hypnotic effect does not fade on nightly use and that tolerance and dependence are unusual, but he still limits use to 1 to 2 weeks; short courses remain the rule for all hypnotics. Doubling the dose is precisely the escalation behaviour to avoid, and barbiturates are obsolete for insomnia with far worse overdose and dependence profiles. Katzung likewise warns that long-term hypnotic use is an irrational and dangerous practice.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-zaleplon-01",
+      question: "Zaleplon has one of the shortest half-lives of any hypnotic (about 1 hour). What practical advantage follows?",
+      options: [
+        "It can be taken for sleep onset even after a middle-of-the-night awakening, with minimal next-morning residual effect",
+        "It can be used for sleep maintenance throughout the night",
+        "It has no sedative effect at all",
+        "It is safe in pregnancy as the first-line agent"
+      ],
+      correctIndex: 0,
+      explanation: "Zaleplon's half-life is only about one hour, so it is essentially cleared by morning. The advantage is that it can be taken for sleep onset even after a middle-of-the-night awakening with minimal next-morning residual sedation. It does not maintain sleep through the night, so unlike eszopiclone it is unsuitable when the main problem is repeated or early-morning awakenings.",
+      afterSectionId: "timeline",
+    },
   ],
   activeRecallQuestions: [
     {

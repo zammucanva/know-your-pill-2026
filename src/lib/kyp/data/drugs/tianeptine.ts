@@ -896,6 +896,19 @@ export const tianeptine: Drug = {
       explanation: "Tianeptine's mu-opioid agonism gives it genuine euphoriant and dependence potential, and reactivating opioid-use disorder is exactly the feared outcome in a buprenorphine-maintained patient — choose a non-opioidergic agent. Escitalopram (SERT), agomelatine (MT1/MT2 plus 5-HT2C) and mirtazapine (alpha-2 plus H1) have no opioidergic action and no misuse liability of this kind.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-tianeptine-01",
+      question: "Tianeptine is an atypical antidepressant with an unusual primary mechanism. What is it now understood to act on?",
+      options: [
+        "It is a potent SERT inhibitor",
+        "It is a mu-opioid receptor agonist",
+        "It is an irreversible MAO-A inhibitor",
+        "It is a 5-HT2A antagonist"
+      ],
+      correctIndex: 1,
+      explanation: "Although originally described as enhancing serotonin reuptake, tianeptine is now recognised primarily as a mu-opioid receptor agonist, which explains both its antidepressant action and its abuse potential. It is not approved in the US and has been linked to hepatotoxicity and dependence in some countries.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

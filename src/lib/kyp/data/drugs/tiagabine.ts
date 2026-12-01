@@ -882,6 +882,19 @@ export const tiagabine: Drug = {
       explanation: "Katzung calls tiagabine a rationally designed antiseizure drug: the active nipecotic acid (a GABA uptake inhibitor inactive systemically) was given a lipophilic anchor so the molecule crosses the blood-brain barrier — mechanism-first design. There is no sulfonamide, phenytoin or levetiracetam lineage anywhere in its chemistry.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-tiagabine-01",
+      question: "Tiagabine acts on which target and carries which characteristic hazard?",
+      options: [
+        "GABA-A receptor agonist; agranulocytosis",
+        "Inhibits the GAT-1 GABA transporter, increasing synaptic GABA; it lowers the seizure threshold in non-epileptic individuals and caused seizures in off-label psychiatric use",
+        "NMDA antagonist; psychosis",
+        "Sodium channel blocker; aplastic anaemia"
+      ],
+      correctIndex: 1,
+      explanation: "Tiagabine blocks GAT-1, the neuronal GABA transporter, prolonging GABA action in the synapse; it is used as an adjunct in partial seizures. Off-label psychiatric prescribing caused generalised seizures in people without epilepsy, a prominent safety lesson that illustrates the danger of extrapolating GABAergic mechanisms to anxiety treatments.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

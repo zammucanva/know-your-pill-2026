@@ -940,6 +940,32 @@ export const tranylcypromine: Drug = {
       explanation: "Tranylcypromine owns the amphetamine-like, fastest-onset, most-activating profile. Phenelzine is the sedating, weight-gaining MAOI — the insomnia-anorexia tag is swapped onto it — isocarboxazid shares the class-wide pethidine contraindication rather than escaping it, and moclobemide is the reversible inhibitor with the SHORTEST recovery. Each distractor is a deliberately transplanted signature.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-tranylcypromine-01",
+      question: "Tranylcypromine differs chemically from phenelzine in a way that affects its clinical character. What is it?",
+      options: [
+        "It is a non-hydrazine, amphetamine-like structure with greater stimulant action",
+        "It is a reversible MAO-B inhibitor only",
+        "It is a hydrazine derivative that is slowly metabolised",
+        "It is a selective SERT blocker with no MAO action"
+      ],
+      correctIndex: 0,
+      explanation: "Tranylcypromine is structurally related to amphetamine, giving it more activating, stimulant-like properties than the hydrazine MAOIs such as phenelzine - useful in withdrawn, hypersomnolent depression but more likely to cause insomnia and agitation. Its MAO inhibition is irreversible and non-selective.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-tranylcypromine-02",
+      question: "A patient is being switched from an SSRI to tranylcypromine. What is the minimum safe washout period for the SSRI before starting the MAOI?",
+      options: [
+        "2 weeks, and 5 weeks after fluoxetine",
+        "24 hours",
+        "48 hours",
+        "No washout is needed"
+      ],
+      correctIndex: 0,
+      explanation: "Combining an SSRI with an MAOI risks fatal serotonin syndrome, so a washout of at least 2 weeks is required - extended to 5 weeks after fluoxetine because of norfluoxetine's long half-life. The reverse direction (MAOI to SSRI) also needs about 2 weeks for MAO to regenerate.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

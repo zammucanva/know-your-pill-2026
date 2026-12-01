@@ -853,6 +853,19 @@ export const diphenhydramine: Drug = {
       explanation: "Katzung explains that second-generation antihistamines are substrates of the P-glycoprotein transporter at the blood-brain barrier, so they enter the CNS poorly or not at all, giving minimal central H1 blockade; this is exactly why cetirizine, hydroxyzine's metabolite, causes only mild somnolence. Dose arithmetic is not the mechanism, these are H1 drugs with negligible H2 action, and enzyme induction does not govern brain entry. This BBB logic ties the whole antihistamine class together.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-diphenhydramine-01",
+      question: "An elderly patient taking over-the-counter diphenhydramine nightly for sleep presents with confusion, urinary retention and dry mouth. What is the concern?",
+      options: [
+        "It is a strong cholinergic agonist causing bradycardia",
+        "It causes agranulocytosis",
+        "It is a benzodiazepine derivative causing dependence",
+        "Its anticholinergic burden causes delirium and retention, and anticholinergics are best avoided in the elderly"
+      ],
+      correctIndex: 3,
+      explanation: "Diphenhydramine is a first-generation H1 antihistamine with substantial muscarinic blockade; in older adults this causes delirium, urinary retention, constipation, blurred vision and falls. Its sedative effect also shows tolerance within days, so it is a poor long-term hypnotic - a well-known issue in geriatric prescribing.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

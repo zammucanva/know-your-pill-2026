@@ -1918,6 +1918,32 @@ export const amitriptyline: Drug = {
       explanation: "Amitriptyline owns the anticholinergic/sedation/weight-gain superlatives and protriptyline owns 'most activating' — the correct row simply refuses to swap them. Desipramine, not clomipramine, is the NET-heavy agent (clomipramine is the SERT champion), and trimipramine is the reuptake-weak one, making both other rows deliberate tag-swaps. Superlative shuffling between class-mates is the single most common way TCA tables are examined.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-amitriptyline-01",
+      question: "A 52-year-old woman with painful diabetic neuropathy is started on a low dose of a tricyclic at bedtime. Which TCA is most commonly chosen for neuropathic pain and migraine prophylaxis in Indian practice?",
+      options: [
+        "Desipramine",
+        "Protriptyline",
+        "Amitriptyline",
+        "Lofepramine"
+      ],
+      correctIndex: 2,
+      explanation: "Amitriptyline is the TCA most used for neuropathic pain, fibromyalgia and migraine prophylaxis, usually at 10-50 mg at night - well below antidepressant doses. Its sedative and anticholinergic effects are exploited for night-time dosing, whereas the activating protriptyline would worsen sleep.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-amitriptyline-02",
+      question: "A 24-year-old presents 3 hours after ingesting 30 amitriptyline tablets. ECG shows sinus tachycardia and a QRS duration of 130 ms. Besides supportive care, what is the specific antidote-style treatment?",
+      options: [
+        "Intravenous flumazenil",
+        "Intravenous sodium bicarbonate",
+        "Intravenous lipid emulsion",
+        "Oral activated charcoal alone"
+      ],
+      correctIndex: 1,
+      explanation: "TCA overdose kills through quinidine-like sodium channel blockade, producing QRS widening, ventricular arrhythmias and hypotension; intravenous sodium bicarbonate is the specific treatment that narrows the QRS and stabilises the myocardium. Flumazenil is irrelevant (and dangerous in mixed overdose) and activated charcoal only helps very early after ingestion.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
 
   /* End-of-page active recall questions */

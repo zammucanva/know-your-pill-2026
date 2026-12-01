@@ -1,0 +1,344 @@
+{
+ "questions": [
+  {
+   "id": "ds-zolpidem-01",
+   "drugSlug": "zolpidem",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Zolpidem is a 'Z-drug' that shares the benzodiazepine binding site. What makes it pharmacologically distinct from benzodiazepines?",
+   "options": [
+    "It blocks GABA-A receptors directly",
+    "It binds preferentially to GABA-A receptors containing the alpha-1 subunit, giving more selective hypnotic action with less anxiolytic, myorelaxant and anticonvulsant effect",
+    "It is a melatonin receptor agonist",
+    "It is a histamine H1 agonist"
+   ],
+   "correctIndex": 1,
+   "explanation": "Zolpidem is an imidazopyridine with relative selectivity for alpha-1-containing GABA-A receptors, which mediate sedation; hence it is hypnotic rather than anxiolytic or anticonvulsant at usual doses. It is not a benzodiazepine chemically, yet the FDA requires the same boxed warnings about dependence and complex sleep behaviours."
+  },
+  {
+   "id": "ds-zolpidem-02",
+   "drugSlug": "zolpidem",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient on zolpidem is found to have driven a car at night with no memory of it the next morning. Which adverse effect is this, and what is the regulatory consequence?",
+   "options": [
+    "Rebound insomnia; no action needed",
+    "Serotonin syndrome; give cyproheptadine",
+    "Tardive dyskinesia; reduce the dose",
+    "Complex sleep behaviour (sleep-driving/sleep-walking) - a boxed warning exists, and the drug should be stopped"
+   ],
+   "correctIndex": 3,
+   "explanation": "Zolpidem can produce 'complex sleep behaviours' - sleep-walking, sleep-driving, sleep-eating and even phone calls - with complete anterograde amnesia, and this carries an FDA boxed warning. The drug must be stopped permanently, because continuing risks serious harm and the behaviour can recur at the same or even lower doses."
+  },
+  {
+   "id": "ds-eszopiclone-01",
+   "drugSlug": "eszopiclone",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Compared with zolpidem, eszopiclone is more useful for which sleep problem because of its longer half-life?",
+   "options": [
+    "Sleep-onset initiation only",
+    "Sleep maintenance - reducing nocturnal and early-morning awakenings",
+    "Circadian rhythm disorder in the blind",
+    "Narcolepsy with cataplexy"
+   ],
+   "correctIndex": 1,
+   "explanation": "Eszopiclone is the S-enantiomer of zopiclone with a half-life of about 6 hours, so it maintains sleep through the night rather than only initiating it. That longer duration also means more next-day sedation, so it is not ideal in older adults or in those who must drive early."
+  },
+  {
+   "id": "ds-eszopiclone-02",
+   "drugSlug": "eszopiclone",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which adverse effect is most characteristic of eszopiclone and its parent compound zopiclone?",
+   "options": [
+    "Metallic or bitter unpleasant taste",
+    "Agranulocytosis",
+    "Severe constipation",
+    "Photosensitivity rash"
+   ],
+   "correctIndex": 0,
+   "explanation": "A metallic or bitter taste is the signature adverse effect of the cyclopyrrolone Z-drugs, eszopiclone and zopiclone, reported by a large proportion of patients and a common reason for discontinuation. It reflects the drugs' distinct cyclopyrrolone structure rather than any GABA-related effect."
+  },
+  {
+   "id": "ds-zopiclone-01",
+   "drugSlug": "zopiclone",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Zopiclone is widely prescribed in India for insomnia. Which prescribing caution matters most the next morning?",
+   "options": [
+    "It causes marked hypertension requiring beta-blockade",
+    "It causes irreversible retinal damage",
+    "Residual sedation and impaired driving and psychomotor performance, so it should be taken only when a full night's sleep is possible",
+    "It must be taken with food to be absorbed"
+   ],
+   "correctIndex": 2,
+   "explanation": "Zopiclone's half-life and active metabolite mean residual next-morning sedation, slowed reaction time and impaired driving even when the patient feels awake - a major cause of road traffic injury. Patients must be counselled to take it only when they can get a full night's sleep and never to combine it with alcohol."
+  },
+  {
+   "id": "ds-zaleplon-01",
+   "drugSlug": "zaleplon",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Zaleplon has one of the shortest half-lives of any hypnotic (about 1 hour). What practical advantage follows?",
+   "options": [
+    "It can be taken for sleep onset even after a middle-of-the-night awakening, with minimal next-morning residual effect",
+    "It can be used for sleep maintenance throughout the night",
+    "It has no sedative effect at all",
+    "It is safe in pregnancy as the first-line agent"
+   ],
+   "correctIndex": 0,
+   "explanation": "Zaleplon's half-life is only about one hour, so it is essentially cleared by morning. The advantage is that it can be taken for sleep onset even after a middle-of-the-night awakening with minimal next-morning residual sedation. It does not maintain sleep through the night, so unlike eszopiclone it is unsuitable when the main problem is repeated or early-morning awakenings."
+  },
+  {
+   "id": "ds-agomelatine-01",
+   "drugSlug": "agomelatine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Agomelatine is mechanistically unusual for an antidepressant. Which combination defines it?",
+   "options": [
+    "A selective SERT inhibitor only",
+    "A melatonin MT1/MT2 receptor agonist that also antagonises 5-HT2C receptors",
+    "A D2 partial agonist",
+    "An irreversible MAO-A inhibitor"
+   ],
+   "correctIndex": 1,
+   "explanation": "Agomelatine combines agonism at melatonin MT1 and MT2 receptors - which resynchronises circadian rhythm and improves sleep timing - with 5-HT2C antagonism, which disinhibits noradrenaline and dopamine release in the frontal cortex. Its main safety issue is hepatotoxicity, requiring baseline and periodic liver function tests."
+  },
+  {
+   "id": "ds-ramelteon-01",
+   "drugSlug": "ramelteon",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Ramelteon is approved for insomnia with which notable advantage over benzodiazepines and Z-drugs?",
+   "options": [
+    "It has no abuse potential and is not a controlled substance",
+    "It works within minutes for acute agitation",
+    "It has no effect on sleep latency",
+    "It is a controlled substance with high dependence potential"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ramelteon is a selective MT1/MT2 melatonin receptor agonist with no activity at GABA-A receptors, so it produces no dependence, withdrawal or abuse - and is not scheduled as a controlled substance. It works on sleep onset rather than maintenance, and fluvoxamine is contraindicated with it because of CYP1A2 inhibition."
+  },
+  {
+   "id": "ds-tasimelteon-01",
+   "drugSlug": "tasimelteon",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Tasimelteon has an approved indication that no other hypnotic shares. What is it?",
+   "options": [
+    "Primary insomnia with early-morning awakening",
+    "Narcolepsy with cataplexy",
+    "Restless legs syndrome",
+    "Non-24-hour sleep-wake disorder in totally blind individuals"
+   ],
+   "correctIndex": 3,
+   "explanation": "Tasimelteon is a melatonin MT1/MT2 agonist approved specifically for non-24-hour sleep-wake rhythm disorder in totally blind people, who cannot receive light entrainment and therefore drift daily. It is the classic example of a drug targeting circadian rhythm rather than sedation itself."
+  },
+  {
+   "id": "ds-suvorexant-01",
+   "drugSlug": "suvorexant",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Suvorexant is a dual orexin receptor antagonist (DORA). What is the neurobiological rationale, and which adverse effect follows from it?",
+   "options": [
+    "Orexin promotes sleep, so blocking it causes insomnia",
+    "It blocks histamine H1 receptors to cause sedation",
+    "Orexin promotes wakefulness, so blocking OX1/OX2 receptors promotes sleep; the consequence is dose-related daytime somnolence and even narcolepsy-like symptoms",
+    "It is a GABA-A positive modulator"
+   ],
+   "correctIndex": 2,
+   "explanation": "Orexin (hypocretin) from the lateral hypothalamus drives wakefulness and stabilises the sleep-wake switch; narcolepsy results from orexin neuron loss. Antagonising it makes sleep easier, but the predictable adverse effects are next-day somnolence, impaired driving and occasionally sleep paralysis or cataplexy-like phenomena - hence its controlled status and driving warnings."
+  },
+  {
+   "id": "ds-ketamine-01",
+   "drugSlug": "ketamine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Ketamine has attracted major interest in psychiatry for which property?",
+   "options": [
+    "A slow antidepressant effect requiring 6 weeks like SSRIs",
+    "A rapid antidepressant effect, often evident within hours, in treatment-resistant depression",
+    "Anxiolysis without any psychoactive effect",
+    "Reversal of antipsychotic-induced parkinsonism"
+   ],
+   "correctIndex": 1,
+   "explanation": "A single sub-anaesthetic dose of ketamine can produce substantial antidepressant effects within hours to a day, unlike conventional antidepressants which take weeks - supporting glutamatergic and neuroplasticity hypotheses of depression. Esketamine, the S-enantiomer, is approved as an intranasal adjunct for treatment-resistant depression under supervision."
+  },
+  {
+   "id": "ds-ketamine-02",
+   "drugSlug": "ketamine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient receiving ketamine for depression develops vivid disembodied sensations and a feeling of floating outside the body. What is this effect called and how is a similar effect managed during anaesthesia?",
+   "options": [
+    "Emergence delirium (dissociation); it is blunted by co-administering a benzodiazepine such as midazolam",
+    "Neuroleptic malignant syndrome; treat with dantrolene",
+    "Serotonin syndrome; treat with cyproheptadine",
+    "Tardive dyskinesia; treat with benztropine"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ketamine produces dissociative, out-of-body experiences via NMDA blockade, termed emergence reactions, which can be distressing and are attenuated by benzodiazepines such as midazolam. Other key concerns are transient blood pressure elevation, abuse potential, and ketamine-associated cystitis with chronic use."
+  },
+  {
+   "id": "ds-dextromethorphan-01",
+   "drugSlug": "dextromethorphan",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Dextromethorphan has been repurposed in psychiatry when combined with bupropion. What is the basis of this combination?",
+   "options": [
+    "Dextromethorphan is a GABA-A agonist and bupropion prevents its metabolism",
+    "Dextromethorphan is an SSRI and bupropion is a D2 antagonist",
+    "Dextromethorphan is an NMDA antagonist and sigma-1 agonist with SERT inhibition; bupropion inhibits CYP2D6 and raises its levels, producing a combined glutamatergic and monoaminergic antidepressant",
+    "Dextromethorphan is an opioid antagonist"
+   ],
+   "correctIndex": 2,
+   "explanation": "Dextromethorphan blocks NMDA receptors, acts at sigma-1 receptors and inhibits serotonin reuptake; bupropion, a CYP2D6 inhibitor, markedly increases its bioavailability. The fixed combination (dextromethorphan-bupropion) is approved for major depressive disorder and illustrates deliberate pharmacokinetic boosting for a novel mechanism."
+  },
+  {
+   "id": "ds-memantine-01",
+   "drugSlug": "memantine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Memantine is used in moderate to severe Alzheimer disease. What is its mechanism and main clinical advantage?",
+   "options": [
+    "A low-affinity, uncompetitive NMDA receptor antagonist that blunts pathological glutamate signalling and is generally well tolerated",
+    "A reversible acetylcholinesterase inhibitor with prominent cholinergic side effects",
+    "A dopamine D2 antagonist",
+    "A monoamine oxidase inhibitor"
+   ],
+   "correctIndex": 0,
+   "explanation": "Memantine blocks NMDA receptors with low affinity and uncompetitive kinetics, so it preferentially dampens excessive tonic glutamate activation while sparing normal physiological transmission - which explains its good tolerability. It is used alone in moderate-to-severe disease or combined with a cholinesterase inhibitor."
+  },
+  {
+   "id": "ds-donepezil-01",
+   "drugSlug": "donepezil",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Donepezil is the most widely used cholinesterase inhibitor in Alzheimer disease. Which statement about its indications and adverse effects is correct?",
+   "options": [
+    "It is approved only for mild disease and has no cardiac effects",
+    "It is a nicotinic receptor antagonist",
+    "It is used mainly for Parkinson disease psychosis",
+    "It is approved for mild, moderate and severe Alzheimer disease; adverse effects include nausea, diarrhoea, bradycardia and syncope"
+   ],
+   "correctIndex": 3,
+   "explanation": "Donepezil is approved across all stages of Alzheimer disease and is once daily, which drives its popularity; its cholinergic excess effects are nausea, vomiting, diarrhoea, anorexia and vivid dreams, plus bradycardia and syncope. That cardiac effect means caution in patients with sick sinus syndrome or heart block."
+  },
+  {
+   "id": "ds-donepezil-02",
+   "drugSlug": "donepezil",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "quick-facts",
+   "question": "A 23 mg sustained-release donepezil formulation exists for severe Alzheimer disease. What is the main practical caveat versus the 10 mg dose?",
+   "options": [
+    "It has no additional benefit and no more side effects",
+    "It must be given twice daily",
+    "It produces significantly more gastrointestinal adverse effects such as nausea, vomiting and diarrhoea without clearly greater efficacy",
+    "It is safer than 10 mg"
+   ],
+   "correctIndex": 2,
+   "explanation": "The 23 mg sustained-release donepezil tablet produces significantly more gastrointestinal adverse effects - especially nausea, vomiting and diarrhoea - while giving only marginal extra cognitive benefit over 10 mg. It is reserved for moderate-to-severe Alzheimer disease in patients already established on 10 mg, so the higher dose trades tolerability for very little additional efficacy."
+  },
+  {
+   "id": "ds-rivastigmine-01",
+   "drugSlug": "rivastigmine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Rivastigmine differs from donepezil in which pharmacologically meaningful way?",
+   "options": [
+    "It is a selective nicotinic agonist only",
+    "It does not cross the blood-brain barrier",
+    "It inhibits both acetylcholinesterase and butyrylcholinesterase, and is available as a transdermal patch",
+    "It is an NMDA antagonist"
+   ],
+   "correctIndex": 2,
+   "explanation": "Rivastigmine inhibits both acetylcholinesterase and butyrylcholinesterase - the latter becomes relatively more important as Alzheimer pathology progresses - and its transdermal patch formulation reduces the gastrointestinal burden seen with oral dosing. The patch also guarantees continuous delivery and removes the need for swallowing tablets."
+  },
+  {
+   "id": "ds-rivastigmine-02",
+   "drugSlug": "rivastigmine",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Rivastigmine has an approved indication that donepezil does not. What is it?",
+   "options": [
+    "Vascular dementia",
+    "Dementia associated with Parkinson disease",
+    "Mild cognitive impairment",
+    "Frontotemporal dementia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Rivastigmine is approved for mild-to-moderate dementia associated with Parkinson disease, reflecting the additional cholinergic deficit in that condition, and it may also help Parkinsonian hallucinations. Donepezil and galantamine are not approved for this indication, though they are sometimes used off-label."
+  },
+  {
+   "id": "ds-galantamine-01",
+   "drugSlug": "galantamine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Galantamine has a dual mechanism. Besides inhibiting acetylcholinesterase, what else does it do?",
+   "options": [
+    "It blocks NMDA receptors",
+    "It inhibits butyrylcholinesterase only",
+    "It is a D2 antagonist",
+    "It acts as an allosteric potentiating ligand at nicotinic acetylcholine receptors, enhancing their response to acetylcholine"
+   ],
+   "correctIndex": 3,
+   "explanation": "Galantamine both inhibits acetylcholinesterase and binds allosterically to nicotinic receptors to potentiate acetylcholine's effect - a 'dual' action unique among the cholinesterase inhibitors. Its adverse effects are the usual cholinergic ones, with gastrointestinal symptoms prominent, plus bradycardia."
+  },
+  {
+   "id": "ds-tacrine-01",
+   "drugSlug": "tacrine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Tacrine was the first cholinesterase inhibitor approved for Alzheimer disease but is now rarely used. Why?",
+   "options": [
+    "It caused irreversible blindness",
+    "It caused agranulocytosis",
+    "It had no cognitive benefit and was never approved",
+    "It is hepatotoxic, requiring frequent liver enzyme monitoring, and needs multiple daily doses"
+   ],
+   "correctIndex": 3,
+   "explanation": "Tacrine caused elevations in serum transaminases in a substantial proportion of patients - sometimes with clinically evident hepatitis - requiring regular liver function monitoring, and its short half-life meant four-times-daily dosing. It has been largely withdrawn in favour of donepezil, rivastigmine and galantamine."
+  }
+ ]
+}

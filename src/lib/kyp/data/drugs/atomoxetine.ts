@@ -820,6 +820,19 @@ export const atomoxetine: Drug = {
       explanation: "Tripathi's Indian entries: Attentrol and Axepta capsules, an ADHD indication in children over 6 years and adults (0.5-1.2 mg/kg/day, adults 40 mg up to a 100 mg ceiling), with glaucoma a contraindication and MAOI co-use prohibited. Narebox is reboxetine's brand, no injectable acute-agitation formulation exists for atomoxetine, and it is not a controlled substance — its freedom from abuse potential is exactly why it suits stimulant-wary families.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-atomoxetine-01",
+      question: "A 10-year-old boy with ADHD has a history of stimulant misuse in an older sibling and the family wants to avoid a controlled substance. Which agent is the appropriate non-stimulant option?",
+      options: [
+        "Methylphenidate",
+        "Atomoxetine",
+        "Lisdexamfetamine",
+        "Modafinil"
+      ],
+      correctIndex: 1,
+      explanation: "Atomoxetine is a selective noradrenaline reuptake inhibitor, is not a scheduled controlled substance, and has no abuse potential - the usual reason it is chosen when stimulant diversion is a concern. Its boxed warning is for suicidal ideation in children, not for dependence.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -1051,6 +1051,19 @@ export const nortriptyline: Drug = {
       explanation: "Nortriptyline's defined 50-150 ng/mL window plus its linear kinetics make level-guided dosing genuinely useful — the flagship exception to 'antidepressants are never level-monitored'. SSRIs and SNRIs have flat dose-response curves and wide windows, so their levels add nothing actionable. Exam contrast to remember: TCAs are measurable because of their window and kinetics; modern antidepressants are not because of theirs.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-nortriptyline-01",
+      question: "Nortriptyline is the TCA with the best-established plasma level monitoring. What is its accepted therapeutic range?",
+      options: [
+        "5-20 ng/mL",
+        "200-400 ng/mL",
+        "500-1000 ng/mL",
+        "50-150 ng/mL"
+      ],
+      correctIndex: 3,
+      explanation: "Nortriptyline has a comparatively narrow therapeutic window of roughly 50-150 ng/mL, above which adverse effects climb while efficacy does not. Levels above about 500 ng/mL are considered severely toxic; this is why nortriptyline is the classic TCA for therapeutic drug monitoring questions.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

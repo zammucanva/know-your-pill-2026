@@ -745,6 +745,19 @@ export const lorcaserin: Drug = {
       explanation: "Lorcaserin's label warned of hypoglycaemia when combined with insulin or sulfonylureas, advising antidiabetic dose reduction and glucose monitoring — exactly this presentation. Lactic acidosis is a metformin concern (and metformin alone rarely causes hypoglycaemia), doubling the weight-loss drug is backwards, and gastroparesis does not produce reproducible post-dose hypoglycaemia.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-lorcaserin-01",
+      question: "Lorcaserin was approved for weight management but was withdrawn worldwide in 2020. Why?",
+      options: [
+        "It caused valvulopathy",
+        "It caused severe hepatotoxicity",
+        "A safety trial showed an increased incidence of cancer, particularly pancreatic, colorectal and lung, prompting FDA withdrawal",
+        "It was ineffective and never marketed"
+      ],
+      correctIndex: 2,
+      explanation: "Lorcaserin, a selective 5-HT2C agonist, was withdrawn in February 2020 after a large post-marketing trial showed numerically increased cancers, notably pancreatic, colorectal and lung. It is a valuable contrast with the older 5-HT2B-active fenfluramines, which caused valvulopathy - two distinct serotonergic receptor mechanisms of harm.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -917,6 +917,32 @@ export const desvenlafaxine: Drug = {
       explanation: "Fluoxetine's potent, long-lived 2D6 inhibition makes parent-venlafaxine levels drift upward while ODV falls — workable but unpredictable, and duloxetine shares 2D6 (plus its own 1A2 issues). Desvenlafaxine sits downstream of the blocked step, so its levels stay steady. Milnacipran would also be reasonably CYP-quiet, but there is no such co-prescription label — the label claim in option D is the giveaway.",
       afterSectionId: "neural-pathways",
     },
+    {
+      id: "ds-desvenlafaxine-01",
+      question: "Desvenlafaxine is best described as which of the following?",
+      options: [
+        "The active metabolite of venlafaxine (O-desmethylvenlafaxine)",
+        "A novel SERT-selective agent unrelated to venlafaxine",
+        "A prodrug of venlafaxine",
+        "A mixed SERT and D2 antagonist"
+      ],
+      correctIndex: 0,
+      explanation: "Desvenlafaxine is the major active metabolite of venlafaxine - O-desmethylvenlafaxine - and is marketed as the succinate salt in a fixed 50 mg dose. It is not a prodrug; it is the already-active compound that venlafaxine is converted into.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-desvenlafaxine-02",
+      question: "What is a practical pharmacokinetic advantage of desvenlafaxine over venlafaxine?",
+      options: [
+        "It is not protein bound at all",
+        "It has no hepatic metabolism whatsoever",
+        "It is excreted entirely by the lungs",
+        "It is cleared largely unchanged by renal excretion and conjugation, so it is less dependent on CYP2D6"
+      ],
+      correctIndex: 3,
+      explanation: "Desvenlafaxine is eliminated mainly unchanged in urine plus by glucuronidation, so it is far less dependent on CYP2D6 than venlafaxine, which is a CYP2D6 substrate. That reduces the potential for CYP2D6-related interaction variability - though the trade-off is that dose adjustment is needed in renal impairment.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

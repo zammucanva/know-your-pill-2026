@@ -942,6 +942,19 @@ export const sulpiride: Drug = {
       explanation: "Amisulpride is sulpiride's benzamide congener — Tripathi introduces it exactly that way, noting the shared D2 and D3 affinity and hyperprolactinaemia (amisulpride receives fuller treatment elsewhere in this series). Clozapine, haloperidol and loxapine belong to unrelated chemical families.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-sulpiride-01",
+      question: "Sulpiride, a substituted benzamide, shows dose-dependent clinical use. Which statement is correct?",
+      options: [
+        "It is used only in mania at any dose",
+        "At low doses it is used for depression-like apathy and negative symptoms; at high doses it treats positive symptoms of schizophrenia",
+        "It has no antipsychotic action at any dose",
+        "Low doses are antipsychotic and high doses are anxiolytic"
+      ],
+      correctIndex: 1,
+      explanation: "Sulpiride is a selective D2/D3 antagonist: low doses (about 100-200 mg) preferentially block presynaptic autoreceptors and are used for apathy and negative symptoms, while higher doses (600-1200 mg) are antipsychotic. Like amisulpride it markedly raises prolactin and causes extrapyramidal effects.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

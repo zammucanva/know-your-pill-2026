@@ -1190,6 +1190,19 @@ export const risperidone: Drug = {
       explanation: "Aripiprazole's partial D2 agonism reduces prolactin secretion, making it the standard switch (or adjunct) for risperidone-induced hyperprolactinaemia while antipsychotic effect continues. Paliperidone raises prolactin as much as the parent drug, haloperidol is among the worst hyperprolactinaemia offenders in the pharmacopoeia, and adding bromocriptine to a D2-blocking antipsychotic risks unmasking psychosis — aripiprazole achieves the same agonist physiology safely.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-risperidone-02",
+      question: "Paliperidone relates to risperidone in which way?",
+      options: [
+        "It is a prodrug requiring activation in the gut",
+        "It is a structurally unrelated antipsychotic with a similar name",
+        "It is a longer-chain depot ester of risperidone",
+        "It is the 9-hydroxy active metabolite of risperidone"
+      ],
+      correctIndex: 3,
+      explanation: "Paliperidone is 9-hydroxyrisperidone, the major active metabolite of risperidone, and is marketed in an extended-release osmotic (OROS) formulation and as a long-acting injectable. It therefore shares risperidone's receptor profile, including the propensity to raise prolactin and cause extrapyramidal effects.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -922,6 +922,32 @@ export const fluphenazine: Drug = {
       explanation: "Fluoxetine is a potent CYP2D6 inhibitor and fluphenazine is a 2D6-cleared antipsychotic, so antipsychotic exposure rises and parkinsonism emerges within days-to-weeks (Katzung's fluoxetine discussion names haloperidol and thioridazine among such 2D6 substrates). Option A reverses inhibition into induction, anticholinergic stacking would produce dryness and confusion rather than bradykinesia, and displacement from receptors is not how the combination harms.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-fluphenazine-01",
+      question: "Fluphenazine decanoate is used as a long-acting depot injection. What is the approximate interval between injections?",
+      options: [
+        "Every 24 hours",
+        "Every 3 days",
+        "Every 2-4 weeks",
+        "Every 6 months"
+      ],
+      correctIndex: 2,
+      explanation: "Esterifying fluphenazine to the decanoate salt produces a depot that releases slowly from muscle, allowing injections roughly every 2-4 weeks. Long-acting depots exist mainly to address non-adherence in patients with poor insight, which is a common cause of relapse in schizophrenia.",
+      afterSectionId: "timeline",
+    },
+    {
+      id: "ds-fluphenazine-02",
+      question: "Fluphenazine is one of the highest-potency typical antipsychotics. Which adverse effect is therefore most frequent?",
+      options: [
+        "Severe constipation from anticholinergic action",
+        "Severe metabolic syndrome",
+        "Extrapyramidal syndromes including acute dystonia and drug-induced parkinsonism",
+        "Agranulocytosis"
+      ],
+      correctIndex: 2,
+      explanation: "With fluphenazine's high D2 potency and low anticholinergic action, extrapyramidal adverse effects dominate - acute dystonia, akathisia and parkinsonism. Acute dystonia typically appears within hours to days of starting or raising the dose and is treated with intramuscular benztropine or promethazine.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

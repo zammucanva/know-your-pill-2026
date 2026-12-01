@@ -909,6 +909,19 @@ export const cyamemazine: Drug = {
       explanation: "Cyamemazine's market is essentially France and some European countries; Indian and US formularies do not stock it as a standard option. Clopixol is zuclopenthixol's brand, and the other two claims are simply false.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-cyamemazine-01",
+      question: "Cyamemazine is used in some countries mainly for anxious and depressive symptoms. Which receptor profile explains this?",
+      options: [
+        "Strong 5-HT2A and H1 antagonism with sedative and anxiolytic effects",
+        "Selective D3 antagonism with no serotonergic action",
+        "Potent SERT inhibition akin to an SSRI",
+        "NMDA receptor antagonism"
+      ],
+      correctIndex: 0,
+      explanation: "Cyamemazine has relatively strong 5-HT2A and histamine H1 blockade compared with its D2 action, which produces sedation and anxiolysis at low doses - a useful profile in agitated or anxious patients. It is used mainly in France and is not available in many markets.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

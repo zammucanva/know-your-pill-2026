@@ -926,6 +926,19 @@ export const tacrine: Drug = {
       explanation: "Katzung's two-line verdict — efficacy slight, hepatic toxicity significant, replaced by donepezil, rivastigmine and galantamine — is the complete epitaph. Addiction, extrapyramidal syndromes and a 10-fold-superiority claim for memantine are fabricated reasons; memantine's advantages are tolerability and mechanism, not 10-fold efficacy.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-tacrine-01",
+      question: "Tacrine was the first cholinesterase inhibitor approved for Alzheimer disease but is now rarely used. Why?",
+      options: [
+        "It caused irreversible blindness",
+        "It caused agranulocytosis",
+        "It had no cognitive benefit and was never approved",
+        "It is hepatotoxic, requiring frequent liver enzyme monitoring, and needs multiple daily doses"
+      ],
+      correctIndex: 3,
+      explanation: "Tacrine caused elevations in serum transaminases in a substantial proportion of patients - sometimes with clinically evident hepatitis - requiring regular liver function monitoring, and its short half-life meant four-times-daily dosing. It has been largely withdrawn in favour of donepezil, rivastigmine and galantamine.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

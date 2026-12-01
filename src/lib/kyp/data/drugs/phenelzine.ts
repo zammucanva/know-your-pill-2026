@@ -966,6 +966,32 @@ export const phenelzine: Drug = {
       explanation: "Fermented and aged items — cheeses, pickled meat and fish, yeast extract, beer and wines — can deliver the 20-50 mg of tyramine that significantly raises blood pressure in irreversible MAOI users, and MAOIs also intensify the sedative effects of alcohol. Tablet timing is irrelevant, and enzyme recovery after stopping takes roughly 2 weeks, not days — so option C's 3-day claim is wrong and the fresh-dairy reassurance misses the real hazards.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-phenelzine-01",
+      question: "A patient on phenelzine develops throbbing occipital headache, palpitations and a blood pressure of 210/120 mmHg shortly after eating aged cheese and cured meats. What is the mechanism of this crisis?",
+      options: [
+        "Direct alpha-1 agonism by phenelzine",
+        "Serotonin syndrome from dietary L-tryptophan",
+        "Tyramine in the food escapes MAO-A degradation in the gut and liver and triggers massive noradrenaline release",
+        "Acetylcholine excess at the neuromuscular junction"
+      ],
+      correctIndex: 2,
+      explanation: "Irreversible MAO-A inhibition abolishes the gut and hepatic first-pass degradation of dietary tyramine, which then enters circulation and displaces large amounts of stored noradrenaline - the 'cheese reaction'. Treatment is with a direct vasodilator such as phentolamine, and prevention is dietary restriction of tyramine-rich foods.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-phenelzine-02",
+      question: "Although largely replaced by newer agents, irreversible MAOIs retain a particular niche in which depression subtype?",
+      options: [
+        "Atypical depression with hypersomnia, hyperphagia and rejection sensitivity",
+        "Psychotic depression with delusions",
+        "Postpartum psychosis",
+        "Seasonal depression unresponsive to light therapy"
+      ],
+      correctIndex: 0,
+      explanation: "MAOIs such as phenelzine are classically most useful in atypical depression - mood reactivity, hypersomnia, leaden paralysis, hyperphagia and rejection sensitivity - and in treatment-resistant depression. This is a recurring NEET-PG pairing: atypical depression with MAOI, psychotic depression with antipsychotic-antidepressant combination or ECT.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

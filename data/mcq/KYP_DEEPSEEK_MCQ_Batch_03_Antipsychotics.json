@@ -1,0 +1,633 @@
+{
+ "questions": [
+  {
+   "id": "ds-haloperidol-01",
+   "drugSlug": "haloperidol",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Haloperidol is a high-potency butyrophenone. Which adverse-effect profile is most characteristic?",
+   "options": [
+    "Marked anticholinergic effects with little extrapyramidal risk",
+    "High risk of agranulocytosis",
+    "Prominent metabolic syndrome and weight gain",
+    "Prominent extrapyramidal effects (parkinsonism, akathisia, dystonia) with comparatively little sedation or anticholinergia"
+   ],
+   "correctIndex": 3,
+   "explanation": "High-potency typical antipsychotics such as haloperidol and fluphenazine produce frequent extrapyramidal syndromes but are relatively free of anticholinergic and sedative effects. Low-potency agents such as chlorpromazine are the mirror image - heavy sedation and anticholinergia with fewer EPS."
+  },
+  {
+   "id": "ds-haloperidol-02",
+   "drugSlug": "haloperidol",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 30-year-old man given haloperidol 10 mg IM for acute agitation develops a temperature of 40.2 C, 'lead-pipe' rigidity, fluctuating blood pressure, altered consciousness and a creatine kinase of 8000 U/L. What is the diagnosis and the specific treatment?",
+   "options": [
+    "Serotonin syndrome; cyproheptadine",
+    "Acute dystonia; intravenous benztropine alone",
+    "Malignant hyperthermia; succinylcholine",
+    "Neuroleptic malignant syndrome; stop the drug, cool aggressively, and give dantrolene or bromocriptine"
+   ],
+   "correctIndex": 3,
+   "explanation": "Hyperthermia, lead-pipe rigidity, autonomic instability, altered consciousness and a grossly raised CK after a dopamine antagonist define neuroleptic malignant syndrome. Management is immediate withdrawal of the antipsychotic, aggressive cooling and supportive care, with dantrolene or bromocriptine as specific agents; anticholinergics do not treat it."
+  },
+  {
+   "id": "ds-chlorpromazine-01",
+   "drugSlug": "chlorpromazine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which cluster of adverse effects is characteristic of the low-potency phenothiazine chlorpromazine?",
+   "options": [
+    "Sedation, anticholinergic effects, orthostatic hypotension, photosensitivity and corneal/lenticular deposits",
+    "Marked extrapyramidal rigidity with no sedation",
+    "Agranulocytosis and myocarditis",
+    "Hyperprolactinaemia with minimal sedation"
+   ],
+   "correctIndex": 0,
+   "explanation": "Chlorpromazine is a low-potency phenothiazine, so it produces its effects only at high milligram doses, where its H1, muscarinic and alpha-1 receptor blockade dominates. This gives the characteristic cluster of sedation, anticholinergic effects (dry mouth, constipation, blurred vision, urinary retention), orthostatic hypotension, photosensitivity with dermatitis, and pigmentary corneal and lenticular deposits. High-potency agents such as haloperidol show the opposite profile, with prominent extrapyramidal effects and little of this anticholinergic or sedative burden."
+  },
+  {
+   "id": "ds-chlorpromazine-02",
+   "drugSlug": "chlorpromazine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Chlorpromazine has a distinctive non-psychiatric use that is examined. Which one?",
+   "options": [
+    "Treatment of Parkinson disease tremor",
+    "Intractable hiccough and as an antiemetic",
+    "Treatment of hyperprolactinaemia",
+    "Management of opioid withdrawal"
+   ],
+   "correctIndex": 1,
+   "explanation": "Chlorpromazine is used for intractable hiccough and as a powerful antiemetic acting on the chemoreceptor trigger zone - a well-known NEET-PG pairing. It worsens rather than treats parkinsonism, since it blocks D2 receptors."
+  },
+  {
+   "id": "ds-fluphenazine-01",
+   "drugSlug": "fluphenazine",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Fluphenazine decanoate is used as a long-acting depot injection. What is the approximate interval between injections?",
+   "options": [
+    "Every 24 hours",
+    "Every 3 days",
+    "Every 2-4 weeks",
+    "Every 6 months"
+   ],
+   "correctIndex": 2,
+   "explanation": "Esterifying fluphenazine to the decanoate salt produces a depot that releases slowly from muscle, allowing injections roughly every 2-4 weeks. Long-acting depots exist mainly to address non-adherence in patients with poor insight, which is a common cause of relapse in schizophrenia."
+  },
+  {
+   "id": "ds-fluphenazine-02",
+   "drugSlug": "fluphenazine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Fluphenazine is one of the highest-potency typical antipsychotics. Which adverse effect is therefore most frequent?",
+   "options": [
+    "Severe constipation from anticholinergic action",
+    "Severe metabolic syndrome",
+    "Extrapyramidal syndromes including acute dystonia and drug-induced parkinsonism",
+    "Agranulocytosis"
+   ],
+   "correctIndex": 2,
+   "explanation": "With fluphenazine's high D2 potency and low anticholinergic action, extrapyramidal adverse effects dominate - acute dystonia, akathisia and parkinsonism. Acute dystonia typically appears within hours to days of starting or raising the dose and is treated with intramuscular benztropine or promethazine."
+  },
+  {
+   "id": "ds-thioridazine-01",
+   "drugSlug": "thioridazine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Thioridazine use is now severely restricted because of which dose-dependent adverse effect?",
+   "options": [
+    "Agranulocytosis",
+    "QTc prolongation with torsades de pointes",
+    "Neuroleptic malignant syndrome",
+    "Aplastic anaemia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Thioridazine is the most cardiotoxic of the phenothiazines, causing dose-dependent QTc prolongation and torsades de pointes, so its use is restricted to patients who have failed other therapy. It also causes a distinctive pigmentary retinopathy with prolonged high-dose use."
+  },
+  {
+   "id": "ds-thioridazine-02",
+   "drugSlug": "thioridazine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Long-term high-dose thioridazine has a distinctive ocular adverse effect. What is it?",
+   "options": [
+    "Cataract with lens copper deposition",
+    "Pigmentary retinopathy resembling retinitis pigmentosa",
+    "Acute angle-closure glaucoma",
+    "Optic neuritis"
+   ],
+   "correctIndex": 1,
+   "explanation": "Thioridazine can deposit pigment in the retina, producing a pigmentary retinopathy that mimics retinitis pigmentosa and can progress to irreversible vision loss at high cumulative doses. This is the signature ocular toxicity of thioridazine, distinct from the corneal and lenticular deposits of chlorpromazine."
+  },
+  {
+   "id": "ds-pimozide-01",
+   "drugSlug": "pimozide",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Pimozide, a diphenylbutylpiperidine, has a specific niche indication distinct from most antipsychotics. What is it?",
+   "options": [
+    "Bipolar depression",
+    "Treatment-resistant schizophrenia",
+    "Delirium in the elderly",
+    "Tourette syndrome with severe tics"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pimozide is approved for Tourette syndrome and is useful in severe tic disorders refractory to other agents. It also blocks calcium channels, but the clinically important safety point is QTc prolongation - so ECG monitoring is required and CYP3A4 inhibitors such as macrolides are contraindicated."
+  },
+  {
+   "id": "ds-pimozide-02",
+   "drugSlug": "pimozide",
+   "domain": "Drug Interactions",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "Pimozide must not be co-prescribed with erythromycin or ketoconazole. Why?",
+   "options": [
+    "They inhibit CYP3A4, raising pimozide levels and QTc, risking torsades de pointes",
+    "They displace pimozide from protein binding",
+    "They induce CYP3A4 and render pimozide ineffective",
+    "They cause additive agranulocytosis"
+   ],
+   "correctIndex": 0,
+   "explanation": "Pimozide is metabolised by CYP3A4 and already prolongs the QT interval, so strong CYP3A4 inhibitors such as erythromycin and ketoconazole markedly increase its plasma concentration. The result is greater QTc prolongation and a substantially higher risk of torsades de pointes and sudden cardiac death, which is why these combinations are contraindicated and why baseline and on-treatment ECGs are advised."
+  },
+  {
+   "id": "ds-trifluoperazine-01",
+   "drugSlug": "trifluoperazine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Trifluoperazine is a high-potency piperazine phenothiazine. Which profile fits it best?",
+   "options": [
+    "Potent antipsychotic with prominent extrapyramidal effects and comparatively little sedation",
+    "Heavily sedating with marked weight gain",
+    "Low extrapyramidal risk but strong anticholinergic effects",
+    "Selective D2 partial agonist"
+   ],
+   "correctIndex": 0,
+   "explanation": "As a high-potency piperazine phenothiazine, trifluoperazine is effective at low milligram doses and produces frequent extrapyramidal effects, while sedation, anticholinergic burden and weight gain are relatively modest. The piperazine side-chain is the structural feature associated with high D2 potency and heavy EPS."
+  },
+  {
+   "id": "ds-cyamemazine-01",
+   "drugSlug": "cyamemazine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Cyamemazine is used in some countries mainly for anxious and depressive symptoms. Which receptor profile explains this?",
+   "options": [
+    "Strong 5-HT2A and H1 antagonism with sedative and anxiolytic effects",
+    "Selective D3 antagonism with no serotonergic action",
+    "Potent SERT inhibition akin to an SSRI",
+    "NMDA receptor antagonism"
+   ],
+   "correctIndex": 0,
+   "explanation": "Cyamemazine has relatively strong 5-HT2A and histamine H1 blockade compared with its D2 action, which produces sedation and anxiolysis at low doses - a useful profile in agitated or anxious patients. It is used mainly in France and is not available in many markets."
+  },
+  {
+   "id": "ds-flupenthixol-01",
+   "drugSlug": "flupenthixol",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Flupenthixol, a thioxanthene, is used at low dose for a paradoxical indication. Which one?",
+   "options": [
+    "Low doses are used for Tourette syndrome",
+    "Low-dose flupenthixol has an activating, 'energising' effect used for depressed patients with apathy and fatigue",
+    "Low doses are used for obsessive-compulsive disorder",
+    "Low doses are used for substance withdrawal"
+   ],
+   "correctIndex": 1,
+   "explanation": "In low doses (often 1-2 mg/day) flupenthixol is used as an activating, mildly thymoleptic agent for depression with apathy or withdrawal, whereas higher doses are antipsychotic. Flupenthixol decanoate is a widely used depot preparation for schizophrenia."
+  },
+  {
+   "id": "ds-zuclopenthixol-01",
+   "drugSlug": "zuclopenthixol",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Zuclopenthixol is available as both an acetate and a decanoate ester. What is the clinical rationale for the two forms?",
+   "options": [
+    "The acetate is the oral form and the decanoate is intravenous",
+    "Both are depots differing only in dose",
+    "The acetate gives rapid, short-lasting sedation for acute agitation, while the decanoate is a long-acting depot for maintenance",
+    "The acetate is a prodrug requiring hepatic activation"
+   ],
+   "correctIndex": 2,
+   "explanation": "Zuclopenthixol acetate (Acuphase) acts within hours and wears off over 2-3 days, making it useful for acute behavioural disturbance, while zuclopenthixol decanoate releases over weeks for maintenance treatment. Having two esters of the same molecule for acute and maintenance use is the key distinguishing fact."
+  },
+  {
+   "id": "ds-mesoridazine-01",
+   "drugSlug": "mesoridazine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Mesoridazine was withdrawn from the US market in 2004. Why?",
+   "options": [
+    "Cardiotoxicity - dose-related QTc prolongation and serious ventricular arrhythmias",
+    "Hepatotoxicity",
+    "Agranulocytosis",
+    "Severe aplastic anaemia"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mesoridazine - actually the active metabolite of thioridazine - was withdrawn because of dose-dependent QTc prolongation and reports of serious ventricular arrhythmias. Its withdrawal is a landmark example of drug safety action taken for cardiac rather than hepatic or haematological reasons."
+  },
+  {
+   "id": "ds-molindone-01",
+   "drugSlug": "molindone",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Molindone, a dihydroindolone, is often described as weight-neutral. Which adverse effect pattern does it show?",
+   "options": [
+    "Less weight gain and metabolic disturbance, but a relatively high incidence of extrapyramidal effects",
+    "Very high weight gain with minimal EPS",
+    "No extrapyramidal effects at any dose",
+    "Predominantly anticholinergic with sedation"
+   ],
+   "correctIndex": 0,
+   "explanation": "Molindone is comparatively free of weight gain and metabolic adverse effects, but because it still blocks D2 receptors in the basal ganglia it carries a significant rate of extrapyramidal effects - a dissociation that makes it a useful example of separated antipsychotic side-effect axes."
+  },
+  {
+   "id": "ds-thiothixene-01",
+   "drugSlug": "thiothixene",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "top",
+   "question": "Thiothixene belongs to which chemical class of first-generation antipsychotics?",
+   "options": [
+    "Thioxanthene",
+    "Butyrophenone",
+    "Dihydroindolone",
+    "Dibenzoxazepine"
+   ],
+   "correctIndex": 0,
+   "explanation": "Thiothixene is a thioxanthene, related to flupenthixol and zuclopenthixol, and behaves as a high-potency typical antipsychotic with prominent extrapyramidal effects. Grouping first-generation agents by structure - phenothiazine, thioxanthene, butyrophenone, diphenylbutylpiperidine - is a reliable way to predict potency and side-effect pattern."
+  },
+  {
+   "id": "ds-clozapine-02",
+   "drugSlug": "clozapine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient with schizophrenia has failed adequate trials of two different antipsychotics with persistent auditory hallucinations. What is the evidence-based next step?",
+   "options": [
+    "Start clozapine",
+    "Add a second typical antipsychotic",
+    "Increase the current antipsychotic to the maximum dose",
+    "Start lithium augmentation"
+   ],
+   "correctIndex": 0,
+   "explanation": "Clozapine is the only antipsychotic with established superior efficacy in treatment-resistant schizophrenia, defined as failure of two adequate antipsychotic trials, and it also reduces suicidality. It is underused largely because of the monitoring burden; augmenting a first-generation agent or simply raising the dose is not supported by trial evidence."
+  },
+  {
+   "id": "ds-olanzapine-01",
+   "drugSlug": "olanzapine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Among the second-generation antipsychotics, olanzapine carries the highest risk of which adverse effect?",
+   "options": [
+    "Agranulocytosis",
+    "QTc prolongation",
+    "Weight gain, hyperglycaemia and dyslipidaemia",
+    "Galactorrhoea"
+   ],
+   "correctIndex": 2,
+   "explanation": "Olanzapine has the greatest metabolic liability of the second-generation agents, producing substantial weight gain, new-onset diabetes and dyslipidaemia, and requires baseline and periodic monitoring of weight, glucose and lipids. Agranulocytosis belongs to clozapine and hyperprolactinaemia to risperidone."
+  },
+  {
+   "id": "ds-olanzapine-02",
+   "drugSlug": "olanzapine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Olanzapine pamoate is a long-acting injectable with a unique boxed warning. What does it warn about?",
+   "options": [
+    "Severe hepatic necrosis",
+    "Agranulocytosis occurring within 24 hours",
+    "Post-injection delirium/sedation syndrome occurring after inadvertent intravascular injection",
+    "Fatal arrhythmia requiring ECG monitoring for 6 months"
+   ],
+   "correctIndex": 2,
+   "explanation": "Olanzapine pamoate must be given by deep intramuscular gluteal injection with an observation period of at least 3 hours, because inadvertent intravascular delivery can cause post-injection delirium/sedation syndrome - a rapid onset of heavy sedation, confusion and sometimes delirium. The mechanism relates to the drug's high peak levels and its vascular effects."
+  },
+  {
+   "id": "ds-risperidone-02",
+   "drugSlug": "risperidone",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "Paliperidone relates to risperidone in which way?",
+   "options": [
+    "It is a prodrug requiring activation in the gut",
+    "It is a structurally unrelated antipsychotic with a similar name",
+    "It is a longer-chain depot ester of risperidone",
+    "It is the 9-hydroxy active metabolite of risperidone"
+   ],
+   "correctIndex": 3,
+   "explanation": "Paliperidone is 9-hydroxyrisperidone, the major active metabolite of risperidone, and is marketed in an extended-release osmotic (OROS) formulation and as a long-acting injectable. It therefore shares risperidone's receptor profile, including the propensity to raise prolactin and cause extrapyramidal effects."
+  },
+  {
+   "id": "ds-quetiapine-02",
+   "drugSlug": "quetiapine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Quetiapine produces fewer extrapyramidal effects than high-potency antipsychotics largely because of which property?",
+   "options": [
+    "It does not block D2 receptors at all",
+    "It binds D2 receptors loosely and dissociates rapidly ('fast dissociation'), with low striatal D2 occupancy at clinical doses",
+    "It is a D2 partial agonist",
+    "It blocks muscarinic receptors and masks EPS"
+   ],
+   "correctIndex": 1,
+   "explanation": "Quetiapine shares the fast-dissociation D2 binding characteristic attributed to clozapine: it occupies striatal D2 receptors only transiently and at low levels at usual doses, which keeps EPS and prolactin elevation low. The trade-off is that its alpha-1 and H1 blockade cause sedation and orthostatic hypotension."
+  },
+  {
+   "id": "ds-aripiprazole-01",
+   "drugSlug": "aripiprazole",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Aripiprazole is often called a 'dopamine stabiliser'. Which receptor action explains this?",
+   "options": [
+    "Full D2 receptor antagonism with no agonist activity",
+    "Irreversible MAO inhibition",
+    "Selective 5-HT2A inverse agonism only",
+    "Partial agonism at D2 receptors - acting as an antagonist where dopamine is high and an agonist where it is low"
+   ],
+   "correctIndex": 3,
+   "explanation": "As a D2 partial agonist, aripiprazole dampens dopaminergic transmission in hyperdopaminergic states such as the mesolimbic pathway while providing some stimulation where dopamine is low. This is why it has low EPS and metabolic risk but can cause akathisia and why it does not raise prolactin."
+  },
+  {
+   "id": "ds-aripiprazole-02",
+   "drugSlug": "aripiprazole",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which adverse effect is most characteristically troublesome with aripiprazole, sometimes leading to discontinuation?",
+   "options": [
+    "Severe weight gain",
+    "Agranulocytosis",
+    "Akathisia and restlessness",
+    "Sialorrhoea"
+   ],
+   "correctIndex": 2,
+   "explanation": "Akathisia - an inner sense of restlessness with an inability to sit still - is the most characteristic and troublesome adverse effect of aripiprazole, reflecting its partial agonist action on D2 receptors. Its metabolic burden is otherwise low, which is why it is often chosen for patients with weight or glucose concerns."
+  },
+  {
+   "id": "ds-lurasidone-01",
+   "drugSlug": "lurasidone",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Lurasidone is particularly favoured in bipolar depression partly because of which combination of properties?",
+   "options": [
+    "Marked sedation and weight gain with strong anticholinergic action",
+    "Strong hyperprolactinaemic effect useful in mania",
+    "Very long half-life allowing once-monthly dosing",
+    "Good evidence in bipolar depression with a comparatively low metabolic burden"
+   ],
+   "correctIndex": 3,
+   "explanation": "Lurasidone has a solid evidence base in bipolar depression with relatively little weight gain, hyperglycaemia or lipid disturbance, and it also produces minimal prolactin elevation. Its practical drawback is that it must be taken with food, typically at least 350 calories, to be adequately absorbed."
+  },
+  {
+   "id": "ds-lurasidone-02",
+   "drugSlug": "lurasidone",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "quick-facts",
+   "question": "What is the essential administration instruction for lurasidone?",
+   "options": [
+    "Take on an empty stomach at least 2 hours before food",
+    "Take with a meal providing at least 350 calories - absorption roughly doubles with food",
+    "Crush the tablet and mix with water",
+    "Take only at bedtime because of sedation"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lurasidone's oral bioavailability rises substantially when it is taken with food, so it must be given with a meal of at least 350 calories; taking it fasting can markedly reduce exposure. This food requirement is a practical counselling point that patients commonly get wrong."
+  },
+  {
+   "id": "ds-amisulpride-01",
+   "drugSlug": "amisulpride",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Amisulpride's dose-dependent pharmacology produces a distinctive clinical strategy. Which statement is correct?",
+   "options": [
+    "Low doses treat positive symptoms and high doses treat negative symptoms",
+    "Low doses improve negative symptoms and depression, while higher doses control positive symptoms",
+    "It has no dose-dependent effects",
+    "It is used only as an antiemetic"
+   ],
+   "correctIndex": 1,
+   "explanation": "Amisulpride is a selective D2/D3 antagonist whose effects vary with dose: at low doses (about 50-100 mg) it preferentially blocks presynaptic autoreceptors, improving negative symptoms and depression, while at higher doses (400-800 mg) it blocks postsynaptic receptors to control positive symptoms. It markedly raises prolactin."
+  },
+  {
+   "id": "ds-paliperidone-01",
+   "drugSlug": "paliperidone",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "timeline",
+   "question": "Oral paliperidone is formulated as an OROS tablet. What does this mean for the patient?",
+   "options": [
+    "It is absorbed sublingually",
+    "It must be taken with grapefruit juice",
+    "The tablet shell is expelled in the stool intact and must not be crushed or chewed",
+    "It can be crushed for patients with dysphagia"
+   ],
+   "correctIndex": 2,
+   "explanation": "The OROS system uses osmotic pressure to release paliperidone at a controlled rate; the insoluble shell passes intact in the stool, which frightens patients unless explained, and it must never be crushed, chewed or split. This design smooths peak-trough fluctuations but does not change the molecule's D2-blocking side-effect profile."
+  },
+  {
+   "id": "ds-asenapine-01",
+   "drugSlug": "asenapine",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "quick-facts",
+   "question": "Asenapine is not given as a standard oral tablet. What is the correct administration?",
+   "options": [
+    "Sublingual only, with nothing eaten or drunk for 10 minutes afterwards",
+    "Intramuscularly once monthly",
+    "Rectally as a suppository",
+    "Intravenously over 1 hour"
+   ],
+   "correctIndex": 0,
+   "explanation": "Asenapine is a sublingual tablet that dissolves under the tongue and must not be swallowed; eating or drinking within 10 minutes reduces absorption. It has very low oral bioavailability when swallowed because of extensive first-pass metabolism, which is why the sublingual route is mandatory - and why it tastes unpleasantly bitter."
+  },
+  {
+   "id": "ds-cariprazine-01",
+   "drugSlug": "cariprazine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Cariprazine is distinguished from other D2 partial agonists by which selectivity?",
+   "options": [
+    "Preferential D3 receptor partial agonism with higher affinity for D3 than D2",
+    "Selective 5-HT2A inverse agonism with no dopamine action",
+    "Preferential D1 agonism",
+    "Selective MAO-B inhibition"
+   ],
+   "correctIndex": 0,
+   "explanation": "Cariprazine has higher affinity for D3 than D2 receptors and acts as a partial agonist at both, a profile thought to benefit negative symptoms and cognition in schizophrenia. It has a very long half-life with an active metabolite, so steady state takes weeks and dose changes need patience."
+  },
+  {
+   "id": "ds-brexpiprazole-01",
+   "drugSlug": "brexpiprazole",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Brexpiprazole differs from aripiprazole in which meaningful way?",
+   "options": [
+    "It is a full D2 antagonist rather than a partial agonist",
+    "It has no serotonergic activity",
+    "It acts primarily as an MAO inhibitor",
+    "It is a D2 partial agonist with lower intrinsic activity than aripiprazole, combined with potent 5-HT2A and alpha-1B antagonism"
+   ],
+   "correctIndex": 3,
+   "explanation": "Brexpiprazole is a D2 partial agonist with lower intrinsic activity than aripiprazole, plus strong 5-HT2A, 5-HT1A partial agonism and alpha-1B antagonism; it was engineered for better tolerability, with less akathisia but more weight gain. It is used as adjunctive therapy in depression and for schizophrenia."
+  },
+  {
+   "id": "ds-iloperidone-01",
+   "drugSlug": "iloperidone",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Iloperidone requires slow dose titration and has two notable safety concerns. Which pair is correct?",
+   "options": [
+    "Agranulocytosis and hepatotoxicity",
+    "Severe weight gain and hyperprolactinaemia",
+    "Priapism and seizures",
+    "Orthostatic hypotension and QTc prolongation"
+   ],
+   "correctIndex": 3,
+   "explanation": "Iloperidone's potent alpha-1 blockade causes orthostatic hypotension, requiring slow titration from 1 mg twice daily with BP monitoring, and it also prolongs the QT interval. It is comparatively favourable regarding weight gain and extrapyramidal effects, which makes it an option when those are the main concerns."
+  },
+  {
+   "id": "ds-sertindole-01",
+   "drugSlug": "sertindole",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Sertindole's clinical availability is severely restricted or withdrawn in many countries because of which effect?",
+   "options": [
+    "Agranulocytosis",
+    "Severe hepatotoxicity",
+    "Marked QTc prolongation with serious ventricular arrhythmias",
+    "Retinal pigmentary degeneration"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sertindole causes pronounced QTc prolongation and was suspended from the market in several countries before being reintroduced under strict cardiac monitoring conditions. It is a useful example in exams of an atypically high receptor-selectivity agent whose cardiac liability limited its use."
+  },
+  {
+   "id": "ds-zotepine-01",
+   "drugSlug": "zotepine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Zotepine, a thiepin derivative used mainly in Japan and Europe, is characterised by which adverse-effect profile?",
+   "options": [
+    "No metabolic effects and no sedation",
+    "Hyperprolactinaemia without any sedation",
+    "Seizures as the only adverse effect",
+    "Marked weight gain, sedation and anticholinergic effects with notable QT prolongation risk"
+   ],
+   "correctIndex": 3,
+   "explanation": "Zotepine is a potent D2/5-HT2A antagonist with strong H1 and alpha-1 blockade, producing prominent weight gain, sedation and anticholinergia, and it is associated with QT prolongation as well. It is not used in the US and has limited availability elsewhere."
+  },
+  {
+   "id": "ds-sulpiride-01",
+   "drugSlug": "sulpiride",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Sulpiride, a substituted benzamide, shows dose-dependent clinical use. Which statement is correct?",
+   "options": [
+    "It is used only in mania at any dose",
+    "At low doses it is used for depression-like apathy and negative symptoms; at high doses it treats positive symptoms of schizophrenia",
+    "It has no antipsychotic action at any dose",
+    "Low doses are antipsychotic and high doses are anxiolytic"
+   ],
+   "correctIndex": 1,
+   "explanation": "Sulpiride is a selective D2/D3 antagonist: low doses (about 100-200 mg) preferentially block presynaptic autoreceptors and are used for apathy and negative symptoms, while higher doses (600-1200 mg) are antipsychotic. Like amisulpride it markedly raises prolactin and causes extrapyramidal effects."
+  },
+  {
+   "id": "ds-blonanserin-01",
+   "drugSlug": "blonanserin",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Blonanserin is a Japanese-developed antipsychotic whose receptor selectivity differs from most atypicals. What is its profile?",
+   "options": [
+    "Broad receptor blockade causing heavy sedation",
+    "Pure 5-HT2A inverse agonism",
+    "Selective D2 and 5-HT2A antagonism with minimal H1, muscarinic and alpha-1 activity, giving comparatively little sedation and weight gain",
+    "Selective D4 agonism"
+   ],
+   "correctIndex": 2,
+   "explanation": "Blonanserin is a relatively selective D2/5-HT2A antagonist with little affinity for H1, muscarinic or alpha-1 receptors, so sedation and metabolic disturbance are modest compared with olanzapine or quetiapine. Like other D2 blockers it can still raise prolactin and cause extrapyramidal effects."
+  },
+  {
+   "id": "ds-pimavanserin-01",
+   "drugSlug": "pimavanserin",
+   "domain": "Clinical Uses",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Pimavanserin is approved for psychosis in Parkinson disease. Why is it preferred to a conventional antipsychotic in that setting?",
+   "options": [
+    "It is a potent D2 antagonist with minimal 5-HT2A action",
+    "It is a selective 5-HT2A inverse agonist with essentially no D2 blockade, so it does not worsen motor symptoms",
+    "It is an MAO-B inhibitor that improves parkinsonism",
+    "It has no antipsychotic efficacy but treats tremor"
+   ],
+   "correctIndex": 1,
+   "explanation": "Parkinson disease psychosis is treated with the fewest D2-blocking drugs possible, because D2 blockade worsens motor symptoms. Pimavanserin works purely as a 5-HT2A inverse agonist without meaningful dopamine blockade, so it controls psychosis while sparing the motor system - an elegant receptor-selectivity teaching point."
+  }
+ ]
+}

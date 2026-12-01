@@ -1015,6 +1015,19 @@ export const paliperidone: Drug = {
       explanation: "Paliperidone's appeal is kinetic: minimal CYP dependence (predominantly renal clearance) removes the 2D6 poor-metaboliser variability that complicates risperidone, and OROS once-daily delivery steadies exposure. It is not shorter-acting, it is not more potent at D2, and it still raises prolactin — endocrine neutrality is precisely what it does not offer.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-paliperidone-01",
+      question: "Oral paliperidone is formulated as an OROS tablet. What does this mean for the patient?",
+      options: [
+        "It is absorbed sublingually",
+        "It must be taken with grapefruit juice",
+        "The tablet shell is expelled in the stool intact and must not be crushed or chewed",
+        "It can be crushed for patients with dysphagia"
+      ],
+      correctIndex: 2,
+      explanation: "The OROS system uses osmotic pressure to release paliperidone at a controlled rate; the insoluble shell passes intact in the stool, which frightens patients unless explained, and it must never be crushed, chewed or split. This design smooths peak-trough fluctuations but does not change the molecule's D2-blocking side-effect profile.",
+      afterSectionId: "timeline",
+    },
   ],
   activeRecallQuestions: [
     {

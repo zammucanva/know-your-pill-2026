@@ -792,6 +792,19 @@ export const ramelteon: Drug = {
       explanation: "Ramelteon undergoes extensive first-pass metabolism, so bioavailability is low and the elimination half-life is 1 to 3 hours (Tripathi), forming an active metabolite with a longer 2 to 5 hour half-life (Katzung). The 6-hour figure belongs to eszopiclone, near-total renal excretion of unchanged drug describes agents like desvenlafaxine, and a 20 to 30 hour half-life would contradict its no-next-morning-sedation profile.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-ramelteon-01",
+      question: "Ramelteon is approved for insomnia with which notable advantage over benzodiazepines and Z-drugs?",
+      options: [
+        "It has no abuse potential and is not a controlled substance",
+        "It works within minutes for acute agitation",
+        "It has no effect on sleep latency",
+        "It is a controlled substance with high dependence potential"
+      ],
+      correctIndex: 0,
+      explanation: "Ramelteon is a selective MT1/MT2 melatonin receptor agonist with no activity at GABA-A receptors, so it produces no dependence, withdrawal or abuse - and is not scheduled as a controlled substance. It works on sleep onset rather than maintenance, and fluvoxamine is contraindicated with it because of CYP1A2 inhibition.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

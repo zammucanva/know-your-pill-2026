@@ -794,6 +794,19 @@ export const flumazenil: Drug = {
       explanation: "Katzung lists reversal of benzodiazepine sedation in anesthetic and diagnostic procedures among flumazenil's approvals, and Tripathi's titration is 0.2 mg per minute IV until the patient regains consciousness. Naloxone is the opioid antidote and does nothing here, flumazenil is not used orally, and caffeine reverses nothing at the benzodiazepine receptor — observation for resedation continues regardless.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-flumazenil-01",
+      question: "A patient with a mixed overdose of amitriptyline and diazepam is drowsy. Why is flumazenil use in this situation hazardous?",
+      options: [
+        "It has no effect on benzodiazepines and only wastes time",
+        "It causes hypertensive crisis directly",
+        "It irreversibly blocks GABA-A receptors",
+        "It may precipitate seizures, particularly in mixed overdose with tricyclics or in benzodiazepine-dependent patients"
+      ],
+      correctIndex: 3,
+      explanation: "Flumazenil is a competitive benzodiazepine antagonist at the allosteric site and can reverse benzodiazepine-induced sedation, but sudden removal of a benzodiazepine's anticonvulsant protection can precipitate seizures - especially in mixed overdose with a proconvulsant such as a tricyclic. Its short half-life also means resedation can recur after initial reversal.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

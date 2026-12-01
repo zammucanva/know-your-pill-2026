@@ -1845,6 +1845,32 @@ export const duloxetine: Drug = {
       explanation: "This is the defining mechanistic contrast of the SNRI class: duloxetine is 'balanced from dose one', while venlafaxine is an SSRI whose noradrenergic component must be titrated into existence. The DAT claim inverts the true pattern (venlafaxine shows weak DAT effect at high doses, duloxetine none clinically), and 5-HT3 action is a mirtazapine/trazodone story, not duloxetine's.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-duloxetine-01",
+      question: "A 55-year-old diabetic man has painful burning feet with reduced monofilament sensation, plus coexisting depression. Which SNRI has a specific FDA-approved indication for both his pain and his mood?",
+      options: [
+        "Venlafaxine",
+        "Milnacipran",
+        "Duloxetine",
+        "Desvenlafaxine"
+      ],
+      correctIndex: 2,
+      explanation: "Duloxetine is approved for diabetic peripheral neuropathic pain as well as depression, generalised anxiety disorder and fibromyalgia, making it a rational single agent here. Venlafaxine, milnacipran and desvenlafaxine do not carry the diabetic neuropathy indication.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-duloxetine-02",
+      question: "In which group of patients should duloxetine be avoided because of a hepatotoxicity risk?",
+      options: [
+        "Patients with hepatic impairment or heavy alcohol use",
+        "Patients with chronic kidney disease",
+        "Patients with controlled hypothyroidism",
+        "Patients with mild asthma"
+      ],
+      correctIndex: 0,
+      explanation: "Duloxetine undergoes extensive hepatic metabolism, and substantial alcohol use together with duloxetine has been associated with clinically evident hepatic injury; it is therefore not recommended in hepatic impairment or heavy drinkers. Renal impairment matters, but for duloxetine the boxed concern is hepatotoxicity.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
 
   /* End-of-page active recall questions */

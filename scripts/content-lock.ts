@@ -63,12 +63,13 @@ const LOCKED_FILES: string[] = [
 
 // ─── Canonical content counts ───────────────────────────────────────────────
 // Re-locked after the MCQ bank expansion (1,173 QA-passed questions
-// appended across the 145 monographs: 477 + 1,173 = 1,650 total).
+// appended across the 145 monographs: 477 + 1,173 = 1,650 total), then
+// 184 reviewed questions from data/mcq/KYP_DEEPSEEK_* (1,834 total).
 const EXPECTED_COUNTS = {
   medications: 145,
   diseases: 1,
   substances: 3,
-  mcqs: 1650,
+  mcqs: 1834,
   searchEntries: 340,
 };
 

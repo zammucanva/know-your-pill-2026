@@ -1016,6 +1016,19 @@ export const desipramine: Drug = {
       explanation: "Constitutional 2D6 variation (about 7% of some populations are poor metabolisers) can produce low or excessive TCA exposure: poor metabolisers accumulate and become toxic, ultrarapid metabolisers clear the drug before it works. Only about 5% of a TCA dose leaves unchanged in urine — hepatic 2D6 dominates — and the phenotype matters most for TCAs of all drug classes. This polymorphism, plus TCAs' narrow margins, is the historical reason plasma levels entered psychiatric practice.",
       afterSectionId: "timeline",
     },
+    {
+      id: "ds-desipramine-01",
+      question: "Which secondary amine TCA is the least anticholinergic and the most noradrenergic, making it the preferred TCA in a patient who cannot tolerate sedation and dry mouth?",
+      options: [
+        "Amitriptyline",
+        "Desipramine",
+        "Clomipramine",
+        "Trimipramine"
+      ],
+      correctIndex: 1,
+      explanation: "Desipramine is the active metabolite of imipramine and the most noradrenergic, least anticholinergic TCA, so it is comparatively activating and better tolerated cognitively. Amitriptyline, clomipramine and trimipramine are all tertiary amines with heavy anticholinergic and sedative burdens.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

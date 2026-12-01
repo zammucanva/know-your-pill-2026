@@ -814,6 +814,19 @@ export const trihexyphenidyl: Drug = {
       explanation: "Elderly patients tolerate central anticholinergics poorly — confusion plus urinary retention mandates de-prescribing; Katzung's 3-4-monthly withdrawal attempt and Tripathi's start-lowest-dose principle point the same way, with antipsychotic dose lowering as the root-cause fix. Adding more anticholinergic deepens the toxidrome, and while an alpha-blocker could ease prostatic retention, it ignores the iatrogenic cause.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-trihexyphenidyl-01",
+      question: "Trihexyphenidyl is used to treat antipsychotic-induced parkinsonism. Which adverse effect is also a recognised reason it is sometimes misused?",
+      options: [
+        "It causes euphoria and hallucinations at higher doses, giving it abuse potential",
+        "It causes severe hypertension",
+        "It causes hypoglycaemia",
+        "It causes agranulocytosis"
+      ],
+      correctIndex: 0,
+      explanation: "Trihexyphenidyl's strong central anticholinergic action can produce euphoria, hallucinations and confusion at higher doses, which is why it is sometimes misused - particularly in patients with other substance use. Its ordinary adverse effects are the anticholinergic cluster: dry mouth, blurred vision, constipation, urinary retention and cognitive impairment, all worse in the elderly.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

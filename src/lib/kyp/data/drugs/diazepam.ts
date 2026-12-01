@@ -1040,6 +1040,32 @@ export const diazepam: Drug = {
       explanation: "The KYP safety anchor is two-fold: first-trimester use is associated with cleft lip/palate (Tripathi notes the original diazepam teratogenicity report was disputed, but caution remains the standard teaching), and administration around labour produces neonatal flaccidity and respiratory depression — Katzung adds that all sedative-hypnotics cross the placenta and can depress neonatal vital functions. Barbiturates are certainly not pregnancy-safe substitutes, and escalating the dose near term is the opposite of sound care.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-diazepam-01",
+      question: "Why does diazepam produce a longer-lasting effect than its plasma half-life alone would suggest?",
+      options: [
+        "It is stored in fat and released slowly only",
+        "It irreversibly inhibits GABA transaminase",
+        "It has 100% oral bioavailability",
+        "It is metabolised to active compounds including desmethyldiazepam (nordiazepam), which has a very long half-life"
+      ],
+      correctIndex: 3,
+      explanation: "Diazepam is N-demethylated to desmethyldiazepam, an active metabolite with a half-life of several days, and further to oxazepam - so the clinical effect outlasts the parent drug. This accumulation explains next-day sedation and the gradual self-tapering that makes diazepam useful in alcohol withdrawal.",
+      afterSectionId: "timeline",
+    },
+    {
+      id: "ds-diazepam-02",
+      question: "Benzodiazepines such as diazepam produce their effects by which molecular action?",
+      options: [
+        "Direct agonism at GABA-A receptors, opening the chloride channel without GABA",
+        "Inhibition of GABA transaminase",
+        "Positive allosteric modulation - they increase the frequency of GABA-A chloride channel opening and enhance GABA's effect",
+        "Blockade of the GABA-A receptor chloride channel"
+      ],
+      correctIndex: 2,
+      explanation: "Benzodiazepines bind a distinct allosteric site at the alpha-gamma interface of the GABA-A receptor and increase the frequency of chloride channel opening only when GABA is present - hence 'positive allosteric modulators'. This requirement for endogenous GABA gives them a ceiling effect on respiratory depression compared with barbiturates, which act directly and can open the channel without GABA.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

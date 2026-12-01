@@ -913,6 +913,19 @@ export const trifluoperazine: Drug = {
       explanation: "Thioridazine tops the anticholinergic list with marked central anticholinergic action (its EPS incidence is correspondingly the lowest), making it the worst choice in urinary retention, glaucoma, constipation or dementia-related delirium. Trifluoperazine and haloperidol sit at the weak-anticholinergic end, and pimozide has little alpha or cholinergic blockade at all.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-trifluoperazine-01",
+      question: "Trifluoperazine is a high-potency piperazine phenothiazine. Which profile fits it best?",
+      options: [
+        "Potent antipsychotic with prominent extrapyramidal effects and comparatively little sedation",
+        "Heavily sedating with marked weight gain",
+        "Low extrapyramidal risk but strong anticholinergic effects",
+        "Selective D2 partial agonist"
+      ],
+      correctIndex: 0,
+      explanation: "As a high-potency piperazine phenothiazine, trifluoperazine is effective at low milligram doses and produces frequent extrapyramidal effects, while sedation, anticholinergic burden and weight gain are relatively modest. The piperazine side-chain is the structural feature associated with high D2 potency and heavy EPS.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

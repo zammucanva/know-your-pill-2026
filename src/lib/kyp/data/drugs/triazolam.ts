@@ -916,6 +916,19 @@ export const triazolam: Drug = {
       explanation: "This is the classic macrolide-hypnotic interaction: clarithromycin's potent CYP3A4 inhibition turns a standard triazolam dose into profound, prolonged sedation — a recognised cause of emergency presentations. Induction is the opposite direction, renal competition is irrelevant, and gastric-acid mechanics do not apply to this pair.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-triazolam-01",
+      question: "Triazolam is an ultra-short-acting hypnotic benzodiazepine. What is its principal clinical drawback?",
+      options: [
+        "Severe next-day hangover from accumulation",
+        "Daytime sedation lasting 48 hours",
+        "Rapid offset causing rebound insomnia, early-morning awakening and anxiety",
+        "Slow onset making it useless for sleep initiation"
+      ],
+      correctIndex: 2,
+      explanation: "Triazolam's very short half-life means it wears off in the middle of the night or early morning, producing rebound insomnia, early awakening and daytime anxiety - so it is unsuitable for sleep maintenance. It was also withdrawn in several countries because of severe psychiatric adverse reactions and interaction concerns.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

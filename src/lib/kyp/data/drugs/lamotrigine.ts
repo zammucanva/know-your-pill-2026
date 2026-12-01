@@ -982,6 +982,32 @@ export const lamotrigine: Drug = {
       explanation: "Tripathi's preparation list gives lamotrigine as LAMETEC, LAMITOR and LAMIDUS 25, 50 and 100 mg tablets, dosed 50 mg/day initially and increased up to 300 mg/day. The SR 400 mg tablet and weekly dosing are fabrications, and lormetazepam is a benzodiazepine unrelated to the LAMITOR brand.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-lamotrigine-01",
+      question: "Lamotrigine occupies a distinctive place among mood stabilisers. Which effect is it best known for?",
+      options: [
+        "Rapid control of acute mania",
+        "Treatment of opioid withdrawal",
+        "Acute sedation of the agitated patient",
+        "Prophylaxis of bipolar depression, with relatively weak action against acute mania"
+      ],
+      correctIndex: 3,
+      explanation: "Lamotrigine is effective at preventing and treating the depressive pole of bipolar disorder but is comparatively weak against acute mania - the mirror image of lithium and valproate, which act mainly on mania. This asymmetry is a classic NEET-PG discriminator when choosing a mood stabiliser for a patient with predominantly depressive relapses.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-lamotrigine-02",
+      question: "Why must lamotrigine be started at a low dose and titrated very slowly over several weeks?",
+      options: [
+        "To avoid rebound seizures",
+        "Because it causes agranulocytosis in the first month",
+        "Because it is hepatotoxic at any dose",
+        "To reduce the risk of serious rash, including Stevens-Johnson syndrome and toxic epidermal necrolysis"
+      ],
+      correctIndex: 3,
+      explanation: "Slow titration is required because the risk of serious rash - Stevens-Johnson syndrome and toxic epidermal necrolysis - falls substantially when lamotrigine is started low and escalated gradually over several weeks. Any rash during titration needs immediate assessment and usually withdrawal of the drug, and escalation must be even slower when valproate is co-prescribed.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

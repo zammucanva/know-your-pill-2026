@@ -900,6 +900,19 @@ export const pemoline: Drug = {
       explanation: "Pemoline was effective enough for ADHD use over decades, and its sympathomimetic/abuse profile was milder than the amphetamine class — but hepatotoxicity with acute liver failure risk retired it; the liver, not the heart or brain, ended its run. Option B inverts its actual mild-sympathomimetic profile, option D denies its demonstrated benefit, and option A invents a fetal-toxicity ban that history never recorded.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-pemoline-01",
+      question: "Pemoline was used for ADHD but was withdrawn from the market in the mid-2000s. Why?",
+      options: [
+        "It caused agranulocytosis",
+        "It caused severe hypertension",
+        "It caused rebound psychosis",
+        "It caused fatal hepatic failure, requiring frequent liver function monitoring before withdrawal"
+      ],
+      correctIndex: 3,
+      explanation: "Pemoline caused liver failure, including fatalities, which is why it required frequent serum transaminase monitoring and was ultimately withdrawn from the market. It is a cautionary example of an oxazolidinone stimulant whose hepatotoxic risk outweighed its modest clinical benefit.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -957,6 +957,32 @@ export const naltrexone: Drug = {
       explanation: "Katzung ch.23 highlights the link between a polymorphism in an opioid receptor gene and a blunted naltrexone response, explicitly raising genotype-guided pharmacotherapy as a possibility - the exam-friendly pharmacogenomics hook of this class. Naltrexone response is not taught as CYP2D6-dependent, ALDH2 loss-of-function is the protective/aversion-sensitivity genotype, and no exclusive GABAA-acamprosate genotype rule exists.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-naltrexone-01",
+      question: "Naltrexone has two principal approved uses in addiction medicine. What are they?",
+      options: [
+        "Nicotine dependence and cannabis dependence",
+        "Benzodiazepine withdrawal and stimulant dependence",
+        "Acute alcohol withdrawal and delirium tremens",
+        "Alcohol dependence and opioid dependence (after detoxification)"
+      ],
+      correctIndex: 3,
+      explanation: "Naltrexone, a long-acting mu-opioid antagonist, reduces alcohol's rewarding effects and helps maintain abstinence, and it also blocks opioid effects in opioid dependence once detoxification is complete. Because it precipitates withdrawal in opioid-dependent patients, it must never be started while opioids are still present.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-naltrexone-02",
+      question: "Which adverse effect requires monitoring with high-dose oral naltrexone for alcohol dependence?",
+      options: [
+        "Dose-related hepatotoxicity, with elevated transaminases",
+        "Agranulocytosis",
+        "Nephrogenic diabetes insipidus",
+        "Pulmonary fibrosis"
+      ],
+      correctIndex: 0,
+      explanation: "Oral naltrexone at higher doses (around 300 mg daily) is associated with dose-related hepatotoxicity, reflected as elevated serum transaminases, so baseline and periodic liver function tests are advised, particularly in patients with pre-existing liver disease. At the 50 mg dose used for alcohol dependence this risk is much lower.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

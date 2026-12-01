@@ -1858,6 +1858,32 @@ export const venlafaxine: Drug = {
       explanation: "Venlafaxine is the most toxic of the commonly used newer antidepressants in overdose — noradrenergic activity drives tachycardia and hypertension, with QRS/conduction prolongation and seizures; cardiology input is often needed. The SSRIs listed are comparatively benign in overdose, which is precisely why they replaced TCAs as first-line. This toxicity point separates venlafaxine from its class-mates in exam settings.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-venlafaxine-01",
+      question: "A 47-year-old woman with depression is titrated from venlafaxine 75 mg to 225 mg daily. At the higher dose she develops sustained blood pressure elevation of 158/98 mmHg. What best explains this?",
+      options: [
+        "Serotonin excess causing vasoconstriction at all doses",
+        "Venlafaxine is a potent alpha-1 agonist",
+        "Noradrenergic reuptake blockade becomes clinically significant at higher doses",
+        "Venlafaxine inhibits MAO at high doses"
+      ],
+      correctIndex: 2,
+      explanation: "Venlafaxine has dose-dependent pharmacology: at low doses it is predominantly serotonergic, while noradrenergic reuptake blockade emerges at higher doses and produces dose-related hypertension. Blood pressure should be monitored on the higher dose range - a classic NEET-PG discriminator for venlafaxine among the SNRIs.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-venlafaxine-02",
+      question: "Which antidepressant has the highest incidence of a severe discontinuation syndrome, with symptoms often appearing within 24 hours of a missed dose?",
+      options: [
+        "Venlafaxine",
+        "Fluoxetine",
+        "Sertraline",
+        "Escitalopram"
+      ],
+      correctIndex: 0,
+      explanation: "Venlafaxine's very short half-life (about 5 hours for the parent drug) makes it the antidepressant most notorious for an early and severe discontinuation syndrome - dizziness, nausea, electric-shock-like paraesthesias, irritability and anxiety. Fluoxetine, by contrast, is the least likely because of its long half-life.",
+      afterSectionId: "timeline",
+    },
   ],
 
   /* End-of-page active recall questions */

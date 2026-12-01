@@ -1019,6 +1019,19 @@ export const maprotiline: Drug = {
       explanation: "Indian texts grade desipramine (with the SSRIs and SNRIs) as safer for seizure threshold, while maprotiline, clomipramine and bupropion form the classic avoid-set — an epilepsy history amplifies every one of those risks. Each distractor simply inverts the safe and risky columns. Pairing 'who is safe' with 'who is not' in one answer is the standard two-sided way this table is examined.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-maprotiline-01",
+      question: "Maprotiline, a tetracyclic, is a selective noradrenaline reuptake inhibitor. Which adverse effect is characteristically associated with it at higher doses?",
+      options: [
+        "Seizures",
+        "Priapism",
+        "Agranulocytosis",
+        "Pulmonary hypertension"
+      ],
+      correctIndex: 0,
+      explanation: "Maprotiline lowers the seizure threshold, and generalised seizures are a well-recognised dose-dependent risk - a fact repeatedly examined for this drug. Its structure is tetracyclic rather than tricyclic, but the clinically important teaching point is the seizure risk.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

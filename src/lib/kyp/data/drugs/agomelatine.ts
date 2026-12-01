@@ -781,6 +781,19 @@ export const agomelatine: Drug = {
       explanation: "Agomelatine is cleared mainly by CYP1A2 (with minor 2C9/2C19 contribution), and potent 1A2 inhibitors such as fluvoxamine multiply its exposure many-fold — the combination is contraindicated on the European label, not least because higher levels raise the hepatotoxicity stakes of a drug already on LFT probation. Sedation is not the feared outcome, \"more drug means more benefit\" inverts the danger, and 5-HT2C antagonism is not a serotonin-syndrome mechanism.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-agomelatine-01",
+      question: "Agomelatine is mechanistically unusual for an antidepressant. Which combination defines it?",
+      options: [
+        "A selective SERT inhibitor only",
+        "A melatonin MT1/MT2 receptor agonist that also antagonises 5-HT2C receptors",
+        "A D2 partial agonist",
+        "An irreversible MAO-A inhibitor"
+      ],
+      correctIndex: 1,
+      explanation: "Agomelatine combines agonism at melatonin MT1 and MT2 receptors - which resynchronises circadian rhythm and improves sleep timing - with 5-HT2C antagonism, which disinhibits noradrenaline and dopamine release in the frontal cortex. Its main safety issue is hepatotoxicity, requiring baseline and periodic liver function tests.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

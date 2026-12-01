@@ -997,6 +997,19 @@ export const amisulpride: Drug = {
       explanation: "Tripathi and Katzung agree: amisulpride and sulpiride (with risperidone) drive marked hyperprolactinaemia, while aripiprazole-type partial agonists cause no or minimal rise and can normalise elevated prolactin — the exam-favourite contrast. Uniform prolactin behaviour across the class is false.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-amisulpride-01",
+      question: "Amisulpride's dose-dependent pharmacology produces a distinctive clinical strategy. Which statement is correct?",
+      options: [
+        "Low doses treat positive symptoms and high doses treat negative symptoms",
+        "Low doses improve negative symptoms and depression, while higher doses control positive symptoms",
+        "It has no dose-dependent effects",
+        "It is used only as an antiemetic"
+      ],
+      correctIndex: 1,
+      explanation: "Amisulpride is a selective D2/D3 antagonist whose effects vary with dose: at low doses (about 50-100 mg) it preferentially blocks presynaptic autoreceptors, improving negative symptoms and depression, while at higher doses (400-800 mg) it blocks postsynaptic receptors to control positive symptoms. It markedly raises prolactin.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

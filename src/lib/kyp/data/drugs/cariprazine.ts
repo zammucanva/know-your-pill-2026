@@ -1020,6 +1020,19 @@ export const cariprazine: Drug = {
       explanation: "Inner restlessness with pacing soon after starting cariprazine is akathisia — its commonest adverse effect — managed by dose reduction and symptomatic measures, not dose escalation. Mistaking it for relapse worsens the syndrome, clozapine is a last-resort refractory drug, and a benzodiazepine alone neither treats akathisia nor secures antipsychotic cover.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-cariprazine-01",
+      question: "Cariprazine is distinguished from other D2 partial agonists by which selectivity?",
+      options: [
+        "Preferential D3 receptor partial agonism with higher affinity for D3 than D2",
+        "Selective 5-HT2A inverse agonism with no dopamine action",
+        "Preferential D1 agonism",
+        "Selective MAO-B inhibition"
+      ],
+      correctIndex: 0,
+      explanation: "Cariprazine has higher affinity for D3 than D2 receptors and acts as a partial agonist at both, a profile thought to benefit negative symptoms and cognition in schizophrenia. It has a very long half-life with an active metabolite, so steady state takes weeks and dose changes need patience.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -836,6 +836,19 @@ export const clonidine: Drug = {
       explanation: "Katzung states clonidine reduces motor or vocal tics in about 50% of children with Tourette syndrome, and also documents hot-flush relief, diminished craving for narcotics and cigarettes, and benefit in diabetic diarrhoea. Acute dystonia belongs to parenteral antimuscarinics, tardive dyskinesia to valbenazine and deutetrabenazine, and benzodiazepine reversal is flumazenil's job.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-clonidine-01",
+      question: "Clonidine is an alpha-2 adrenergic agonist used in psychiatry for which set of indications?",
+      options: [
+        "Psychotic delusions",
+        "Tics and ADHD symptoms, and adjunctive treatment of agitation and substance withdrawal",
+        "Bipolar mania as monotherapy",
+        "Obsessive-compulsive disorder"
+      ],
+      correctIndex: 1,
+      explanation: "Clonidine acts on presynaptic alpha-2 autoreceptors to reduce central noradrenergic outflow, which helps tics, ADHD-related hyperactivity and opiate or nicotine withdrawal, and lowers blood pressure. Abrupt discontinuation can cause rebound hypertension and tachycardia, so it must be tapered.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

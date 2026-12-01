@@ -1794,6 +1794,19 @@ export const escitalopram: Drug = {
       explanation: "In the two-point binding model, R-citalopram allosterically counteracts escitalopram's stabilising effect on SERT — stripping it away produces a cleaner, more selective inhibitor. This is the mechanistic justification behind escitalopram's identity as the most selective SSRI and pairs with its 'lowest CYP interactions' tag.",
       afterSectionId: "brain-regions",
     },
+    {
+      id: "ds-escitalopram-01",
+      question: "Escitalopram shows greater antidepressant potency than citalopram despite both being SERT blockers. What accounts for this difference?",
+      options: [
+        "Escitalopram additionally blocks NET at therapeutic doses",
+        "Escitalopram has active metabolites that citalopram lacks",
+        "Escitalopram has much higher plasma protein binding",
+        "Escitalopram is the pure S-enantiomer; the R-enantiomer in citalopram antagonises the allosteric SERT site and opposes the S-enantiomer"
+      ],
+      correctIndex: 3,
+      explanation: "Citalopram is a racemate. The S-enantiomer (escitalopram) carries the SERT-blocking activity, while the R-enantiomer binds the allosteric site and partially antagonises the S-enantiomer's effect. Removing it from the racemate increases potency, allowing effective treatment at roughly half the milligram dose.",
+      afterSectionId: "mechanism",
+    },
   ],
 
   /* End-of-page active recall questions */

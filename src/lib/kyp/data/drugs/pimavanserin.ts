@@ -957,6 +957,19 @@ export const pimavanserin: Drug = {
       explanation: "Pimavanserin holds the specific approval; risperidone carries the highest EPS/prolactin burden of the atypicals, quetiapine is a common off-label low-potency choice rather than an approved therapy, and amantadine treats dyskinesia and fatigue, not psychosis. This 'only-approved-for' framing is the signature NEET-PG/USMLE pearl.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-pimavanserin-01",
+      question: "Pimavanserin is approved for psychosis in Parkinson disease. Why is it preferred to a conventional antipsychotic in that setting?",
+      options: [
+        "It is a potent D2 antagonist with minimal 5-HT2A action",
+        "It is a selective 5-HT2A inverse agonist with essentially no D2 blockade, so it does not worsen motor symptoms",
+        "It is an MAO-B inhibitor that improves parkinsonism",
+        "It has no antipsychotic efficacy but treats tremor"
+      ],
+      correctIndex: 1,
+      explanation: "Parkinson disease psychosis is treated with the fewest D2-blocking drugs possible, because D2 blockade worsens motor symptoms. Pimavanserin works purely as a 5-HT2A inverse agonist without meaningful dopamine blockade, so it controls psychosis while sparing the motor system - an elegant receptor-selectivity teaching point.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

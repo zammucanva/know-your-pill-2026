@@ -1096,6 +1096,32 @@ export const haloperidol: Drug = {
       explanation: "Dopamine acting on tuberoinfundibular D2 receptors tonically inhibits prolactin release; haloperidol removes that brake, so prolactin rises, producing the amenorrhoea-galactorrhoea syndrome and infertility in women (loss of libido, impotence in men) - Katzung suggests switching to a prolactin-neutral atypical such as aripiprazole if dose reduction fails. Options A and C are fabricated mechanisms, and option D would reduce lactation, not cause it.",
       afterSectionId: "neurotransmitters",
     },
+    {
+      id: "ds-haloperidol-01",
+      question: "Haloperidol is a high-potency butyrophenone. Which adverse-effect profile is most characteristic?",
+      options: [
+        "Marked anticholinergic effects with little extrapyramidal risk",
+        "High risk of agranulocytosis",
+        "Prominent metabolic syndrome and weight gain",
+        "Prominent extrapyramidal effects (parkinsonism, akathisia, dystonia) with comparatively little sedation or anticholinergia"
+      ],
+      correctIndex: 3,
+      explanation: "High-potency typical antipsychotics such as haloperidol and fluphenazine produce frequent extrapyramidal syndromes but are relatively free of anticholinergic and sedative effects. Low-potency agents such as chlorpromazine are the mirror image - heavy sedation and anticholinergia with fewer EPS.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-haloperidol-02",
+      question: "A 30-year-old man given haloperidol 10 mg IM for acute agitation develops a temperature of 40.2 C, 'lead-pipe' rigidity, fluctuating blood pressure, altered consciousness and a creatine kinase of 8000 U/L. What is the diagnosis and the specific treatment?",
+      options: [
+        "Serotonin syndrome; cyproheptadine",
+        "Acute dystonia; intravenous benztropine alone",
+        "Malignant hyperthermia; succinylcholine",
+        "Neuroleptic malignant syndrome; stop the drug, cool aggressively, and give dantrolene or bromocriptine"
+      ],
+      correctIndex: 3,
+      explanation: "Hyperthermia, lead-pipe rigidity, autonomic instability, altered consciousness and a grossly raised CK after a dopamine antagonist define neuroleptic malignant syndrome. Management is immediate withdrawal of the antipsychotic, aggressive cooling and supportive care, with dantrolene or bromocriptine as specific agents; anticholinergics do not treat it.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

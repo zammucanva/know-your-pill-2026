@@ -925,6 +925,19 @@ export const temazepam: Drug = {
       explanation: "Nitrazepam's long half-life suits young adults poorly in the elderly — accumulation and falls follow — while temazepam's intermediate span plus glucuronidation-only metabolism reduces carryover. Potency per milligram is irrelevant to the accumulation story, withdrawal risk still exists and demands a taper, and the two are distinct molecules.",
       afterSectionId: "neural-pathways",
     },
+    {
+      id: "ds-temazepam-01",
+      question: "Temazepam's pharmacokinetic profile makes it a benzodiazepine considered suitable for insomnia in older adults. Which statement fits?",
+      options: [
+        "It has an intermediate half-life, no active metabolites and is eliminated by glucuronidation",
+        "It is ultra-short acting with strong rebound insomnia",
+        "It has the longest half-life in the class",
+        "It is a benzodiazepine antagonist with no sedative effect"
+      ],
+      correctIndex: 0,
+      explanation: "Temazepam has an intermediate half-life and is cleared by glucuronidation without producing active metabolites, so it does not accumulate as much as flurazepam or diazepam, and it remains usable in hepatic impairment. Even so, all benzodiazepines carry fall and delirium risk in the elderly, so non-drug measures come first.",
+      afterSectionId: "timeline",
+    },
   ],
   activeRecallQuestions: [
     {

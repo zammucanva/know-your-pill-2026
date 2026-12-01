@@ -946,6 +946,32 @@ export const selegiline: Drug = {
       explanation: "Option B strings together selegiline's three real signatures: low-dose MAO-B selectivity, stimulant amphetamine (L-isomer) metabolites, and the 6 mg/24 h patch's retained selectivity. The reversible MAO-A description is moclobemide's, sedation-and-weight-gain belongs to phenelzine, and the pethidine combination is explicitly contraindicated with selegiline.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-selegiline-01",
+      question: "At low oral doses (10 mg/day) selegiline is used in Parkinson disease because it acts as which type of inhibitor?",
+      options: [
+        "Irreversible non-selective MAO-A inhibitor",
+        "Reversible MAO-A inhibitor",
+        "Selective irreversible MAO-B inhibitor",
+        "COMT inhibitor"
+      ],
+      correctIndex: 2,
+      explanation: "At 10 mg/day selegiline selectively and irreversibly inhibits MAO-B, which predominates in the striatum and degrades dopamine, thereby reducing dopamine breakdown in Parkinson disease. Selectivity is lost at higher doses, where MAO-A is also inhibited and the tyramine/cheese reaction becomes a real hazard.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-selegiline-02",
+      question: "The transdermal selegiline patch is used for depression and is notable for which property?",
+      options: [
+        "It delivers MAO-B selectivity at all doses and abolishes all food restrictions",
+        "It bypasses hepatic first-pass metabolism and gut MAO-A, greatly reducing the tyramine pressor response",
+        "It is a prodrug requiring gut bacteria for activation",
+        "It lacks any monoamine oxidase inhibition"
+      ],
+      correctIndex: 1,
+      explanation: "Transdermal delivery avoids the gut and first-pass liver, so tyramine absorbed from food is still degraded by gut MAO-A - this is why the patch does not carry the classic severe cheese reaction at the 6 mg/24 h dose. It does, however, inhibit both MAO-A and MAO-B at antidepressant doses.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

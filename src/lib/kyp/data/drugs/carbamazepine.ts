@@ -1036,6 +1036,32 @@ export const carbamazepine: Drug = {
       explanation: "Tripathi lists carbamazepine as TEGRETOL, MAZETOL (and CARBATOL) 100, 200 and 400 mg tablets with 200-400 mg TDS dosing, and notes SR/CR formulations are preferred to avoid high peaks and low troughs. LAMITOR is lamotrigine, and the 150/300/600 mg oxcarbazepine brands are OXETOL, OXCARB and OXEP.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-carbamazepine-01",
+      question: "Carbamazepine is the first-line drug for which of the following conditions?",
+      options: [
+        "Absence seizures",
+        "Trigeminal neuralgia",
+        "Bipolar depression",
+        "Juvenile myoclonic epilepsy"
+      ],
+      correctIndex: 1,
+      explanation: "Carbamazepine is the established first-line treatment for trigeminal neuralgia, as well as being used in partial seizures and bipolar disorder. It is ineffective and even harmful in absence seizures (which it can worsen) and in juvenile myoclonic epilepsy, where valproate or levetiracetam is preferred.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-carbamazepine-02",
+      question: "Carbamazepine's plasma levels fall during the first weeks of treatment despite an unchanged dose. What explains this?",
+      options: [
+        "It causes aplastic anaemia reducing blood levels",
+        "Its half-life lengthens over time",
+        "Autoinduction - the drug induces its own CYP3A4 metabolism",
+        "It is excreted by the lungs"
+      ],
+      correctIndex: 2,
+      explanation: "Carbamazepine is a potent CYP3A4 inducer that induces its own metabolism, so levels fall over the first two to four weeks and the dose often needs increasing - the phenomenon of autoinduction. The same enzyme induction accelerates the metabolism of oral contraceptives, warfarin and many other drugs, causing therapeutic failure.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

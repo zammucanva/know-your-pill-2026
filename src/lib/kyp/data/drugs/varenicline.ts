@@ -919,6 +919,32 @@ export const varenicline: Drug = {
       explanation: "Varenicline at alpha4beta2 nicotinic receptors and aripiprazole at D2 receptors apply the same stabiliser logic - partial agonism supplies enough signal to prevent deficits yet caps the full agonist's overshoot; this cross-class parallel is a favourite INI-CET connection. Calling either drug a competitive antagonist destroys the concept, receptor self-induction is not part of either story, and neither is exclusively an autoreceptor agent.",
       afterSectionId: "mechanism",
     },
+    {
+      id: "ds-varenicline-01",
+      question: "Varenicline is the most effective single agent for smoking cessation. What is its mechanism?",
+      options: [
+        "It is a nicotinic antagonist with no agonist activity",
+        "It is a partial agonist at the alpha-4-beta-2 nicotinic acetylcholine receptor - providing some dopamine release to reduce craving while blocking nicotine's reinforcing effect",
+        "It is a monoamine oxidase inhibitor",
+        "It is a GABA-B agonist"
+      ],
+      correctIndex: 1,
+      explanation: "Varenicline partially activates the alpha-4-beta-2 nicotinic receptor, giving enough dopamine release to ease craving and withdrawal, while occupying the receptor so that inhaled nicotine cannot produce its usual reward. That dual action - partial agonism plus functional antagonism - underlies its superior quit rates.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-varenicline-02",
+      question: "Which statement best summarises the current safety position on varenicline's psychiatric effects?",
+      options: [
+        "The most common adverse effect is nausea; the earlier boxed warning for neuropsychiatric events was removed in 2016 after large trials showed no increased risk",
+        "It is absolutely contraindicated in anyone with a psychiatric history",
+        "It causes agranulocytosis requiring weekly blood counts",
+        "It has no adverse effects at all"
+      ],
+      correctIndex: 0,
+      explanation: "Nausea, insomnia and abnormal dreams are the common adverse effects. In 2016 the FDA removed the boxed warning for serious neuropsychiatric events after large randomised trials (EAGLES) showed no significant excess compared with placebo or nicotine patch, although patients are still monitored; it remains the most effective monotherapy for cessation.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

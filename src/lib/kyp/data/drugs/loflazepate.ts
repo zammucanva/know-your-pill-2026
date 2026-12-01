@@ -924,6 +924,19 @@ export const loflazepate: Drug = {
       explanation: "Loflazepate's Indian niche is long-acting anxiolysis — the prodrug-to-desmethyldiazepam design fits once-daily anxiety cover — always with the class-wide dependence and taper warnings. It has no IV emergency, antipsychotic or weight-loss role.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-loflazepate-01",
+      question: "Loflazepate is a benzodiazepine available in some markets such as India and France. Which description is most accurate?",
+      options: [
+        "An ultra-short-acting hypnotic for sleep onset",
+        "A benzodiazepine antagonist",
+        "A long-acting benzodiazepine with a long half-life, producing active metabolites",
+        "A partial inverse agonist used for memory enhancement"
+      ],
+      correctIndex: 2,
+      explanation: "Loflazepate (ethyl loflazepate) is a long-acting benzodiazepine whose half-life is measured in days and which produces long-lived active metabolites. That makes it suitable for maintaining anxiolysis but prone to accumulation, particularly in the elderly.",
+      afterSectionId: "timeline",
+    },
   ],
   activeRecallQuestions: [
     {

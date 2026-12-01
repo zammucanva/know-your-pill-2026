@@ -854,6 +854,19 @@ export const propranolol: Drug = {
       explanation: "Tripathi lists propranolol in India as INDERAL and CIPLAR 10, 40 and 80 mg tablets, and lithium-induced postural tremor is a recognised propranolol use (Katzung groups lithium among the drugs causing postural tremor treated this way). PACITANE is trihexyphenidyl for drug-induced parkinsonism, primidone belongs to essential tremor rather than lithium tremor, and cardioselective metoprolol is not the classic choice here.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-propranolol-01",
+      question: "A medical student develops tremor, palpitations and sweating only when speaking at a podium, and needs help for an upcoming viva. Which drug is most appropriate?",
+      options: [
+        "Benzodiazepine taken daily for a month",
+        "Propranolol as a low dose shortly before the event, for situational (performance) anxiety",
+        "Buspirone taken on the day of the viva",
+        "Low-dose haloperidol"
+      ],
+      correctIndex: 1,
+      explanation: "Low-dose propranolol given 30-60 minutes before a discrete performance is the classic treatment for situational performance anxiety, controlling tremor, tachycardia and sweating without sedation. It is not indicated for generalised anxiety disorder and is contraindicated in asthma and heart block, while buspirone would be useless taken on the day because of its delayed onset.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

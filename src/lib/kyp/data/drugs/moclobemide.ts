@@ -923,6 +923,32 @@ export const moclobemide: Drug = {
       explanation: "Tripathi positions moclobemide as a well-tolerated alternative to TCAs in mild-moderate depression and social phobia, notable for absent dietary restrictions, lack of sedative/cardiovascular load and a 24-48-hour washout — ideal for this lifestyle. Phenelzine is precisely the heavily restricted option, tranylcypromine carries the class's tyramine risks plus insomnia, and fluoxetine has major serotonergic liabilities including the longest MAOI washout.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-moclobemide-01",
+      question: "Moclobemide is described as a RIMA. What does this mean and what is the clinical consequence?",
+      options: [
+        "Reversible inhibitor of MAO-A; because the inhibition is reversible, tyramine can displace it, so severe cheese reactions are much less likely",
+        "Reversible inhibitor of MAO-B; it is used only in Parkinson disease",
+        "Rapid-onset MAO inhibitor; it acts within hours but is irreversible",
+        "Selective MAO-A inhibitor that permanently inactivates the enzyme"
+      ],
+      correctIndex: 0,
+      explanation: "Moclobemide binds MAO-A reversibly and competitively, so a large tyramine load can outcompete the drug - explaining the much lower incidence of hypertensive crisis than with irreversible MAOIs. It is still prudent to avoid huge tyramine loads, and it remains contraindicated with SSRIs because of serotonin toxicity risk.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-moclobemide-02",
+      question: "Despite being a RIMA, moclobemide must never be combined with an SSRI. Why?",
+      options: [
+        "It induces CYP3A4 and makes the SSRI ineffective",
+        "MAO-A inhibition plus SERT inhibition together cause dangerous serotonin accumulation (serotonin syndrome)",
+        "It causes hypertensive crisis by blocking noradrenaline reuptake",
+        "It causes agranulocytosis when combined with SSRIs"
+      ],
+      correctIndex: 1,
+      explanation: "MAO-A is the main enzyme degrading serotonin, so combining its inhibition with serotonin reuptake blockade can produce a rapid, potentially fatal rise in synaptic serotonin - the same mechanism that makes all MAOI-SSRI combinations contraindicated. Reversibility reduces the tyramine risk but does not remove the serotonin toxicity risk.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -1,0 +1,599 @@
+{
+ "questions": [
+  {
+   "id": "ds-amitriptyline-01",
+   "drugSlug": "amitriptyline",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 52-year-old woman with painful diabetic neuropathy is started on a low dose of a tricyclic at bedtime. Which TCA is most commonly chosen for neuropathic pain and migraine prophylaxis in Indian practice?",
+   "options": [
+    "Desipramine",
+    "Protriptyline",
+    "Amitriptyline",
+    "Lofepramine"
+   ],
+   "correctIndex": 2,
+   "explanation": "Amitriptyline is the TCA most used for neuropathic pain, fibromyalgia and migraine prophylaxis, usually at 10-50 mg at night - well below antidepressant doses. Its sedative and anticholinergic effects are exploited for night-time dosing, whereas the activating protriptyline would worsen sleep."
+  },
+  {
+   "id": "ds-amitriptyline-02",
+   "drugSlug": "amitriptyline",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 24-year-old presents 3 hours after ingesting 30 amitriptyline tablets. ECG shows sinus tachycardia and a QRS duration of 130 ms. Besides supportive care, what is the specific antidote-style treatment?",
+   "options": [
+    "Intravenous flumazenil",
+    "Intravenous sodium bicarbonate",
+    "Intravenous lipid emulsion",
+    "Oral activated charcoal alone"
+   ],
+   "correctIndex": 1,
+   "explanation": "TCA overdose kills through quinidine-like sodium channel blockade, producing QRS widening, ventricular arrhythmias and hypotension; intravenous sodium bicarbonate is the specific treatment that narrows the QRS and stabilises the myocardium. Flumazenil is irrelevant (and dangerous in mixed overdose) and activated charcoal only helps very early after ingestion."
+  },
+  {
+   "id": "ds-imipramine-01",
+   "drugSlug": "imipramine",
+   "domain": "Clinical Uses",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "top",
+   "question": "Imipramine is the prototype TCA and is also specifically indicated in children for which condition?",
+   "options": [
+    "Nocturnal enuresis",
+    "Attention deficit hyperactivity disorder",
+    "Obsessive-compulsive disorder",
+    "Separation anxiety disorder"
+   ],
+   "correctIndex": 0,
+   "explanation": "Imipramine carries an approved indication for nocturnal enuresis in children aged 6 years and older, alongside its use in depression. Its mechanism here relates to reduced bladder contractility and altered sleep arousal rather than to mood effects."
+  },
+  {
+   "id": "ds-imipramine-02",
+   "drugSlug": "imipramine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Foundation",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Which combination of receptor actions best describes amitriptyline and imipramine at therapeutic concentrations?",
+   "options": [
+    "Selective SERT inhibition only",
+    "MAO-A inhibition plus D2 blockade",
+    "Pure NET inhibition with no anticholinergic effect",
+    "SERT and NET blockade plus muscarinic, H1 and alpha-1 blockade"
+   ],
+   "correctIndex": 3,
+   "explanation": "The tertiary amine TCAs block both serotonin and noradrenaline reuptake and, crucially, also block muscarinic, histamine H1 and alpha-1 adrenergic receptors. Those off-target actions produce the dry mouth, constipation, sedation, orthostatic hypotension and confusion that make TCAs poorly tolerated in older patients."
+  },
+  {
+   "id": "ds-clomipramine-01",
+   "drugSlug": "clomipramine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which TCA is the most serotonergic member of the class and has the strongest evidence base in obsessive-compulsive disorder?",
+   "options": [
+    "Desipramine",
+    "Nortriptyline",
+    "Clomipramine",
+    "Amoxapine"
+   ],
+   "correctIndex": 2,
+   "explanation": "Clomipramine is the most potent SERT blocker among the TCAs and is the one with a long-standing OCD indication, tested against placebo in the classic clomipramine collaborative studies. SSRIs have since become first-line because of their better tolerability, but clomipramine remains a recognised second-line agent."
+  },
+  {
+   "id": "ds-clomipramine-02",
+   "drugSlug": "clomipramine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "At doses above roughly 250 mg per day, clomipramine carries a notably increased risk of which serious adverse effect?",
+   "options": [
+    "Agranulocytosis",
+    "Generalised seizures",
+    "Priapism",
+    "Pulmonary fibrosis"
+   ],
+   "correctIndex": 1,
+   "explanation": "Clomipramine lowers the seizure threshold, and the risk of generalised seizures rises steeply above about 250 mg/day, so the dose is capped. Priapism is the signature risk of trazodone, not clomipramine, and agranulocytosis belongs to mianserin and clozapine."
+  },
+  {
+   "id": "ds-doxepin-01",
+   "drugSlug": "doxepin",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "top",
+   "question": "At a dose of 3-6 mg at bedtime, doxepin has a specific FDA-approved indication. What is it?",
+   "options": [
+    "Fibromyalgia",
+    "Panic disorder",
+    "Insomnia, particularly sleep maintenance",
+    "Neuropathic pain"
+   ],
+   "correctIndex": 2,
+   "explanation": "Very low dose doxepin (3 mg and 6 mg) is FDA-approved for insomnia characterised by difficulty staying asleep - at these doses antihistamine H1 blockade dominates without meaningful reuptake inhibition. The same structure at antidepressant doses (75-300 mg) causes substantial anticholinergic and cardiac effects."
+  },
+  {
+   "id": "ds-doxepin-02",
+   "drugSlug": "doxepin",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Among the TCAs, doxepin is distinguished by which receptor property?",
+   "options": [
+    "Strong dopamine D2 antagonism",
+    "Selective noradrenaline reuptake inhibition with no sedation",
+    "Irreversible monoamine oxidase inhibition",
+    "The highest histamine H1 receptor affinity, explaining its marked sedation and weight gain"
+   ],
+   "correctIndex": 3,
+   "explanation": "Doxepin has the highest H1 affinity among the TCAs, which is exactly why it produces prominent sedation and weight gain - and why it could be repurposed at micro-doses for insomnia. That strong H1 binding is a pharmacodynamic hallmark worth remembering for exam questions on sedating antidepressants."
+  },
+  {
+   "id": "ds-amoxapine-01",
+   "drugSlug": "amoxapine",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Amoxapine is unique among antidepressants for producing extrapyramidal effects and neuroleptic malignant syndrome. What explains this?",
+   "options": [
+    "It irreversibly inhibits MAO",
+    "Its active metabolite blocks dopamine D2 receptors",
+    "It is a potent muscarinic agonist",
+    "It causes dose-dependent QTc prolongation"
+   ],
+   "correctIndex": 1,
+   "explanation": "Amoxapine is demethylated to 7-hydroxy-amoxapine, which is a dopamine D2 receptor antagonist - essentially giving it neuroleptic properties. That is why it can cause parkinsonism, akathisia, hyperprolactinaemia and NMS, an adverse-effect profile no other TCA shares."
+  },
+  {
+   "id": "ds-desipramine-01",
+   "drugSlug": "desipramine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Which secondary amine TCA is the least anticholinergic and the most noradrenergic, making it the preferred TCA in a patient who cannot tolerate sedation and dry mouth?",
+   "options": [
+    "Amitriptyline",
+    "Desipramine",
+    "Clomipramine",
+    "Trimipramine"
+   ],
+   "correctIndex": 1,
+   "explanation": "Desipramine is the active metabolite of imipramine and the most noradrenergic, least anticholinergic TCA, so it is comparatively activating and better tolerated cognitively. Amitriptyline, clomipramine and trimipramine are all tertiary amines with heavy anticholinergic and sedative burdens."
+  },
+  {
+   "id": "ds-dothiepin-01",
+   "drugSlug": "dothiepin",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Dothiepin (dosulepin) is used less than other TCAs largely because of which concern?",
+   "options": [
+    "High risk of agranulocytosis",
+    "Irreversible MAO inhibition",
+    "Marked cardiotoxicity in overdose, with a narrow safety margin",
+    "Strong dopamine antagonism"
+   ],
+   "correctIndex": 2,
+   "explanation": "Dothiepin is as sedative as amitriptyline but has an especially narrow margin in overdose, being strongly associated with fatal arrhythmias, which led UK regulators to restrict its use. It is a good example of why TCA choice considers overdose lethality, not just efficacy."
+  },
+  {
+   "id": "ds-maprotiline-01",
+   "drugSlug": "maprotiline",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Maprotiline, a tetracyclic, is a selective noradrenaline reuptake inhibitor. Which adverse effect is characteristically associated with it at higher doses?",
+   "options": [
+    "Seizures",
+    "Priapism",
+    "Agranulocytosis",
+    "Pulmonary hypertension"
+   ],
+   "correctIndex": 0,
+   "explanation": "Maprotiline lowers the seizure threshold, and generalised seizures are a well-recognised dose-dependent risk - a fact repeatedly examined for this drug. Its structure is tetracyclic rather than tricyclic, but the clinically important teaching point is the seizure risk."
+  },
+  {
+   "id": "ds-mianserin-01",
+   "drugSlug": "mianserin",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Mianserin is a tetracyclic antidepressant whose therapeutic action relies mainly on alpha-2 adrenergic autoreceptor antagonism. Which rare but serious adverse effect requires blood count monitoring?",
+   "options": [
+    "Aplastic anaemia only in overdose",
+    "Methaemoglobinaemia",
+    "Agranulocytosis",
+    "Haemolytic anaemia"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mianserin can cause agranulocytosis, typically in the first few months of treatment, so patients are advised to report fever or sore throat and blood counts are checked if that occurs. Mirtazapine, its closely related successor, essentially lacks this risk."
+  },
+  {
+   "id": "ds-nortriptyline-01",
+   "drugSlug": "nortriptyline",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Nortriptyline is the TCA with the best-established plasma level monitoring. What is its accepted therapeutic range?",
+   "options": [
+    "5-20 ng/mL",
+    "200-400 ng/mL",
+    "500-1000 ng/mL",
+    "50-150 ng/mL"
+   ],
+   "correctIndex": 3,
+   "explanation": "Nortriptyline has a comparatively narrow therapeutic window of roughly 50-150 ng/mL, above which adverse effects climb while efficacy does not. Levels above about 500 ng/mL are considered severely toxic; this is why nortriptyline is the classic TCA for therapeutic drug monitoring questions."
+  },
+  {
+   "id": "ds-protriptyline-01",
+   "drugSlug": "protriptyline",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient taking protriptyline complains of insomnia and agitation. Which property of this TCA explains it?",
+   "options": [
+    "It is the most sedating TCA and paradoxically causes rebound wakefulness",
+    "It blocks histamine H1 receptors strongly",
+    "It is a potent muscarinic agonist",
+    "It is the most activating, least sedating TCA"
+   ],
+   "correctIndex": 3,
+   "explanation": "Protriptyline is the least sedating and most activating TCA, so it tends to cause insomnia, restlessness and agitation and is best given in the morning. It is the pharmacodynamic opposite of trimipramine or amitriptyline, which are used at night precisely for their sedation."
+  },
+  {
+   "id": "ds-trimipramine-01",
+   "drugSlug": "trimipramine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Trimipramine is an unusual TCA because its antidepressant effect is not primarily explained by reuptake inhibition. Which description fits?",
+   "options": [
+    "It is a selective SERT inhibitor like an SSRI",
+    "It is a MAO-A inhibitor",
+    "It is a dopamine D2 partial agonist",
+    "It strongly blocks H1 and muscarinic receptors with minimal monoamine reuptake blockade, and is used mainly for its sedative properties"
+   ],
+   "correctIndex": 3,
+   "explanation": "Trimipramine is a sedating TCA whose reuptake inhibition is weak; its clinical use rests largely on strong H1 and muscarinic blockade, giving marked sedation and good sleep effects. Its prominent sedative action also helps with treatment-emergent insomnia rather than through classic monoamine mechanisms."
+  },
+  {
+   "id": "ds-phenelzine-01",
+   "drugSlug": "phenelzine",
+   "domain": "Drug Interactions",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A patient on phenelzine develops throbbing occipital headache, palpitations and a blood pressure of 210/120 mmHg shortly after eating aged cheese and cured meats. What is the mechanism of this crisis?",
+   "options": [
+    "Direct alpha-1 agonism by phenelzine",
+    "Serotonin syndrome from dietary L-tryptophan",
+    "Tyramine in the food escapes MAO-A degradation in the gut and liver and triggers massive noradrenaline release",
+    "Acetylcholine excess at the neuromuscular junction"
+   ],
+   "correctIndex": 2,
+   "explanation": "Irreversible MAO-A inhibition abolishes the gut and hepatic first-pass degradation of dietary tyramine, which then enters circulation and displaces large amounts of stored noradrenaline - the 'cheese reaction'. Treatment is with a direct vasodilator such as phentolamine, and prevention is dietary restriction of tyramine-rich foods."
+  },
+  {
+   "id": "ds-phenelzine-02",
+   "drugSlug": "phenelzine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Although largely replaced by newer agents, irreversible MAOIs retain a particular niche in which depression subtype?",
+   "options": [
+    "Atypical depression with hypersomnia, hyperphagia and rejection sensitivity",
+    "Psychotic depression with delusions",
+    "Postpartum psychosis",
+    "Seasonal depression unresponsive to light therapy"
+   ],
+   "correctIndex": 0,
+   "explanation": "MAOIs such as phenelzine are classically most useful in atypical depression - mood reactivity, hypersomnia, leaden paralysis, hyperphagia and rejection sensitivity - and in treatment-resistant depression. This is a recurring NEET-PG pairing: atypical depression with MAOI, psychotic depression with antipsychotic-antidepressant combination or ECT."
+  },
+  {
+   "id": "ds-tranylcypromine-01",
+   "drugSlug": "tranylcypromine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Tranylcypromine differs chemically from phenelzine in a way that affects its clinical character. What is it?",
+   "options": [
+    "It is a non-hydrazine, amphetamine-like structure with greater stimulant action",
+    "It is a reversible MAO-B inhibitor only",
+    "It is a hydrazine derivative that is slowly metabolised",
+    "It is a selective SERT blocker with no MAO action"
+   ],
+   "correctIndex": 0,
+   "explanation": "Tranylcypromine is structurally related to amphetamine, giving it more activating, stimulant-like properties than the hydrazine MAOIs such as phenelzine - useful in withdrawn, hypersomnolent depression but more likely to cause insomnia and agitation. Its MAO inhibition is irreversible and non-selective."
+  },
+  {
+   "id": "ds-tranylcypromine-02",
+   "drugSlug": "tranylcypromine",
+   "domain": "Drug Interactions",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "knowledge-graph",
+   "question": "A patient is being switched from an SSRI to tranylcypromine. What is the minimum safe washout period for the SSRI before starting the MAOI?",
+   "options": [
+    "2 weeks, and 5 weeks after fluoxetine",
+    "24 hours",
+    "48 hours",
+    "No washout is needed"
+   ],
+   "correctIndex": 0,
+   "explanation": "Combining an SSRI with an MAOI risks fatal serotonin syndrome, so a washout of at least 2 weeks is required - extended to 5 weeks after fluoxetine because of norfluoxetine's long half-life. The reverse direction (MAOI to SSRI) also needs about 2 weeks for MAO to regenerate."
+  },
+  {
+   "id": "ds-selegiline-01",
+   "drugSlug": "selegiline",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "At low oral doses (10 mg/day) selegiline is used in Parkinson disease because it acts as which type of inhibitor?",
+   "options": [
+    "Irreversible non-selective MAO-A inhibitor",
+    "Reversible MAO-A inhibitor",
+    "Selective irreversible MAO-B inhibitor",
+    "COMT inhibitor"
+   ],
+   "correctIndex": 2,
+   "explanation": "At 10 mg/day selegiline selectively and irreversibly inhibits MAO-B, which predominates in the striatum and degrades dopamine, thereby reducing dopamine breakdown in Parkinson disease. Selectivity is lost at higher doses, where MAO-A is also inhibited and the tyramine/cheese reaction becomes a real hazard."
+  },
+  {
+   "id": "ds-selegiline-02",
+   "drugSlug": "selegiline",
+   "domain": "Pharmacokinetics",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "The transdermal selegiline patch is used for depression and is notable for which property?",
+   "options": [
+    "It delivers MAO-B selectivity at all doses and abolishes all food restrictions",
+    "It bypasses hepatic first-pass metabolism and gut MAO-A, greatly reducing the tyramine pressor response",
+    "It is a prodrug requiring gut bacteria for activation",
+    "It lacks any monoamine oxidase inhibition"
+   ],
+   "correctIndex": 1,
+   "explanation": "Transdermal delivery avoids the gut and first-pass liver, so tyramine absorbed from food is still degraded by gut MAO-A - this is why the patch does not carry the classic severe cheese reaction at the 6 mg/24 h dose. It does, however, inhibit both MAO-A and MAO-B at antidepressant doses."
+  },
+  {
+   "id": "ds-moclobemide-01",
+   "drugSlug": "moclobemide",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Moclobemide is described as a RIMA. What does this mean and what is the clinical consequence?",
+   "options": [
+    "Reversible inhibitor of MAO-A; because the inhibition is reversible, tyramine can displace it, so severe cheese reactions are much less likely",
+    "Reversible inhibitor of MAO-B; it is used only in Parkinson disease",
+    "Rapid-onset MAO inhibitor; it acts within hours but is irreversible",
+    "Selective MAO-A inhibitor that permanently inactivates the enzyme"
+   ],
+   "correctIndex": 0,
+   "explanation": "Moclobemide binds MAO-A reversibly and competitively, so a large tyramine load can outcompete the drug - explaining the much lower incidence of hypertensive crisis than with irreversible MAOIs. It is still prudent to avoid huge tyramine loads, and it remains contraindicated with SSRIs because of serotonin toxicity risk."
+  },
+  {
+   "id": "ds-moclobemide-02",
+   "drugSlug": "moclobemide",
+   "domain": "Drug Interactions",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "Despite being a RIMA, moclobemide must never be combined with an SSRI. Why?",
+   "options": [
+    "It induces CYP3A4 and makes the SSRI ineffective",
+    "MAO-A inhibition plus SERT inhibition together cause dangerous serotonin accumulation (serotonin syndrome)",
+    "It causes hypertensive crisis by blocking noradrenaline reuptake",
+    "It causes agranulocytosis when combined with SSRIs"
+   ],
+   "correctIndex": 1,
+   "explanation": "MAO-A is the main enzyme degrading serotonin, so combining its inhibition with serotonin reuptake blockade can produce a rapid, potentially fatal rise in synaptic serotonin - the same mechanism that makes all MAOI-SSRI combinations contraindicated. Reversibility reduces the tyramine risk but does not remove the serotonin toxicity risk."
+  },
+  {
+   "id": "ds-isocarboxazid-01",
+   "drugSlug": "isocarboxazid",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "top",
+   "question": "Isocarboxazid belongs to which pharmacological grouping?",
+   "options": [
+    "Reversible MAO-B inhibitor",
+    "Hydrazine-derivative, irreversible non-selective MAO inhibitor",
+    "Selective noradrenaline reuptake inhibitor",
+    "5-HT2A antagonist antidepressant"
+   ],
+   "correctIndex": 1,
+   "explanation": "Isocarboxazid is a hydrazine-derivative MAOI that irreversibly and non-selectively inhibits both MAO-A and MAO-B, sharing the tyramine and serotonin-toxicity hazards of phenelzine. It is one of the older MAOIs used in refractory depression."
+  },
+  {
+   "id": "ds-nefazodone-01",
+   "drugSlug": "nefazodone",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Nefazodone was largely withdrawn from European markets because of which serious adverse effect?",
+   "options": [
+    "Torsades de pointes",
+    "Agranulocytosis",
+    "Hepatotoxicity, including rare fulminant hepatic failure",
+    "Interstitial nephritis"
+   ],
+   "correctIndex": 2,
+   "explanation": "Nefazodone carries a boxed warning for hepatotoxicity and was withdrawn in Europe after reports of liver failure; in the US it remains available but is rarely used. Its mechanism is 5-HT2A antagonism combined with serotonin and noradrenaline reuptake blockade."
+  },
+  {
+   "id": "ds-nefazodone-02",
+   "drugSlug": "nefazodone",
+   "domain": "Drug Interactions",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "knowledge-graph",
+   "question": "Nefazodone is a potent inhibitor of which enzyme, creating a clinically important interaction with drugs such as simvastatin and triazolam?",
+   "options": [
+    "CYP1A2",
+    "CYP2C9",
+    "CYP3A4",
+    "CYP2E1"
+   ],
+   "correctIndex": 2,
+   "explanation": "Nefazodone strongly inhibits CYP3A4, so it raises levels of CYP3A4 substrates such as simvastatin (myopathy/rhabdomyolysis), triazolam (excess sedation) and certain calcium channel blockers. This makes it one of the most interaction-prone antidepressants."
+  },
+  {
+   "id": "ds-trazodone-01",
+   "drugSlug": "trazodone",
+   "domain": "Adverse Effects & Safety",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Which rare but characteristic adverse effect is associated with trazodone and constitutes a urological emergency?",
+   "options": [
+    "Priapism",
+    "Retrograde ejaculation",
+    "Acute urinary retention from anticholinergic action",
+    "Nephrogenic diabetes insipidus"
+   ],
+   "correctIndex": 0,
+   "explanation": "Trazodone can cause priapism, thought to reflect alpha-1 adrenergic antagonism in cavernosal tissue; it is a true emergency requiring urological intervention to prevent permanent erectile dysfunction. It is the classic 'drug causes priapism' answer alongside intracavernosal vasoactive agents and antipsychotics."
+  },
+  {
+   "id": "ds-trazodone-02",
+   "drugSlug": "trazodone",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "At low bedtime doses, trazodone is widely used off-label for insomnia. Which receptor action underlies both its hypnotic effect and its tendency to cause orthostatic hypotension?",
+   "options": [
+    "D2 blockade and muscarinic agonism",
+    "5-HT2A antagonism for sleep and alpha-1 adrenergic blockade for hypotension",
+    "H1 agonism and beta-1 agonism",
+    "SERT agonism and NET agonism"
+   ],
+   "correctIndex": 1,
+   "explanation": "Trazodone antagonises 5-HT2A receptors, which promotes slow-wave sleep, and blocks alpha-1 adrenergic receptors, which causes orthostasis and dizziness - the two effects that dominate at low hypnotic doses. At higher antidepressant doses, serotonin reuptake inhibition also contributes."
+  },
+  {
+   "id": "ds-vilazodone-01",
+   "drugSlug": "vilazodone",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Vilazodone is sometimes classified as an SPARI. What combination of actions defines it?",
+   "options": [
+    "Serotonin and noradrenaline reuptake inhibition plus alpha-2 antagonism",
+    "MAO inhibition plus 5-HT2A antagonism",
+    "D2 partial agonism plus SERT inhibition",
+    "Selective serotonin reuptake inhibition plus 5-HT1A receptor partial agonism"
+   ],
+   "correctIndex": 3,
+   "explanation": "Vilazodone combines SERT inhibition with partial agonism at 5-HT1A autoreceptors, aiming for faster onset by blunting the autoreceptor brake - hence 'serotonin partial agonist and reuptake inhibitor'. It must be taken with food, and diarrhoea and nausea are notably common."
+  },
+  {
+   "id": "ds-vortioxetine-01",
+   "drugSlug": "vortioxetine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Vortioxetine is best described as a multimodal antidepressant with which receptor profile in addition to SERT inhibition?",
+   "options": [
+    "5-HT3 and 5-HT7 antagonism plus 5-HT1A and 5-HT1B partial agonism",
+    "D2 and 5-HT2C antagonism only",
+    "Selective NET inhibition with no serotonergic action",
+    "MAO-B inhibition plus NMDA antagonism"
+   ],
+   "correctIndex": 0,
+   "explanation": "Vortioxetine inhibits SERT and simultaneously modulates several receptors - antagonism at 5-HT3, 5-HT7 and 5-HT1D, and partial agonism at 5-HT1A and 5-HT1B. That multimodal profile is the rationale for its claim of improving cognitive symptoms in depression."
+  },
+  {
+   "id": "ds-vortioxetine-02",
+   "drugSlug": "vortioxetine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "high-yield-summary",
+   "question": "Vortioxetine is marketed with a particular clinical advantage compared with older SSRIs. What is it?",
+   "options": [
+    "It has no sexual dysfunction at any dose",
+    "It is approved for bipolar depression",
+    "It has no nausea because it does not block SERT",
+    "It improves cognitive symptoms such as attention and processing speed in depression"
+   ],
+   "correctIndex": 3,
+   "explanation": "Vortioxetine has the best evidence among antidepressants for improving cognitive dysfunction - attention, executive function and processing speed - in major depression, and its low sexual dysfunction rates are also an advantage. Nausea is in fact its most common adverse effect, and it is not approved for bipolar depression."
+  },
+  {
+   "id": "ds-tianeptine-01",
+   "drugSlug": "tianeptine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Advanced",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Tianeptine is an atypical antidepressant with an unusual primary mechanism. What is it now understood to act on?",
+   "options": [
+    "It is a potent SERT inhibitor",
+    "It is a mu-opioid receptor agonist",
+    "It is an irreversible MAO-A inhibitor",
+    "It is a 5-HT2A antagonist"
+   ],
+   "correctIndex": 1,
+   "explanation": "Although originally described as enhancing serotonin reuptake, tianeptine is now recognised primarily as a mu-opioid receptor agonist, which explains both its antidepressant action and its abuse potential. It is not approved in the US and has been linked to hepatotoxicity and dependence in some countries."
+  },
+  {
+   "id": "ds-mirtazapine-01",
+   "drugSlug": "mirtazapine",
+   "domain": "Mechanism & Neuroscience",
+   "difficulty": "Clinical",
+   "style": "recall",
+   "afterSectionId": "mechanism",
+   "question": "Mirtazapine is a NaSSA. Which mechanism explains its antidepressant action?",
+   "options": [
+    "Direct SERT inhibition",
+    "Irreversible MAO-A inhibition",
+    "Dopamine D2 partial agonism",
+    "Blockade of alpha-2 adrenergic autoreceptors, which increases noradrenaline and serotonin release, plus 5-HT2 and 5-HT3 blockade"
+   ],
+   "correctIndex": 3,
+   "explanation": "Mirtazapine blocks presynaptic alpha-2 autoreceptors, removing the negative feedback on noradrenaline and serotonin release; it also blocks 5-HT2 and 5-HT3 receptors, which is why it causes little nausea or sexual dysfunction but marked sedation. It does not inhibit monoamine reuptake at clinically relevant concentrations."
+  },
+  {
+   "id": "ds-mirtazapine-02",
+   "drugSlug": "mirtazapine",
+   "domain": "Clinical Uses",
+   "difficulty": "Clinical",
+   "style": "vignette",
+   "afterSectionId": "high-yield-summary",
+   "question": "A 61-year-old with depression has severe insomnia, poor appetite and 6 kg weight loss, and is troubled by sexual dysfunction on his previous SSRI. Which antidepressant offers the most appropriate combination of effects?",
+   "options": [
+    "Mirtazapine",
+    "Fluoxetine",
+    "Bupropion",
+    "Sertraline"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mirtazapine's H1 blockade promotes sleep and appetite with weight gain, and its lack of meaningful SERT inhibition means minimal sexual dysfunction - a rational choice for a depressed, underweight, insomniac patient. Bupropion would worsen insomnia and weight loss, while SSRIs commonly impair sexual function."
+  }
+ ]
+}

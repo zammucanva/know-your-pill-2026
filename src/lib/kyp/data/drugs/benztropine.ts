@@ -850,6 +850,19 @@ export const benztropine: Drug = {
       explanation: "Tripathi lists promethazine (PHENERGAN 10 and 25 mg tablets, 25-75 mg/day) among the central-anticholinergic-type drugs for drug-induced EPS, and Katzung's acute-dystonia paragraph allows parenteral antihistamines like diphenhydramine alongside benztropine. Metoclopramide is a dopamine BLOCKER that causes dystonia, diazepam is only an occasional secondary IV option, and ondansetron has no antidystonic role.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-benztropine-01",
+      question: "A patient develops a sustained neck spasm with jaw deviation 2 days after starting haloperidol. What is the best immediate treatment?",
+      options: [
+        "Increase the haloperidol dose",
+        "Switch to clozapine immediately",
+        "Intramuscular benztropine (or promethazine), an anticholinergic that corrects the dopaminergic-cholinergic imbalance",
+        "Add a benzodiazepine for sedation only"
+      ],
+      correctIndex: 2,
+      explanation: "Acute dystonia reflects striatal dopamine blockade with unopposed cholinergic activity, so anticholinergics such as benztropine or promethazine given intramuscularly or intravenously relieve it quickly. Benztropine combines anticholinergic and antihistaminic actions, which is why it is preferred over levodopa-like agents for acute dystonia.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -861,6 +861,32 @@ export const rivastigmine: Drug = {
       explanation: "Tripathi's Indian list — EXELON/RIVAMER 1.5, 3, 4.5, 6 mg capsules, starting 1.5 mg BD and titrated to 6 mg BD — matches the oral forms, with the patch available alongside. Option B's brands (ADMENTA/MENTADEM/ALMANTIN) belong to memantine, and no injectable rivastigmine exists in Indian practice.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-rivastigmine-01",
+      question: "Rivastigmine differs from donepezil in which pharmacologically meaningful way?",
+      options: [
+        "It is a selective nicotinic agonist only",
+        "It does not cross the blood-brain barrier",
+        "It inhibits both acetylcholinesterase and butyrylcholinesterase, and is available as a transdermal patch",
+        "It is an NMDA antagonist"
+      ],
+      correctIndex: 2,
+      explanation: "Rivastigmine inhibits both acetylcholinesterase and butyrylcholinesterase - the latter becomes relatively more important as Alzheimer pathology progresses - and its transdermal patch formulation reduces the gastrointestinal burden seen with oral dosing. The patch also guarantees continuous delivery and removes the need for swallowing tablets.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-rivastigmine-02",
+      question: "Rivastigmine has an approved indication that donepezil does not. What is it?",
+      options: [
+        "Vascular dementia",
+        "Dementia associated with Parkinson disease",
+        "Mild cognitive impairment",
+        "Frontotemporal dementia"
+      ],
+      correctIndex: 1,
+      explanation: "Rivastigmine is approved for mild-to-moderate dementia associated with Parkinson disease, reflecting the additional cholinergic deficit in that condition, and it may also help Parkinsonian hallucinations. Donepezil and galantamine are not approved for this indication, though they are sometimes used off-label.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

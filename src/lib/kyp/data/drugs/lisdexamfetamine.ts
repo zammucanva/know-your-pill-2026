@@ -918,6 +918,19 @@ export const lisdexamfetamine: Drug = {
       explanation: "The teachable core is the prodrug concept: L-lysine amide, rate-limiting hydrolysis, blunted euphoria and reduced abuse liability, plus the unique binge-eating-disorder label. The prodrug is still a Schedule II amphetamine product rather than pregnancy-privileged, irreversible transporter/VMAT2 blockade describes no clinical drug here, and nicotinic-orexin pharmacology belongs to galantamine and orexin agents respectively.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-lisdexamfetamine-01",
+      question: "Lisdexamfetamine is a prodrug with a practical advantage over immediate-release amphetamine. Which statements are both correct?",
+      options: [
+        "It is activated in the liver by CYP3A4 and has no abuse liability",
+        "It is converted to d-amphetamine by red cell hydrolysis, giving gradual release and lower abuse potential; it is also approved for binge-eating disorder",
+        "It is an inactive compound with no approved use",
+        "It is converted to methylphenidate in the gut"
+      ],
+      correctIndex: 1,
+      explanation: "Lisdexamfetamine is L-lysine-d-amphetamine, hydrolysed by enzymes in red blood cells to release d-amphetamine gradually, which smooths the effect and makes the drug difficult to abuse by crushing or snorting. It is approved for ADHD and for moderate-to-severe binge-eating disorder.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

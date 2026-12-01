@@ -1239,6 +1239,32 @@ export const aripiprazole: Drug = {
       explanation: "For a function-focused young patient, aripiprazole's profile — non-sedating, may even cause insomnia (Tripathi), with little weight gain and no significant hyperprolactinaemia — matches his priorities. Olanzapine brings sedation plus the class's worst metabolic liability, clozapine is reserved for refractory illness after two adequate trials, and quetiapine is sedating (H1-driven), not stimulating.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-aripiprazole-01",
+      question: "Aripiprazole is often called a 'dopamine stabiliser'. Which receptor action explains this?",
+      options: [
+        "Full D2 receptor antagonism with no agonist activity",
+        "Irreversible MAO inhibition",
+        "Selective 5-HT2A inverse agonism only",
+        "Partial agonism at D2 receptors - acting as an antagonist where dopamine is high and an agonist where it is low"
+      ],
+      correctIndex: 3,
+      explanation: "As a D2 partial agonist, aripiprazole dampens dopaminergic transmission in hyperdopaminergic states such as the mesolimbic pathway while providing some stimulation where dopamine is low. This is why it has low EPS and metabolic risk but can cause akathisia and why it does not raise prolactin.",
+      afterSectionId: "mechanism",
+    },
+    {
+      id: "ds-aripiprazole-02",
+      question: "Which adverse effect is most characteristically troublesome with aripiprazole, sometimes leading to discontinuation?",
+      options: [
+        "Severe weight gain",
+        "Agranulocytosis",
+        "Akathisia and restlessness",
+        "Sialorrhoea"
+      ],
+      correctIndex: 2,
+      explanation: "Akathisia - an inner sense of restlessness with an inability to sit still - is the most characteristic and troublesome adverse effect of aripiprazole, reflecting its partial agonist action on D2 receptors. Its metabolic burden is otherwise low, which is why it is often chosen for patients with weight or glucose concerns.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

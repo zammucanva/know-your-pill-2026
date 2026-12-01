@@ -35,13 +35,13 @@ const NOW = () => "2026-01-01T00:00:00.000Z";
 
 /** Baseline recorded from `main` before this feature existed. */
 const BASELINE = {
-  drugMcqs: 1644,
+  drugMcqs: 1828,
   diseaseMcqs: 6,
   stahlMcqs: 180,
-  digest: "1ge8s3svvr",
-  legacyPoolClassic: 6374,
-  legacyPoolAuthored: 1643,
-  legacyPoolWithStahl: 6554,
+  digest: "21f3bviwzzt",
+  legacyPoolClassic: 6558,
+  legacyPoolAuthored: 1827,
+  legacyPoolWithStahl: 6738,
 };
 
 function authoredDigest() {

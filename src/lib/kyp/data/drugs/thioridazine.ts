@@ -926,6 +926,32 @@ export const thioridazine: Drug = {
       explanation: "Katzung's fluoxetine discussion names thioridazine (with haloperidol) among CYP2D6-cleared antipsychotics whose levels rise under fluoxetine inhibition; thioridazine itself is quinidine-like and QT-prolonging, so the combination is a double hit on cardiac repolarisation. Option A reverses inhibition into induction, and H1 stacking produces sedation - not hyperthermia.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-thioridazine-01",
+      question: "Thioridazine use is now severely restricted because of which dose-dependent adverse effect?",
+      options: [
+        "Agranulocytosis",
+        "QTc prolongation with torsades de pointes",
+        "Neuroleptic malignant syndrome",
+        "Aplastic anaemia"
+      ],
+      correctIndex: 1,
+      explanation: "Thioridazine is the most cardiotoxic of the phenothiazines, causing dose-dependent QTc prolongation and torsades de pointes, so its use is restricted to patients who have failed other therapy. It also causes a distinctive pigmentary retinopathy with prolonged high-dose use.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-thioridazine-02",
+      question: "Long-term high-dose thioridazine has a distinctive ocular adverse effect. What is it?",
+      options: [
+        "Cataract with lens copper deposition",
+        "Pigmentary retinopathy resembling retinitis pigmentosa",
+        "Acute angle-closure glaucoma",
+        "Optic neuritis"
+      ],
+      correctIndex: 1,
+      explanation: "Thioridazine can deposit pigment in the retina, producing a pigmentary retinopathy that mimics retinitis pigmentosa and can progress to irreversible vision loss at high cumulative doses. This is the signature ocular toxicity of thioridazine, distinct from the corneal and lenticular deposits of chlorpromazine.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

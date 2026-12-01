@@ -1048,6 +1048,32 @@ export const valproate: Drug = {
       explanation: "Tripathi lists VALPARIN CHRONO and ENCORATE for sodium valproate and describes divalproex (DIPROEX, VALANCE, DEPAKOTE) as the 1:1 coordination compound with slower absorption but the same bioavailability and better gastric tolerance. Fixed-dose lamotrigine-valproate products do not exist, and divalproex does not halve bioavailability.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-valproate-01",
+      question: "A 24-year-old woman with bipolar disorder on valproate becomes pregnant. Which fetal risk is the most important reason valproate is avoided in pregnancy?",
+      options: [
+        "Neural tube defects, particularly spina bifida, plus neurodevelopmental impairment",
+        "Ebstein cardiac anomaly",
+        "Cleft palate only",
+        "Limb reduction defects only"
+      ],
+      correctIndex: 0,
+      explanation: "Valproate is the most teratogenic of the mood stabilisers, producing a markedly increased risk of neural tube defects (especially spina bifida) together with cognitive and behavioural neurodevelopmental impairment in the child. Because of this, valproate is contraindicated in pregnancy for bipolar disorder and migraine in many jurisdictions, and effective contraception is mandatory in women of childbearing age. Ebstein anomaly is the lithium-associated defect.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-valproate-02",
+      question: "A patient on lamotrigine is started on valproate and develops a widespread blistering rash. What is the mechanism of this interaction?",
+      options: [
+        "Valproate inhibits lamotrigine glucuronidation, roughly doubling lamotrigine levels and sharply raising the risk of Stevens-Johnson syndrome",
+        "Valproate induces lamotrigine metabolism, causing withdrawal seizures",
+        "Valproate displaces lamotrigine from plasma proteins only",
+        "The two drugs are chemically identical"
+      ],
+      correctIndex: 0,
+      explanation: "Valproate inhibits the glucuronidation of lamotrigine, so the same lamotrigine dose produces roughly double the concentration - and lamotrigine's already-present risk of serious rash, Stevens-Johnson syndrome and toxic epidermal necrolysis rises sharply. The correct approach is to halve the starting and target lamotrigine dose and titrate more slowly when valproate is co-prescribed.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

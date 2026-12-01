@@ -992,6 +992,32 @@ export const topiramate: Drug = {
       explanation: "Tripathi lists topiramate as TOPEX, EPITOP, TOPAMATE and NEXTOP 25/50/100 mg tablets, dosed initially 25 mg once daily and increased weekly up to 100-200 mg BD; Katzung likewise recommends beginning at 25-50 mg/day and increasing slowly. Topotecan is a camptothecin cytotoxic, and fast high-dose initiation would trigger precisely the worst cognitive effects.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-topiramate-01",
+      question: "Which cluster of adverse effects is most characteristic of topiramate?",
+      options: [
+        "Weight gain, sedation and hypersalivation",
+        "Kidney stones and metabolic acidosis from carbonic anhydrase inhibition, plus word-finding difficulty and cognitive slowing",
+        "Agranulocytosis and aplastic anaemia",
+        "Pulmonary fibrosis and hypothyroidism"
+      ],
+      correctIndex: 1,
+      explanation: "Topiramate inhibits carbonic anhydrase, promoting calcium phosphate renal stones and a hyperchloraemic metabolic acidosis, while its cognitive effects - especially word-finding difficulty and psychomotor slowing - are notorious enough to cause non-adherence. Uniquely, it typically causes weight loss rather than gain, which is exploited in migraine prophylaxis and in the phentermine-topiramate combination.",
+      afterSectionId: "high-yield-summary",
+    },
+    {
+      id: "ds-topiramate-02",
+      question: "Which non-epilepsy indication is topiramate approved for, and what makes it useful in Indian practice?",
+      options: [
+        "Migraine prophylaxis, with the added benefit of promoting weight loss",
+        "Acute migraine abortion",
+        "Cluster headache",
+        "Trigeminal neuralgia"
+      ],
+      correctIndex: 0,
+      explanation: "Topiramate is approved for migraine prophylaxis and is attractive where weight gain is a concern, since it usually causes weight loss and appetite suppression. It is not used to abort an established attack, and it is a known teratogen (cleft lip and palate), so it must be avoided in pregnancy.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

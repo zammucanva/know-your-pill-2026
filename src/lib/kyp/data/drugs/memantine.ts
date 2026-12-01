@@ -800,6 +800,19 @@ export const memantine: Drug = {
       explanation: "Tripathi's memantine box: 5 mg OD titrated to 10 mg BD, brands ADMENTA/MENTADEM/ALMANTIN, with a pragmatic stop-rule at 6 months without benefit. The 25 mg and 40 mg figures import no real Indian schedule, and DONECEPT/GALAMER are donepezil and galantamine brands.",
       afterSectionId: "quick-facts",
     },
+    {
+      id: "ds-memantine-01",
+      question: "Memantine is used in moderate to severe Alzheimer disease. What is its mechanism and main clinical advantage?",
+      options: [
+        "A low-affinity, uncompetitive NMDA receptor antagonist that blunts pathological glutamate signalling and is generally well tolerated",
+        "A reversible acetylcholinesterase inhibitor with prominent cholinergic side effects",
+        "A dopamine D2 antagonist",
+        "A monoamine oxidase inhibitor"
+      ],
+      correctIndex: 0,
+      explanation: "Memantine blocks NMDA receptors with low affinity and uncompetitive kinetics, so it preferentially dampens excessive tonic glutamate activation while sparing normal physiological transmission - which explains its good tolerability. It is used alone in moderate-to-severe disease or combined with a cholinesterase inhibitor.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

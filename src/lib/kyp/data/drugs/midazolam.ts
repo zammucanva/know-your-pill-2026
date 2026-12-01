@@ -975,6 +975,32 @@ export const midazolam: Drug = {
       explanation: "Without IV access, intranasal or buccal midazolam is the recommended route for terminating prolonged febrile seizures — rapid mucosal uptake, single-administration kits, and no cannulation struggle. Oral routes fail in a seizing child, antipsychotics are irrelevant, and rapid IV diazepam without a line is a non-option.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-midazolam-01",
+      question: "Midazolam is the benzodiazepine of choice for procedural sedation and induction of anaesthesia mainly because of which property?",
+      options: [
+        "It has the longest half-life in the class",
+        "It is the shortest-acting with rapid onset, and produces reliable anterograde amnesia",
+        "It has no respiratory depressant effect",
+        "It is a benzodiazepine antagonist"
+      ],
+      correctIndex: 1,
+      explanation: "Midazolam has the shortest half-life (roughly 2-3 hours) and rapid onset after intravenous or intramuscular use, plus useful anterograde amnesia, which makes it ideal for procedures. Its drawback is dose-dependent respiratory depression and hypotension, requiring monitoring - especially in the elderly.",
+      afterSectionId: "timeline",
+    },
+    {
+      id: "ds-midazolam-02",
+      question: "In children with prolonged seizures where intravenous access cannot be obtained, which route of midazolam administration is used?",
+      options: [
+        "Sublingual only",
+        "Topical",
+        "Intra-articular",
+        "Buccal or intranasal"
+      ],
+      correctIndex: 3,
+      explanation: "Buccal and intranasal midazolam are established pre-hospital treatments for paediatric convulsive status epilepticus when no intravenous line is available, because the drug is rapidly absorbed across mucosa. This has substantially changed paediatric emergency practice and is a commonly tested indication.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

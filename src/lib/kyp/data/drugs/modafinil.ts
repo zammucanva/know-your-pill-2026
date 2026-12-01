@@ -852,6 +852,19 @@ export const modafinil: Drug = {
       explanation: "Modafinil's dual profile — CYP3A4 inducer action (the oral-contraceptive-failure mechanism, cutting steroidal OCP and cyclosporine levels) plus CYP2C19 inhibitor action (Katzung's table lists modafinil among 2C19 inhibitors; it raises diazepam, phenytoin, omeprazole levels) — is the examination favourite, and option C is its deliberate direction mirror. 2D6 is not part of its story, and hepatic CYP involvement is precisely why no-interactions is wrong.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-modafinil-01",
+      question: "Modafinil is a wake-promoting agent approved for which conditions?",
+      options: [
+        "ADHD as first-line therapy",
+        "Bipolar mania",
+        "Insomnia with sleep maintenance difficulty",
+        "Narcolepsy, obstructive sleep apnoea residual sleepiness, and shift work sleep disorder"
+      ],
+      correctIndex: 3,
+      explanation: "Modafinil is approved for excessive daytime sleepiness in narcolepsy, for residual sleepiness in treated obstructive sleep apnoea, and for shift work sleep disorder - not for initiating or maintaining sleep. Its mechanism is not fully understood but involves dopamine transporter inhibition and downstream effects on orexin pathways, and it is a controlled substance in many countries.",
+      afterSectionId: "high-yield-summary",
+    },
   ],
   activeRecallQuestions: [
     {

@@ -760,6 +760,19 @@ export const suvorexant: Drug = {
       explanation: "Katzung explicitly lists verapamil among the CYP3A4 inhibitors that prolong suvorexant's half-life, alongside azole antifungals and clarithromycin, so co-prescription risks accumulation and next-day somnolence; a melatonergic option may be cleaner in this patient. Induction is the opposite of verapamil's effect, renal co-secretion is not the shared pathway, and suvorexant has no calcium-channel action. Screening the 3A4 load before adding a DORA is the practical rule.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-suvorexant-01",
+      question: "Suvorexant is a dual orexin receptor antagonist (DORA). What is the neurobiological rationale, and which adverse effect follows from it?",
+      options: [
+        "Orexin promotes sleep, so blocking it causes insomnia",
+        "It blocks histamine H1 receptors to cause sedation",
+        "Orexin promotes wakefulness, so blocking OX1/OX2 receptors promotes sleep; the consequence is dose-related daytime somnolence and even narcolepsy-like symptoms",
+        "It is a GABA-A positive modulator"
+      ],
+      correctIndex: 2,
+      explanation: "Orexin (hypocretin) from the lateral hypothalamus drives wakefulness and stabilises the sleep-wake switch; narcolepsy results from orexin neuron loss. Antagonising it makes sleep easier, but the predictable adverse effects are next-day somnolence, impaired driving and occasionally sleep paralysis or cataplexy-like phenomena - hence its controlled status and driving warnings.",
+      afterSectionId: "mechanism",
+    },
   ],
   activeRecallQuestions: [
     {

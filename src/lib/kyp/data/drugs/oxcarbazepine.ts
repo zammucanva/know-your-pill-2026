@@ -926,6 +926,19 @@ export const oxcarbazepine: Drug = {
       explanation: "Katzung's Table 24-2 footnote describes oxcarbazepine as serving largely as a prodrug for licarbazepine (mainly the S form), and eslicarbazepine acetate is explicitly a prodrug of S(+)-licarbazepine — the monohydroxy derivative (MHD) that carries the sodium-channel activity in both drugs. The 10,11-epoxide is carbamazepine's metabolite, the sulfamoylacetylphenol is zonisamide's, and 9-hydroxyrisperidone is paliperidone — an antipsychotic metabolite, not an anticonvulsant one.",
       afterSectionId: "knowledge-graph",
     },
+    {
+      id: "ds-oxcarbazepine-01",
+      question: "Oxcarbazepine relates to carbamazepine how, and what practical advantage does that give?",
+      options: [
+        "It is identical to carbamazepine and has no advantage",
+        "It is a more potent CYP3A4 inducer",
+        "It is a prodrug rapidly converted to a 10-hydroxy metabolite (licarbazepine) with much less CYP enzyme induction",
+        "It is an inactive compound with no clinical effect"
+      ],
+      correctIndex: 2,
+      explanation: "Oxcarbazepine is a keto-analogue of carbamazepine that acts as a prodrug, being rapidly reduced to its active 10-hydroxy metabolite (licarbazepine), so the parent drug itself is barely detectable. Because it causes much less CYP enzyme induction than carbamazepine, it disturbs the metabolism of other drugs far less and does not show autoinduction, though it shares the hyponatraemia and HLA-B*1502 rash risks.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
   activeRecallQuestions: [
     {

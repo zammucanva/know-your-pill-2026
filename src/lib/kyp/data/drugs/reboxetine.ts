@@ -772,6 +772,19 @@ export const reboxetine: Drug = {
       explanation: "The correction target is the last claim: reboxetine's minimal sedative and anticholinergic burden is its contrast with TCAs like amitriptyline, not a similarity. Tripathi's entry confirms the 4 mg BD or 8 mg OD dose (Narebox), the selective NA reuptake with weak 5-HT effect, and the side-effect list of insomnia, palpitation, dry mouth, constipation, sexual distress and urinary symptoms.",
       afterSectionId: "high-yield-summary",
     },
+    {
+      id: "ds-reboxetine-01",
+      question: "Reboxetine is best characterised by which statement?",
+      options: [
+        "A potent SERT inhibitor marketed as an SSRI",
+        "A MAO-A inhibitor used for atypical depression",
+        "A 5-HT2C antagonist with weight-loss indications",
+        "A selective noradrenaline reuptake inhibitor approved in Europe but not by the US FDA for depression"
+      ],
+      correctIndex: 3,
+      explanation: "Reboxetine is a selective noradrenaline reuptake inhibitor used as an antidepressant in Europe and parts of Asia, but it was not approved by the US FDA for depression. It shares the class profile of the NRIs - noradrenergic rather than serotonergic effects.",
+      afterSectionId: "top",
+    },
   ],
   activeRecallQuestions: [
     {

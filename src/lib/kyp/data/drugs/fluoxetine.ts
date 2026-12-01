@@ -1903,6 +1903,32 @@ export const fluoxetine: Drug = {
       explanation: "Fluoxetine's activating profile can transiently amplify anxiety and panic in the first 1-2 weeks — counselled BEFORE starting, managed by low starting dose, morning administration and reassurance. Paroxetine would sedate rather than activate but carries its own baggage (worst discontinuation, anticholinergic load). Abrupt stopping and dose-doubling both backfire.",
       afterSectionId: "top",
     },
+    {
+      id: "ds-fluoxetine-01",
+      question: "A patient stopping fluoxetine abruptly reports far less discontinuation syndrome than a friend who stopped paroxetine abruptly. Which pharmacokinetic property best explains this?",
+      options: [
+        "Fluvoxamine has very high bioavailability but a short half-life",
+        "Paroxetine is a potent CYP2D6 inhibitor",
+        "Fluoxetine has a long half-life with a long-lived active metabolite (norfluoxetine)",
+        "Sertraline has a short half-life and no active metabolite"
+      ],
+      correctIndex: 2,
+      explanation: "Fluoxetine's parent half-life of 4-6 days and norfluoxetine's half-life of 4-16 days mean the drug effectively tapers itself after stopping, blunting discontinuation symptoms. This same long half-life is why it takes weeks to wash out before starting an MAOI, and why switching away from fluoxetine needs more caution than switching away from most SSRIs.",
+      afterSectionId: "timeline",
+    },
+    {
+      id: "ds-fluoxetine-02",
+      question: "A 44-year-old woman with breast cancer is taking tamoxifen. Her oncologist must treat her depression but is concerned about reducing tamoxifen's efficacy. Which SSRI is most problematic?",
+      options: [
+        "Fluvoxamine",
+        "Sertraline",
+        "Escitalopram",
+        "Fluoxetine"
+      ],
+      correctIndex: 3,
+      explanation: "Fluoxetine is a potent CYP2D6 inhibitor, and CYP2D6 converts tamoxifen to its active metabolite endoxifen; inhibition can therefore reduce tamoxifen efficacy and has been linked to higher recurrence risk. Sertraline, escitalopram and citalopram are far weaker CYP2D6 inhibitors and are the preferred antidepressants in this setting.",
+      afterSectionId: "knowledge-graph",
+    },
   ],
 
   /* End-of-page active recall questions */
