@@ -1,0 +1,110 @@
+{
+  "_about": "Every document or book looked at for the academy registries, with what was actually done and read. Downloads are listed with their size. Downloaded files are kept outside the repository and are not committed. 'licenceRead' says whether the licence wording was read on the publisher's own page, not assumed.",
+  "loggedOn": "2026-12-02",
+  "ownerDecisions": [
+    {
+      "date": "2026-12-02",
+      "question": "Does KYP count as non-commercial for licence purposes?",
+      "answer": "No, or unsure",
+      "effect": "Treated as not non-commercial. No reuse of CC BY-NC-SA material (OpenStax books, WHO publications). Reading for orientation is fine."
+    }
+  ],
+  "downloads": [
+    {
+      "id": "nmc.cbme-2024",
+      "title": "Competency Based Medical Education (CBME) Curriculum 2024 dated 12.09.2024",
+      "publisher": "National Medical Commission, India",
+      "listedAt": "https://nmc.org.in/page/rules-regulations-rules-regulations-nmc (item 2.3)",
+      "fileUrl": "https://nmc.org.in/rules-regulation-nmc/33/file",
+      "servedAs": "12bCompetencyBasedMedicalEducationCBMECurriculum12092024.pdf",
+      "bytes": 4113924,
+      "pages": 467,
+      "licenceStatus": "Official Government of India publication. Reuse terms not read: the NMC terms page was not found at the address tried.",
+      "licenceRead": false,
+      "read": "Structure, phase table, subject totals. Competency text not copied.",
+      "usedFor": "data/academy/nmc-structure.json"
+    },
+    {
+      "id": "nmc.cbme-clarification-2024-10-10",
+      "title": "Additional clarification on CBME Guideline, 2024 published on 12.09.2024 dated 10.10.2024",
+      "publisher": "National Medical Commission, India",
+      "listedAt": "https://nmc.org.in/page/rules-regulations-rules-regulations-nmc (item 2.3.a)",
+      "fileUrl": "https://nmc.org.in/rules-regulation-nmc/34/file",
+      "bytes": 250969,
+      "pages": 4,
+      "licenceStatus": "Official Government of India publication. Reuse terms not read.",
+      "licenceRead": false,
+      "read": "Covering letter and the first paragraphs only. The corrigendum tables were not read.",
+      "usedFor": "Recorded as existing. Content not used yet."
+    },
+    {
+      "id": "nmc.gmer-2023",
+      "title": "Graduate Medical Education Regulations, 2023 Dated 02.06.2023 (UGMEB)",
+      "publisher": "National Medical Commission, India (Gazette of India, Extraordinary, Part III Section 4, 2 June 2023)",
+      "listedAt": "https://nmc.org.in/page/rules-regulations-rules-regulations-nmc (item 2)",
+      "fileUrl": "https://nmc.org.in/rules-regulation-nmc/25/file",
+      "bytes": 1722538,
+      "pages": 9,
+      "licenceStatus": "Official Government of India publication. Reuse terms not read.",
+      "licenceRead": false,
+      "read": "Heading only. The text extracts partly garbled. Not used for any value.",
+      "usedFor": "Recorded as existing. Content not used yet."
+    }
+  ],
+  "lookedAtNotDownloaded": [
+    {
+      "id": "openstax.anatomy-and-physiology-2e",
+      "title": "Anatomy and Physiology 2e",
+      "publisher": "OpenStax (Rice University)",
+      "pageRead": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface",
+      "licenceWording": "licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA) license",
+      "licenceRead": true,
+      "implication": "Non-commercial use only, with attribution, and derivatives must use the same licence. A web search summary had called this CC BY; the book's own page says otherwise. Whether KYP counts as non-commercial is for the owner to decide before any reuse."
+    },
+    {
+      "id": "openstax.microbiology",
+      "title": "Microbiology",
+      "publisher": "OpenStax (Rice University)",
+      "pageRead": "https://openstax.org/books/microbiology/pages/preface",
+      "licenceWording": "licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA) license",
+      "licenceRead": true,
+      "implication": "Same as above."
+    },
+    {
+      "id": "who.publications",
+      "title": "WHO publications (general copyright policy)",
+      "publisher": "World Health Organization",
+      "pageRead": "https://www.who.int/about/policies/publishing/copyright",
+      "licenceWording": "CC BY-NC-SA 3.0 IGO",
+      "licenceRead": true,
+      "implication": "Applies to WHO publications as the page states; the page also lists other licences for specific material. Each WHO document needs its own check."
+    },
+    {
+      "id": "ncbi.statpearls-and-bookshelf",
+      "title": "StatPearls and other NCBI Bookshelf books",
+      "publisher": "National Center for Biotechnology Information, US",
+      "pageRead": "https://www.ncbi.nlm.nih.gov/books/NBK430685/",
+      "licenceRead": false,
+      "implication": "The page answered with a reCAPTCHA check. It was not bypassed, so no licence wording was read."
+    },
+    {
+      "id": "nmc.ug-curriculum-page-listing",
+      "title": "Other official NMC items listed on its UG Curriculum page",
+      "publisher": "National Medical Commission, India",
+      "pageRead": "https://nmc.org.in/page/information-desk-for-colleges-ug-curriculum",
+      "listed": [
+        "UG Curriculum Volumes I, II and III (the 2019 versions; the 2024 document says it revises them)",
+        "Roll Out Plan of UG Curriculum",
+        "Attitude, Ethics and Communication (AETCOM) book",
+        "Foundation Course for Undergraduate Medical Education (17.07.2019)",
+        "Competency Based Assessment Module for Undergraduate Medical Education (2019)"
+      ],
+      "licenceRead": false,
+      "implication": "Candidates for the next round; not downloaded."
+    }
+  ],
+  "notFound": [
+    "https://www.nmc.org.in/information-desk/for-colleges/ug-curriculum/ returned 'Page Not Found'. The working address is the /page/ one above.",
+    "https://nmc.org.in/page/terms-conditions returned 'Page Not Found'."
+  ]
+}
