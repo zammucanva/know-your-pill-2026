@@ -1,6 +1,14 @@
 {
   "_about": "Every document or book looked at for the academy registries, with what was actually done and read. Downloads are listed with their size. Downloaded files are kept outside the repository and are not committed. 'licenceRead' says whether the licence wording was read on the publisher's own page, not assumed.",
   "loggedOn": "2026-12-02",
+  "ownerDecisions": [
+    {
+      "date": "2026-12-02",
+      "question": "Does KYP count as non-commercial for licence purposes?",
+      "answer": "No, or unsure",
+      "effect": "Treated as not non-commercial. No reuse of CC BY-NC-SA material (OpenStax books, WHO publications). Reading for orientation is fine."
+    }
+  ],
   "downloads": [
     {
       "id": "nmc.cbme-2024",

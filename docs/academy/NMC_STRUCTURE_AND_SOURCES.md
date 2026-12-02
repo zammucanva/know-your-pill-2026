@@ -45,7 +45,7 @@ The downloaded files are kept outside the repository and are not committed.
 | NMC documents | Official Government of India publications. Reuse terms were **not** read: the terms page was not found |
 | NCBI Bookshelf / StatPearls | Not read: the page showed a reCAPTCHA check, which was not bypassed |
 
-Whether KYP counts as "non-commercial" is the owner's decision. Until it is made, nothing from the NC-SA books should be reused.
+**Owner decision (2026-12-02):** asked whether KYP counts as "non-commercial", the owner answered "No, or unsure". So KYP is treated as not non-commercial: nothing from CC BY-NC-SA material (the two OpenStax books, WHO publications under CC BY-NC-SA 3.0 IGO) is reused. Those sources may still be read for orientation. Only openly licensed material that allows commercial use, or material used under a written permission, can be reused. This stands until the owner says otherwise.
 
 ## Next
 
