@@ -58,9 +58,12 @@ describe("study mode IA — single top-level learning destination", () => {
     expect(hrefs).toEqual([
       "/learn",
       "/study",
+      "/pg-exams",
       "/drugs",
       "/interactions",
       "/psychiatry",
+      "/cardiology",
+      "/pediatrics",
       "/#substances",
       "/medicine",
       "/anatomy",
