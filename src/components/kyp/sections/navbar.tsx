@@ -43,6 +43,7 @@ const navGroups = [
     label: "Explore",
     items: [
       { href: "/psychiatry", label: "Psychiatry", description: "Disorders, courses and self-test" },
+      { href: "/cardiology", label: "Cardiology", description: "Curriculum outline, in development" },
       { href: "/#substances", label: "Substances", description: "Alcohol, opioids, cannabis and more" },
       // /medicine is the plain-language hub (patients and carers); the
       // Medication Library is the full clinical course for each drug.
