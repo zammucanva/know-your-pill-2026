@@ -98,6 +98,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/study/review",
     "/study/analytics",
     "/anatomy",
+    "/pediatrics",
     "/synapse-studio",
     "/ecg-lab",
     "/quiz",

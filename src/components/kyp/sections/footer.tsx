@@ -49,6 +49,7 @@ const footerLinks = [
     links: [
       { label: "Patient guides", href: "/medicine" },
       { label: "Psychiatry", href: "/psychiatry" },
+      { label: "Pediatrics (in development)", href: "/pediatrics" },
       { label: "Major Depressive Disorder", href: "/diseases/major-depressive-disorder" },
       { label: "Drug interactions", href: "/interactions" },
       { label: "Self-test questions", href: "/quiz" },
