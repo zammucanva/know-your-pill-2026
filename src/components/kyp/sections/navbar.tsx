@@ -28,6 +28,7 @@ import { cn } from "@/lib/utils";
 const primaryLinks = [
   { href: "/learn", label: "Learn" },
   { href: "/study", label: "Study Mode" },
+  { href: "/pg-exams", label: "PG Exams" },
   { href: "/drugs", label: "Medication Library" },
   // prefetch=false: /interactions is a client-side data engine whose
   // route bundle embeds the 145-drug registry (~1.5MB gzipped). The
