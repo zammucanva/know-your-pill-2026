@@ -61,6 +61,7 @@ describe("study mode IA — single top-level learning destination", () => {
       "/drugs",
       "/interactions",
       "/psychiatry",
+      "/cardiology",
       "/#substances",
       "/medicine",
       "/anatomy",
