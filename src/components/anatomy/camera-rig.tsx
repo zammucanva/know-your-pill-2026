@@ -10,6 +10,8 @@ import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { useCameraDistanceStore, ZOOM_LIMITS, type ZoomApi } from "@/lib/anatomy/store/camera-distance-store";
 import { brainCameraPositions } from "@/lib/anatomy/brain-registry";
 import { focusFraming } from "@/lib/anatomy/focus";
+import { displacedBounds, useDissectionStore } from "@/lib/anatomy/store/dissection-store";
+import { openedBounds } from "@/lib/anatomy/dissection/layout";
 
 const PRESET_POSITIONS: Record<ViewPreset, [number, number, number]> = {
   anterior: [0, 0.9, 3.6],
@@ -167,7 +169,8 @@ export function CameraRig() {
     const part = getPartById(focusTarget);
     if (!part) return;
 
-    const framing = focusFraming(part.bounds);
+    // While dissecting, look at where the part is drawn, not where it started.
+    const framing = focusFraming(displacedBounds(part.id, part.bounds));
     const center = new THREE.Vector3(...framing.center);
     const end = new THREE.Vector3(...framing.position);
 
@@ -185,6 +188,32 @@ export function CameraRig() {
     }
     return animateCamera(end, center, 600);
   }, [focusTarget, camera, reducedMotion, getPartById, invalidate, syncDistance, animateCamera]);
+
+  // ── Frame the dissection when it starts or the Frame button is pressed ──
+  const frameToken = useDissectionStore((s) => s.frameToken);
+  React.useEffect(() => {
+    const { active, catalogue, plan, rootId } = useDissectionStore.getState();
+    if (!frameToken || !active || !catalogue || !plan || !rootId) return;
+    // Frame it fully opened, so the view still fits when the slider is dragged all the way.
+    const box = openedBounds(catalogue, plan, rootId);
+    if (!box) return;
+    const framing = focusFraming(box);
+    const end = new THREE.Vector3(...framing.position);
+    const lookAt = new THREE.Vector3(...framing.center);
+    if (reducedMotion) {
+      camera.position.copy(end);
+      camera.lookAt(lookAt);
+      const controls = controlsRef.current;
+      if (controls) {
+        controls.target.copy(lookAt);
+        controls.update();
+      }
+      syncDistance();
+      invalidate();
+      return;
+    }
+    return animateCamera(end, lookAt, 800);
+  }, [frameToken, camera, reducedMotion, invalidate, syncDistance, animateCamera]);
 
   // ── Animate to brain position when Brain Mode is entered/exited ──
   React.useEffect(() => {

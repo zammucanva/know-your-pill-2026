@@ -19,6 +19,8 @@ import {
 import { createExplodedRaycast } from "@/lib/anatomy/exploded-raycast";
 import { partPresentation, type SelectionView } from "@/lib/anatomy/occlusion";
 import { useClearViewOfSelection } from "./use-clear-view";
+import { useDissectionRender } from "./use-dissection-render";
+import { useDissectionStore } from "@/lib/anatomy/store/dissection-store";
 
 const SYSTEM_COLORS: Record<string, string> = {
   skeletal: "#e8dfc4", muscular: "#9c3f38", cardiac: "#b96760", sensory: "#b0c8ce",
@@ -42,6 +44,8 @@ function pickablePart(e: ThreeEvent<MouseEvent | PointerEvent>): { id: string } 
     if (!part) continue;
     const look = partPresentation(part.id, selectedStructureId, selectionView, blockers);
     if (look.hidden || look.ghost) continue;
+    const dissect = useDissectionStore.getState().view;
+    if (dissect && (!dissect.scope.has(part.id) || dissect.hidden.has(part.id))) continue;
     return part;
   }
   return null;
@@ -66,6 +70,7 @@ export function AnatomyModel() {
   const selectionView = useAnatomyStore((s) => s.selectionView);
   const blockers = useAnatomyStore((s) => s.blockers);
   useClearViewOfSelection(atlas, geometries);
+  const dissection = useDissectionRender(atlas, geometries);
 
   // Atlas system ids and store ids are the same namespace (see SystemId in lib/anatomy/types.ts).
   const isSystemVisible = React.useCallback(
@@ -165,7 +170,13 @@ export function AnatomyModel() {
         }
         const color = SYSTEM_COLORS[sysId] ?? "#aebbb8";
         const offset = explodeOffsets.get(sysId) ?? [0, 0, 0];
-        const muscleData = (sysId === "muscular" && muscleExplodeData) ? muscleExplodeData : null;
+        // The muscles and the skeleton move part by part in the shader; every other system moves as a block.
+        const perPart: PerPart | null =
+          sysId === "muscular" && muscleExplodeData
+            ? { data: muscleExplodeData, levelRef: explodeLevelRef, versionRef: null }
+            : sysId === "skeletal" && dissection.offsets
+              ? { data: dissection.offsets, levelRef: dissection.levelRef, versionRef: dissection.version }
+              : null;
         return (
           <SystemMesh
             key={sysId}
@@ -180,7 +191,7 @@ export function AnatomyModel() {
             blockers={blockers}
             explodeOffset={offset}
             explodeLevelRef={explodeLevelRef}
-            muscleExplodeData={muscleData}
+            perPart={perPart}
             brainModeActive={brainModeActive}
             brainPreset={activeBrainPreset}
             onSelect={(partId) => selectStructure(partId)}
@@ -190,6 +201,14 @@ export function AnatomyModel() {
       })}
     </group>
   );
+}
+
+/** Per-part displacement for one system: direction x, y, z and distance per part, scaled by the level. */
+interface PerPart {
+  data: Float32Array<ArrayBuffer>;
+  levelRef: React.RefObject<{ value: number }>;
+  /** Goes up whenever `data` is rewritten in place; null when it never is. */
+  versionRef: React.RefObject<number> | null;
 }
 
 interface SystemMeshProps {
@@ -204,7 +223,7 @@ interface SystemMeshProps {
   blockers: ReadonlySet<string>;
   explodeOffset: [number, number, number];
   explodeLevelRef: React.RefObject<{ value: number }>;
-  muscleExplodeData: Float32Array<ArrayBuffer> | null;
+  perPart: PerPart | null;
   brainModeActive: boolean;
   brainPreset: string | null;
   onSelect: (partId: string) => void;
@@ -214,7 +233,7 @@ interface SystemMeshProps {
 function SystemMesh({
   systemId, geometry, parts, color, visible,
   selectedPartId, hoveredPartId, selectionView, blockers, explodeOffset, explodeLevelRef,
-  muscleExplodeData, brainModeActive, brainPreset,
+  perPart, brainModeActive, brainPreset,
   onSelect, onHover,
 }: SystemMeshProps) {
   const meshRef = React.useRef<THREE.Mesh | null>(null);
@@ -223,7 +242,9 @@ function SystemMesh({
 
   const partCount = parts.length;
   const textureWidth = THREE.MathUtils.ceilPowerOfTwo(partCount);
-  const hasPerPartExplode = !!muscleExplodeData;
+  const perPartData = perPart?.data ?? null;
+  const hasPerPartExplode = !!perPartData;
+  const dissect = useDissectionStore((st) => st.view);
 
   // ── Per-part state texture (visibility/selection/hover) ──────────
   //
@@ -255,13 +276,13 @@ function SystemMesh({
   // One texture per muscleExplodeData version, created inside the memo
   // factory (mutation allowed there) and disposed on replacement.
   const explodeTexture = React.useMemo<THREE.DataTexture | null>(() => {
-    if (!muscleExplodeData) return null;
+    if (!perPartData) return null;
     const tex = new THREE.DataTexture(
-      muscleExplodeData, textureWidth, 1, THREE.RGBAFormat, THREE.FloatType
+      perPartData, textureWidth, 1, THREE.RGBAFormat, THREE.FloatType
     );
     tex.needsUpdate = true;
     return tex;
-  }, [muscleExplodeData, textureWidth]);
+  }, [perPartData, textureWidth]);
 
   // ── GPU resource disposal ────────────────────────────────────────
   React.useEffect(() => {
@@ -288,14 +309,35 @@ function SystemMesh({
       // view, everything else is hidden). This is drawing state only and is rebuilt from scratch.
       const look = partPresentation(part.id, selectedPartId, selectionView, blockers);
       if (look.hidden) isVisible = 0;
+      // Dissection: only the dissected structure is drawn, minus what was hidden, and ghosted parts stay see-through.
+      let ghosted = look.ghost;
+      if (dissect) {
+        if (!dissect.scope.has(part.id) || dissect.hidden.has(part.id)) isVisible = 0;
+        if (dissect.ghost.has(part.id)) ghosted = true;
+      }
       data[idx] = isVisible;
       if (selectedPartId === part.id) data[idx + 1] = 1;
       if (hoveredPartId === part.id) data[idx + 2] = 1;
-      if (look.ghost) data[idx + 3] = 1;
+      if (ghosted) data[idx + 3] = 1;
     });
     tex.needsUpdate = true;
     invalidate();
-  }, [stateReady, parts, selectedPartId, hoveredPartId, selectionView, blockers, brainModeActive, brainPreset, systemId, invalidate]);
+  }, [stateReady, parts, selectedPartId, hoveredPartId, selectionView, blockers, dissect, brainModeActive, brainPreset, systemId, invalidate]);
+
+  // The offsets array is rewritten in place while dissecting; tell the GPU copy.
+  const uploadedVersion = React.useRef(0);
+  const explodeTextureRef = React.useRef<THREE.DataTexture | null>(null);
+  React.useEffect(() => {
+    explodeTextureRef.current = explodeTexture;
+  }, [explodeTexture]);
+  useFrame(() => {
+    const v = perPart?.versionRef?.current ?? 0;
+    const tex = explodeTextureRef.current;
+    if (tex && v !== uploadedVersion.current) {
+      uploadedVersion.current = v;
+      tex.needsUpdate = true;
+    }
+  }, -1);
 
   // ── Follow the shared eased explode level ────────────────────────
   useFrame(() => {
@@ -323,12 +365,12 @@ function SystemMesh({
   // The mesh is only mounted once visible and ready, hence those dependencies.
   React.useEffect(() => {
     const mesh = meshRef.current;
-    if (!mesh || !muscleExplodeData) return;
-    mesh.raycast = createExplodedRaycast(muscleExplodeData, explodeLevelRef);
+    if (!mesh || !perPart) return;
+    mesh.raycast = createExplodedRaycast(perPart.data, perPart.levelRef, perPart.versionRef ?? undefined);
     return () => {
       mesh.raycast = THREE.Mesh.prototype.raycast;
     };
-  }, [muscleExplodeData, explodeLevelRef, visible, stateReady]);
+  }, [perPart, visible, stateReady]);
 
   // ── Raycast handlers (typed) ─────────────────────────────────────
   const handleClick = React.useCallback((e: ThreeEvent<MouseEvent>) => {
@@ -404,7 +446,7 @@ function SystemMesh({
             // Shared uniform object: updating .value later updates every
             // compiled program that received this reference.
             shader.uniforms.uExplodeState = { value: explodeTexture };
-            shader.uniforms.uExplodeLevel = explodeLevelRef.current;
+            shader.uniforms.uExplodeLevel = perPart!.levelRef.current;
           }
           shader.vertexShader = shaderHeader + shader.vertexShader;
           shader.vertexShader = shader.vertexShader.replace("#include <begin_vertex>", vertexReplace);

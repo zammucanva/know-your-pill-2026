@@ -5,6 +5,8 @@ import dynamic from "next/dynamic";
 import { SystemsPanel } from "@/components/anatomy/panels/systems-panel";
 import { InspectorPanel } from "@/components/anatomy/panels/inspector-panel";
 import { ViewportToolbar, ExplodeControls } from "@/components/anatomy/panels/viewport-toolbar";
+import { DissectionControls } from "@/components/anatomy/panels/dissection-ui";
+import { useDissectionStore } from "@/lib/anatomy/store/dissection-store";
 import { ZoomControl } from "@/components/anatomy/panels/zoom-control";
 import { BrainModePanel, BrainModeToggle } from "@/components/anatomy/panels/brain-mode-panel";
 import { ModelStatusBadge } from "@/components/anatomy/panels/model-status-badge";
@@ -35,6 +37,7 @@ export function AnatomyWorkspace() {
   const [quality, setQuality] = React.useState<AtlasQuality>("full");
   React.useEffect(() => setQuality(atlasQuality()), []);
   useBrainDeepLink();
+  const dissecting = useDissectionStore((s) => s.active);
 
   return (
     <section aria-label="3D anatomy workspace" className="mx-auto w-full max-w-[96rem] px-4 pb-10 sm:px-6 lg:px-8">
@@ -70,7 +73,7 @@ export function AnatomyWorkspace() {
             </div>
           </div>
           {/* Below the canvas, not over it: the controls can never cover the model. */}
-          <ExplodeControls />
+          {dissecting ? <DissectionControls /> : <ExplodeControls />}
         </div>
 
         <div className="hidden min-h-0 lg:block">

@@ -12,12 +12,15 @@ import * as THREE from "three";
 export function createExplodedRaycast(
   /** Per part: direction x, y, z and distance. The same data the shader reads. */
   partOffsets: ArrayLike<number>,
-  level: { readonly current: { value: number } }
+  level: { readonly current: { value: number } },
+  /** Bumped whenever `partOffsets` is rewritten in place, so a cached copy is not reused after it changes. */
+  version?: { readonly current: number }
 ) {
-  let cache: { source: THREE.BufferGeometry; level: number; moved: THREE.BufferGeometry } | null = null;
+  let cache: { source: THREE.BufferGeometry; level: number; version: number; moved: THREE.BufferGeometry } | null = null;
 
   const displaced = (source: THREE.BufferGeometry, amount: number): THREE.BufferGeometry => {
-    if (cache && cache.source === source && cache.level === amount) return cache.moved;
+    const v = version?.current ?? 0;
+    if (cache && cache.source === source && cache.level === amount && cache.version === v) return cache.moved;
     const positions = source.getAttribute("position");
     const partIndex = source.getAttribute("partIndex");
     const out = new Float32Array(positions.count * 3);
@@ -34,7 +37,7 @@ export function createExplodedRaycast(
     moved.setIndex(source.getIndex());
     moved.computeBoundingBox();
     moved.computeBoundingSphere();
-    cache = { source, level: amount, moved };
+    cache = { source, level: amount, version: v, moved };
     return moved;
   };
 
