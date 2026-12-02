@@ -7,6 +7,7 @@ import { buildDrugStructuredData, drugPageUrl } from "@/lib/kyp/structured-data"
 
 import { Navbar } from "@/components/kyp/sections/navbar";
 import { Footer } from "@/components/kyp/sections/footer";
+import { DrugCardiology } from "@/components/kyp/cardiology/drug-cardiology";
 import { EmergencySection } from "@/components/kyp/sections/emergency-section";
 import { FloatingSearch } from "@/components/kyp/ui/floating-search";
 import { StickyLearningNav, LearningProgress } from "@/components/kyp/ui/sticky-learning-nav";
@@ -517,6 +518,8 @@ export default async function DrugPage({ params }: PageProps) {
             <LearningProgress items={navItems} drugSlug={drug.slug} />
           </Container>
         </Section>
+
+        <DrugCardiology drug={drug} />
 
         <TestUnderstandingCTA topic={drug.genericName} quizHref={`/quiz?drug=${drug.slug}`} />
 
