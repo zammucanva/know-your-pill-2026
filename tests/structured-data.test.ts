@@ -544,7 +544,7 @@ describe("structured-data — 18. sitemap covers exactly the real route inventor
     const urls = sitemap.map((e) => e.url);
     const expectedCount =
       2 + getAllTaxonomyClassIds().length + getAllDrugSlugs().length +
-      substancePages.length + diseases.length + 15;
+      substancePages.length + diseases.length + 20;
     expect(urls.length).toBe(expectedCount);
     expect(new Set(urls).size).toBe(urls.length); // unique — no duplicate URLs
 
@@ -552,6 +552,7 @@ describe("structured-data — 18. sitemap covers exactly the real route inventor
     const slugs = new Set(getAllDrugSlugs());
     const classIds = new Set(getAllTaxonomyClassIds());
     const staticRoutes = new Set(["/", "/drugs", "/learn", "/medicine", "/study",
+      "/pg-exams", "/pg-exams/neet-pg", "/pg-exams/inicet", "/pg-exams/usmle", "/pediatrics",
       "/study/mistakes", "/study/review", "/study/analytics", "/anatomy", "/synapse-studio", "/ecg-lab", "/quiz", "/quiz/custom",
       "/compare", "/compare/classes", "/interactions", "/legal/terms"]);
     for (const url of urls) {

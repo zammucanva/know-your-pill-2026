@@ -28,6 +28,7 @@ import { cn } from "@/lib/utils";
 const primaryLinks = [
   { href: "/learn", label: "Learn" },
   { href: "/study", label: "Study Mode" },
+  { href: "/pg-exams", label: "PG Exams" },
   { href: "/drugs", label: "Medication Library" },
   // prefetch=false: /interactions is a client-side data engine whose
   // route bundle embeds the 145-drug registry (~1.5MB gzipped). The
@@ -44,6 +45,7 @@ const navGroups = [
     items: [
       { href: "/psychiatry", label: "Psychiatry", description: "Disorders, courses and self-test" },
       { href: "/cardiology", label: "Cardiology", description: "Curriculum outline, in development" },
+      { href: "/pediatrics", label: "Pediatrics", description: "In development: curriculum outline" },
       { href: "/#substances", label: "Substances", description: "Alcohol, opioids, cannabis and more" },
       // /medicine is the plain-language hub (patients and carers); the
       // Medication Library is the full clinical course for each drug.
