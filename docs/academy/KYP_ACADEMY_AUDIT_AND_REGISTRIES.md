@@ -36,7 +36,7 @@ Untracked, read-only audit (not committed):
 
 ## 3. Registry B: curriculum
 - 26 subjects from the directive, labelled as **KYP's organisational years, not the official NMC phasing**.
-- 11 frameworks (NMC CBME, NMC GMER, NEET PG, WFME, WHO, USMLE, UK, AMC, MCCQE, EU, Middle East), **all "not-researched"**, no URL, no access date.
+- 11 frameworks (NMC CBME, NMC GMER, NEET PG, WFME, WHO, USMLE, UK, AMC, MCCQE, EU, Middle East). 10 are "not-researched" with no URL or date; NMC CBME is `landing-page-read` (section 5b).
 - 26 curriculum rows for the Indian CBME framework, all `unmapped`, with null official phase and null competency code.
 - Competency codes are never entered from memory or from a summary. They are copied verbatim from the official document by a person.
 
@@ -54,6 +54,12 @@ Subjects identified 26; verified mappings 0; frameworks identified 11, researche
 - **Duplicate-content audit:** not performed (for example DeepSeek MCQs versus existing banks, recovery package versus live content).
 - **Existing references audit:** editions in course provenance are listed as unverified, not checked.
 - **Itemised MCQ banks by subject:** only the total (1,650) is known.
+
+## 5b. NMC CBME landing page (read online 2026-12-02)
+- Old URL `www.nmc.org.in/information-desk/for-colleges/ug-curriculum/` now returns 404. Current page: `https://nmc.org.in/page/information-desk-for-colleges-ug-curriculum`.
+- Page notice: the competency based undergraduate curriculum is implemented from August 2019 (first-year batch); earlier batches continue the old curriculum. Listed documents: UG Curriculum Volumes I to III, roll-out plan, AETCOM, Foundation Course, Early Clinical Exposure, competency based assessment, alignment and integration, skill training, logbook, electives, pandemic and online-learning modules.
+- Rules and Regulations listing (`https://nmc.org.in/page/rules-regulations-rules-regulations-nmc`): "CBME Guideline dated 01.08.2023" (document 30), corrigenda 01.09.2023 and 03.10.2023, "CBME Curriculum 2024 dated 12.09.2024" (document 33), clarification 10.10.2024 (document 34). This confirms the brief's 12.09.2024 date as a listing entry.
+- **No PDF was opened or downloaded.** Phase and subject structure and competency codes are still unrecorded. Registry status for this framework is `landing-page-read`, not `structure-recorded`. Next: owner approval to download or read document 33 (name, source, size to be stated at that time).
 
 ## 6. Blockers
 1. **Downloads need explicit approval.** Each download requires the project owner's yes naming the file, source and size. No book has a confirmed open licence yet; licences must be read from the publisher page, not assumed.

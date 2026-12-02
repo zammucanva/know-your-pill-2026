@@ -54,6 +54,7 @@ export interface TextbookRecord {
 
 export type FrameworkStatus =
   | "not-researched"
+  | "landing-page-read" // official landing page read and its document links recorded; no document opened
   | "structure-recorded" // phase/subject structure read from the official document
   | "competencies-verified"; // per-competency codes copied verbatim by a person
 
@@ -138,6 +139,7 @@ export interface AcademyProgress {
   subjectsMappedVerified: number;
   frameworksIdentified: number;
   frameworksResearched: number;
+  frameworksLandingPageRead: number;
   textbooksIdentified: number;
   textbooksAcquired: number;
   textbooksRead: number;

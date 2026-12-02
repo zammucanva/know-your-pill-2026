@@ -59,11 +59,17 @@ describe("subject and framework registries", () => {
     ]) expect(names).toContain(n);
   });
 
-  test("no framework has been researched and none carries a URL or access date", () => {
+  test("only the NMC CBME landing page has been read; its structure is not recorded", () => {
     for (const f of CURRICULUM_FRAMEWORKS) {
-      expect(f.status).toBe("not-researched");
-      expect(f.sourceUrl).toBeNull();
-      expect(f.dateAccessed).toBeNull();
+      if (f.id === "fw.nmc-cbme") {
+        expect(f.status).toBe("landing-page-read");
+        expect(f.sourceUrl).toMatch(/^https:\/\/nmc\.org\.in\//);
+        expect(f.dateAccessed).toBe("2026-12-02");
+      } else {
+        expect(f.status).toBe("not-researched");
+        expect(f.sourceUrl).toBeNull();
+        expect(f.dateAccessed).toBeNull();
+      }
     }
   });
 
@@ -156,6 +162,7 @@ describe("production registry and progress", () => {
     expect(p.lessonsApproved).toBe(0);
     expect(p.subjectsMappedVerified).toBe(0);
     expect(p.frameworksResearched).toBe(0);
+    expect(p.frameworksLandingPageRead).toBe(1);
     expect(p.coursesAuthored).toBe(psychiatryCourses.length);
     expect(p.moduleOutlinesPlanned).toBe(24);
     expect(p.subjectsWithNoContent).toContain("Pathology");
