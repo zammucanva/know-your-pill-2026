@@ -18,3 +18,10 @@
 - Added `tests/cardiology-foundation.test.ts` (4 tests, passing; `tsc` reports no errors in cardiology files).
 - Added the documentation set in `docs/cardiology/`.
 - No routes, UI, database changes, drug entries, disease records, questions or visuals. No content is medically reviewed.
+
+## 2026-12-02: cardiology to medicine links
+- Added `src/lib/kyp/cardiology/links.ts`: links derived from the medicine records. A link exists only when a structured field (serious or common side effect, boxed warning, contraindication, monitoring) names a cardiac rhythm or ECG point. The record's own text is kept as evidence. All links are `record` basis and `unreviewed`.
+- Rhythm mentions connect to module 14 (Arrhythmias); ECG mentions connect to module 8 (ECG and Electrophysiology).
+- Module pages 8 and 14 list the medicines that mention the topic. A medicine page shows "Related in cardiology" only when its own record has such a mention.
+- Limits: the wording is "the record mentions", never a claim of risk. Matching is by keyword, so a mention such as tachycardia inside serotonin syndrome also links; the set needs a person's review before the "unreviewed" label is removed. No cardiology lesson text was written.
+- `tests/cardiology-links.test.ts` (5 tests).

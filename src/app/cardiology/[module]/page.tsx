@@ -7,6 +7,7 @@ import { Navbar } from "@/components/kyp/sections/navbar";
 import { Footer } from "@/components/kyp/sections/footer";
 import { Container } from "@/components/kyp/ui/container";
 import { CARDIO_MODULES, DISEASE_FAMILIES, getCardioModule } from "@/lib/kyp/cardiology";
+import { ModuleMedicines } from "@/components/kyp/cardiology/module-medicines";
 
 export const dynamicParams = false;
 
@@ -90,6 +91,8 @@ export default async function CardiologyModulePage({
                 </ul>
               </>
             )}
+
+            <ModuleMedicines moduleId={m.id} />
 
             <div className="mt-12 flex justify-between gap-4 text-sm">
               {prev ? (
