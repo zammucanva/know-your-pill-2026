@@ -103,6 +103,41 @@
       "implication": "Candidates for the next round; not downloaded."
     }
   ],
+  "textbookSearchRound1": {
+    "date": "2026-12-02",
+    "rule": "Only material whose licence allows commercial use (CC BY, CC BY-SA, CC0, public domain) or that has written permission may be reused. NC and ND are excluded. See ownerDecisions.",
+    "openstaxLicenceConfirmed": "Both OpenStax books state CC BY-NC-SA 4.0 on their own preface pages, and commercial use needs OpenStax permission. A web search summary said plain CC BY for Anatomy and Physiology 2e; the book's own page contradicts it, so the page is trusted. OpenStax offers a content reuse request form for commercial use.",
+    "openTextbookLibraryMedicine": {
+      "page": "https://open.umn.edu/opentextbooks/subjects/medicine",
+      "pagesRead": "1 and 2 of 14",
+      "coreMbbsSubjectTextbooksFound": 0,
+      "commercialUseAllowed": [
+        { "title": "Drugs quality control: Coursebook", "licence": "CC BY-SA", "fit": "pharmacy, close to pharmacology", "url": "https://open.umn.edu/opentextbooks/textbooks/drugs-quality-control-theoretical-foundation-and-practical-application-the-coursebook" },
+        { "title": "Nursing Pharmacology", "licence": "CC BY", "fit": "nursing level, not MBBS", "url": "https://open.umn.edu/opentextbooks/textbooks/nursing-pharmacology" }
+      ],
+      "excludedByNcOrNd": ["A Laboratory Guide to Clinical Hematology (CC BY-NC)", "Undergraduate Diagnostic Imaging Fundamentals (CC BY-NC-SA)"],
+      "note": "Licences are as the listing states them; each book's own page was not opened. Other items on these pages are nursing, health-professions or veterinary."
+    },
+    "openTextbookLibraryMedicinePages3to8": {
+      "pagesRead": "3 to 8 (the listing showed a banner saying locally cached content, so it may be a stored copy)",
+      "commercialUseAllowed": [
+        { "title": "Human Anatomy: Self-Assessment Review Questions", "licence": "CC BY", "subject": "anatomy", "url": "https://open.umn.edu/opentextbooks/textbooks/human-anatomy-self-assessment-review-questions" },
+        { "title": "Applied Human Anatomy", "licence": "CC BY", "subject": "anatomy", "url": "https://open.umn.edu/opentextbooks/textbooks/applied-human-anatomy" },
+        { "title": "Anatomy and Physiology Laboratory Manual for Nursing and Allied Health", "licence": "CC BY", "subject": "anatomy, physiology (nursing-oriented, partial fit)", "url": "https://open.umn.edu/opentextbooks/textbooks/anatomy-and-physiology-laboratory-manual-for-nursing-and-allied-health" },
+        { "title": "General Inpatient Management of Pediatric Diabetes Mellitus (Iowa Stead Family Children's Hospital)", "licence": "CC BY-SA", "subject": "paediatrics (one topic, a hospital guide)", "url": "https://open.umn.edu/opentextbooks/textbooks/general-inpatient-management-of-pediatric-diabetes-mellitus-at-university-of-iowa-stead-family-children-s-hospital" }
+      ],
+      "borderlineCcBy": ["Public Health in Pharmacy Practice: A Casebook", "Community interventions in obesity-related chronic diseases", "Medical Terminology for Healthcare Professions"],
+      "excludedByNcOrNd": ["Cell Biology, Genetics, and Biochemistry for Pre-Clinical Students (CC BY-NC-SA)", "Neuroscience for Pre-Clinical Students (CC BY-NC-SA)", "Cardiovascular Pathophysiology for Pre-Clinical Students (CC BY-NC-SA)", "Pulmonary Physiology for Pre-Clinical Students (CC BY-NC-SA)", "Epidemiology (CC BY-NC-SA)", "Urinalysis Atlas (CC BY-NC-SA)", "Human Reproduction (CC BY-NC)", "Drug Use and Misuse (CC BY-NC)"],
+      "note": "Listing licences only; each book's own page, and what edition and quality it is, still need checking. Nothing in pages 3 to 8 was CC0 or public domain. No physiology, biochemistry, pathology, microbiology or medicine textbook with a commercial-use licence was found."
+    },
+    "notYetChecked": [
+      "Open Textbook Library Medicine pages 9 to 14",
+      "NLM open-access book set (licence differs per book)",
+      "Public-domain and US-government sources",
+      "Virginia Tech pre-clinical series (a search summary said CC BY-NC-SA; not confirmed on the publisher page)",
+      "StatPearls: its terms forbid copying; no sign of an open licence"
+    ]
+  },
   "notFound": [
     "https://www.nmc.org.in/information-desk/for-colleges/ug-curriculum/ returned 'Page Not Found'. The working address is the /page/ one above.",
     "https://nmc.org.in/page/terms-conditions returned 'Page Not Found'."
