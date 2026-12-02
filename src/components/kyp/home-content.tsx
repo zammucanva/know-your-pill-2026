@@ -3,6 +3,7 @@ import { StatsSection } from "@/components/kyp/sections/stats-section";
 import { MedicationLibrarySection } from "@/components/kyp/sections/medication-library-section";
 import { SynapseStudioSection } from "@/components/kyp/sections/synapse-studio-section";
 import { SubstanceUseSection } from "@/components/kyp/sections/substance-use-section";
+import { PgExamsSection } from "@/components/kyp/sections/pg-exams-section";
 import { FaqSection } from "@/components/kyp/sections/faq-section";
 import { EmergencySection } from "@/components/kyp/sections/emergency-section";
 import { Footer } from "@/components/kyp/sections/footer";
@@ -44,6 +45,7 @@ export function HomeContent() {
         <MedicationLibrarySection />
         <SynapseStudioSection />
         <SubstanceUseSection />
+        <PgExamsSection />
         <FaqSection />
         <EmergencySection />
       </main>
