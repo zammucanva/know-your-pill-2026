@@ -114,7 +114,17 @@ describe("recognition in running text", () => {
   test("brand names are case-sensitive and disputed ones are left plain", () => {
     expect(links("a recital of symptoms")).toEqual([]);
     expect(links("Prozac").map((l) => l.slug)).toEqual(["fluoxetine"]);
-    expect(links("Mazetol and Zosert and Spravato and Symbyax")).toEqual([]);
+    expect(links("Spravato and Symbyax")).toEqual([]);
+  });
+
+  test("brands removed from the wrong record now point only at the right one", () => {
+    expect(links("Mazetol and Zosert").map((l) => l.slug)).toEqual(["carbamazepine", "sertraline"]);
+    for (const [brand, wrong] of [
+      ["Mazetol", "mirtazapine"], ["Zosert", "ziprasidone"], ["Xet", "sertraline"], ["Attentrol", "aripiprazole"],
+      ["Anxipar", "buspirone"], ["Clopram", "clomipramine"], ["Oxamine", "clomipramine"], ["Flutab", "fluoxetine"],
+      ["Zopi", "zopiclone"], ["Cital", "citalopram"],
+    ])
+      expect(names.some((n) => n.key === nameKey(brand) && n.slug === wrong)).toBe(false);
   });
 });
 
@@ -130,6 +140,7 @@ describe("universal search and medicine identity", () => {
   test("a disputed brand does not offer the disputed record", () => {
     for (const d of DISPUTED_NAMES)
       expect(top(d.name).items.map((i) => i.id)).not.toContain(`medication-${d.slug}`);
+    expect(top("Mazetol").items.map((i) => i.id)).not.toContain("medication-mirtazapine");
     expect(top("Mazetol").items[0].id).toBe("medication-carbamazepine");
     expect(top("Zosert").items[0].id).toBe("medication-sertraline");
   });

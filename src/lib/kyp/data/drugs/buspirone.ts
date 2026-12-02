@@ -16,7 +16,7 @@ export const buspirone: Drug = {
   /* ---- Identity ---- */
   slug: "buspirone",
   genericName: "Buspirone",
-  brandNames: ["Buspar", "Buspin / Anxipar (India)"],
+  brandNames: ["Buspar", "Buspin (India)"],
   drugClass: "azapirone",
   drugClassLabel: "Azapirone",
   drugClassFullName: "5-HT1A Partial Agonist Anxiolytic",

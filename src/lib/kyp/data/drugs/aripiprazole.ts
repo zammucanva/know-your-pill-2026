@@ -971,11 +971,6 @@ export const aripiprazole: Drug = {
     prescriptionStatus: "Schedule H",
     brands: [
       {
-        name: "Attentrol",
-        manufacturer: "Intas",
-        strengths: "5 mg, 10 mg, 15 mg, 20 mg, 30 mg",
-      },
-      {
         name: "Arip MT",
         manufacturer: "Sun Pharma",
         strengths: "5 mg, 10 mg, 15 mg, 20 mg, 30 mg",

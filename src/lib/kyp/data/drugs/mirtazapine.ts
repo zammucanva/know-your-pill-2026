@@ -1002,7 +1002,6 @@ export const mirtazapine: Drug = {
     brands: [
       { name: "Remeron", manufacturer: "Merck", strengths: "15mg, 30mg, 45mg", note: "Originator brand: available in metros, expensive" },
       { name: "Mirtaz", manufacturer: "Sun Pharma", strengths: "7.5mg, 15mg, 30mg, 45mg", note: "Most commonly prescribed generic mirtazapine in India" },
-      { name: "Mazetol", manufacturer: "Cipla", strengths: "15mg, 30mg" },
       { name: "Mirnite", manufacturer: "Intas", strengths: "7.5mg, 15mg, 30mg" },
       { name: "Mirtazapine", manufacturer: "Sun Pharma / Intas generic", strengths: "15mg, 30mg" },
     ],
@@ -1372,7 +1371,7 @@ export const mirtazapine: Drug = {
   /* Jan Aushadhi availability */
   janAushadhi: {
     available: false,
-    note: "Mirtazapine is NOT commonly available at Jan Aushadhi Kendras. Patients must purchase from private pharmacies. Generic versions (Mirtaz (Sun Pharma, Mirnite) Intas, Mazetol. Cipla) are moderately priced at ₹8–12 per 15mg tablet. Originator (Remeron. Merck) is more expensive at ₹20–30 per tablet. The lack of Jan Aushadhi availability limits mirtazapine use in resource-constrained settings.",
+    note: "Mirtazapine is NOT commonly available at Jan Aushadhi Kendras. Patients must purchase from private pharmacies. Generic versions (Mirtaz (Sun Pharma), Mirnite (Intas)) are moderately priced at ₹8–12 per 15mg tablet. Originator (Remeron. Merck) is more expensive at ₹20–30 per tablet. The lack of Jan Aushadhi availability limits mirtazapine use in resource-constrained settings.",
   },
 
   /* Restructured evidence sources — International vs Indian */
@@ -1912,7 +1911,7 @@ export const mirtazapine: Drug = {
       title: "Indian Context",
       description: "How is it actually used in Indian hospitals and palliative care?",
       sectionIds: ["indian-clinical", "decision-path", "common-mistakes"],
-      checkpoint: "You know the Indian brands (Mirtaz, Mirnite, Mazetol, Remeron), the moderate cost, the California Rocket Fuel TRD combination, and the common mistakes Indian interns make (reducing dose for drowsiness, missing agranulocytosis counselling).",
+      checkpoint: "You know the Indian brands (Mirtaz, Mirnite, Remeron), the moderate cost, the California Rocket Fuel TRD combination, and the common mistakes Indian interns make (reducing dose for drowsiness, missing agranulocytosis counselling).",
     },
     {
       number: 5,

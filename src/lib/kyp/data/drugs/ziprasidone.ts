@@ -771,7 +771,7 @@ export const ziprasidone: Drug = {
     prescriptionStatus: "Schedule H",
     brands: [
       {
-        name: "Zosert / Ziprasid (generic)",
+        name: "Ziprasid (generic)",
         manufacturer: "various",
         strengths: "40, 60 mg caps",
       },

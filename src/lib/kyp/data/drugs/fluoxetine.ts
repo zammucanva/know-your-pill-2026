@@ -1044,7 +1044,6 @@ export const fluoxetine: Drug = {
       { name: "Prodep", manufacturer: "Sun Pharma", strengths: "10mg, 20mg, 40mg" },
       { name: "Fludac", manufacturer: "Cipla", strengths: "10mg, 20mg, 40mg, 60mg" },
       { name: "Oxatin", manufacturer: "Lupin", strengths: "10mg, 20mg, 40mg" },
-      { name: "Flutab", manufacturer: "Alternative (generic)", strengths: "10mg, 20mg", note: "Lower-cost generic alternative available in many states" },
     ],
     typicalDoses:
       "Depression (adult): start 20mg OD morning, titrate to 40–60mg OD after 3–4 weeks. Depression (paediatric ≥8 yrs): start 10–20mg OD, max 20mg (child) / 60mg (adolescent). OCD (adult): 20–60mg OD; OCD (paediatric ≥7 yrs): start 10mg OD, titrate to 20–60mg. Bulimia nervosa: 60mg OD (target). Panic disorder: start 10mg OD (lower than depression due to activating effect), titrate to 20–60mg. PMDD: 20mg continuous or luteal-phase only. In Indian government hospitals, starting dose is usually 20mg OD (10mg in anxious or paediatric patients) due to limited follow-up capacity. Maximum: 80mg/day.",

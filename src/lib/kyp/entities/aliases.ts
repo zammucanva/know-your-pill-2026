@@ -14,18 +14,6 @@ export interface NameDecision {
 /** Brand strings that must NOT resolve to the record that lists them. */
 export const DISPUTED_NAMES: NameDecision[] = [
   {
-    name: "Mazetol",
-    slug: "mirtazapine",
-    basis:
-      "The carbamazepine record lists Mazetol, and retailer listings checked 2026-12-01 describe carbamazepine. Awaiting owner review of the mirtazapine record.",
-  },
-  {
-    name: "Zosert",
-    slug: "ziprasidone",
-    basis:
-      "The sertraline record lists Zosert, and retailer listings checked 2026-12-01 describe sertraline. Awaiting owner review of the ziprasidone record.",
-  },
-  {
     name: "Spravato",
     slug: "ketamine",
     basis: "The ketamine record itself calls it esketamine nasal spray, a separate product.",
