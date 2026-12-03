@@ -20,7 +20,7 @@ import { useModelLoadingStore } from "@/lib/anatomy/store/model-loading-store";
  *    renders an actionable card instead of a dead canvas
  */
 const DPR_BY_TIER = {
-  low: [0.75, 1.25] as [number, number],
+  low: [1, 1.5] as [number, number],
   medium: [1, 1.75] as [number, number],
   high: [1, 2] as [number, number],
 };
@@ -52,7 +52,7 @@ export function AnatomyCanvas() {
     <Canvas
       camera={{ position: [0, 0.9, 3.6], fov: BASE_FOV, near: 0.01, far: 100 }}
       gl={{
-        antialias: tier !== "low",
+        antialias: true,
         alpha: false,
         powerPreference: "high-performance",
       }}

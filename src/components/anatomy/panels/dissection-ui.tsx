@@ -165,9 +165,9 @@ function TreeRow({
   );
 }
 
-const STOPS: { label: string; level: number }[] = [
+const stopsFor = (partsLabel: string): { label: string; level: number }[] => [
   { label: "Assembled", level: LEVEL_STOPS.assembled },
-  { label: "Bones", level: LEVEL_STOPS.bones },
+  { label: partsLabel, level: LEVEL_STOPS.bones },
   { label: "Components", level: LEVEL_STOPS.components },
 ];
 
@@ -181,6 +181,9 @@ export function DissectionControls() {
   const frame = useDissectionStore((s) => s.frame);
   const exit = useDissectionStore((s) => s.exit);
   const plan = useDissectionStore((s) => s.plan);
+  const spec = useDissectionStore((s) => s.spec);
+  const noun = spec?.noun ?? "structure";
+  const STOPS = stopsFor(spec?.partsLabel ?? "Parts");
   const expanded = useDissectionStore((s) => s.expandedNodeIds);
   const node = useSelectedNode();
   const placed = node ? plan?.byNode.get(node.id) : undefined;
@@ -222,11 +225,11 @@ export function DissectionControls() {
           <button type="button" className={action} disabled={!node || !placed} onClick={() => node && reassemble(node.id)} title="Put the selected structure back in place">
             <Undo2 size={12} aria-hidden /> Reassemble selected
           </button>
-          <button type="button" className={action} disabled={!hasResidents} onClick={() => boneId && toggleExpanded(boneId)} aria-pressed={!!boneId && expanded.has(boneId)} title="Open the structures inside the selected bone (teeth, ossicles, sinuses)">
+          <button type="button" className={action} disabled={!hasResidents} onClick={() => boneId && toggleExpanded(boneId)} aria-pressed={!!boneId && expanded.has(boneId)} title="Open the structures held by the selected part (teeth, leaflets, papillary muscles, ...)">
             <FolderOpen size={12} aria-hidden /> {boneId && expanded.has(boneId) ? "Close contents" : "Open contents"}
           </button>
-          <button type="button" className={action} onClick={reassembleAll} title="Put every bone back in place">
-            <Undo2 size={12} aria-hidden /> Reassemble skull
+          <button type="button" className={action} onClick={reassembleAll} title="Put every part back in place">
+            <Undo2 size={12} aria-hidden /> Reassemble {noun}
           </button>
           <button type="button" className={action} onClick={frame} title="Frame the whole dissection">
             <Maximize2 size={12} aria-hidden /> Frame
@@ -243,6 +246,7 @@ export function DissectionControls() {
 /** Details of the selected structure, in the inspector while dissecting. */
 export function DissectionInfo() {
   const catalogue = useDissectionStore((s) => s.catalogue);
+  const noun = useDissectionStore((s) => s.spec?.noun ?? "structure");
   const node = useSelectedNode();
   if (!catalogue || !node) return null;
   const path = pathTo(catalogue, node.id);
@@ -251,7 +255,7 @@ export function DissectionInfo() {
   const row = "flex justify-between gap-3 text-xs";
   return (
     <section className="mb-5" aria-label="Dissection details">
-      <h3 className="kyp-label mb-2">Place in the skull</h3>
+      <h3 className="kyp-label mb-2">Place in the {noun}</h3>
       <p className="mb-2 text-xs text-[var(--muted-foreground)]">{path.map((n) => n.name).join(" › ")}</p>
       <dl className="space-y-1">
         {node.latinName && (

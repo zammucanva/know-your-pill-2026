@@ -36,6 +36,7 @@ function sideOfName(name: string): Side | undefined {
  * definition fails loudly instead of showing a structure that cannot be drawn.
  */
 export function buildCatalogue(atlas: CatalogueAtlas, def: CatalogueDefinition): Catalogue {
+  const partById = new Map(atlas.parts.map((p) => [p.id, p]));
   const partsByName = new Map<string, CatalogueAtlas["parts"]>();
   for (const p of atlas.parts) partsByName.set(p.name, [...(partsByName.get(p.name) ?? []), p]);
   const conceptById = new Map(atlas.concepts.map((c) => [c.id, c]));
@@ -44,7 +45,7 @@ export function buildCatalogue(atlas: CatalogueAtlas, def: CatalogueDefinition):
   const nodeOfPart = new Map<string, string>();
 
   for (const d of def.nodes) {
-    const node = materialise(d, partsByName, conceptById, def.source);
+    const node = materialise(d, partsByName, conceptById, partById, def.source);
     if (nodes.has(node.id)) throw new CatalogueError(`duplicate node id ${node.id}`);
     for (const partId of node.partIds) {
       if (nodeOfPart.has(partId)) throw new CatalogueError(`part ${partId} is used by two nodes`);
@@ -99,6 +100,7 @@ function materialise(
   d: NodeDefinition,
   partsByName: Map<string, CatalogueAtlas["parts"]>,
   conceptById: Map<string, CatalogueAtlas["concepts"][number]>,
+  partById: Map<string, CatalogueAtlas["parts"][number]>,
   source: string
 ): CatalogueNode {
   const base = {
@@ -111,9 +113,10 @@ function materialise(
     basis: d.basis ?? "",
     reviewed: false as const,
     latinName: d.latinName,
+    shell: d.shell ?? false,
   };
 
-  if (!d.partName) {
+  if (!d.partName && !d.conceptId) {
     if (!d.id || !d.name) throw new CatalogueError("a group needs an id and a name");
     return {
       ...base,
@@ -129,20 +132,29 @@ function materialise(
     };
   }
 
-  const matches = partsByName.get(d.partName) ?? [];
-  if (matches.length !== 1) {
-    throw new CatalogueError(`"${d.partName}" matches ${matches.length} atlas parts, expected exactly 1`);
+  let part: CatalogueAtlas["parts"][number];
+  if (d.conceptId) {
+    const c = conceptById.get(d.conceptId);
+    const only = c && c.elements.length === 1 ? partById.get(c.elements[0]) : undefined;
+    if (!c || !only) throw new CatalogueError(`concept ${d.conceptId} is missing or has more than one part`);
+    part = only;
+  } else {
+    const matches = partsByName.get(d.partName!) ?? [];
+    if (matches.length !== 1) {
+      throw new CatalogueError(`"${d.partName}" matches ${matches.length} atlas parts, expected exactly 1`);
+    }
+    part = matches[0];
   }
-  const part = matches[0];
   const concept = conceptById.get(part.conceptId);
   if (!concept || concept.elements.length !== 1) {
-    throw new CatalogueError(`"${d.partName}" is not a single-part concept`);
+    throw new CatalogueError(`"${d.partName ?? d.conceptId}" is not a single-part concept`);
   }
-  const side = d.side ?? sideOfName(d.partName) ?? null;
+  // An explicit null means the name's Left/Right are the structure's own sides, not the body's.
+  const side = d.side !== undefined ? d.side : sideOfName(part.name) ?? null;
   return {
     ...base,
     id: part.conceptId,
-    name: d.name ?? d.partName,
+    name: d.name ?? part.name,
     system: part.system,
     side,
     kind: "mesh",

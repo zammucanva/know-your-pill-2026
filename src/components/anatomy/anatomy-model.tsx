@@ -51,6 +51,13 @@ function pickablePart(e: ThreeEvent<MouseEvent | PointerEvent>): { id: string } 
   return null;
 }
 
+/** Surface finish per system: dry bone, damp muscle, glossy vessels and wet organs. */
+const SYSTEM_ROUGHNESS: Record<string, number> = {
+  skeletal: 0.6, muscular: 0.52, cardiac: 0.38, sensory: 0.3, arterial: 0.36, venous: 0.36, nervous: 0.45,
+  respiratory: 0.42, digestive: 0.4, urinary: 0.4, lymphatic: 0.5, endocrine: 0.42, reproductive: 0.42,
+  integumentary: 0.55, connective: 0.5, attachments: 0.5,
+};
+
 const SYSTEM_ORDER = [
   "integumentary", "connective", "muscular", "skeletal",
   "arterial", "venous", "cardiac", "respiratory",
@@ -133,11 +140,12 @@ export function AnatomyModel() {
     return result;
   }, [geometries, isSystemVisible, brainModeActive]);
 
-  // Compute per-part explode DataTexture data for the muscular system
+  // Compute per-part explode DataTexture data for the muscular system. Keyed on the muscular geometry
+  // itself, not the map: the map is republished whenever another system finishes loading, and a new array
+  // would not reach the shader, which keeps the texture it was compiled with.
+  const muscleSG = geometries?.get("muscular") ?? null;
   const muscleExplodeData = React.useMemo<Float32Array<ArrayBuffer> | null>(() => {
-    if (!geometries || !atlas || brainModeActive) return null;
-    const muscleSG = geometries.get("muscular");
-    if (!muscleSG) return null;
+    if (!muscleSG || !atlas || brainModeActive) return null;
     const conceptNames = new Map<string, string>();
     for (const c of atlas.concepts) conceptNames.set(c.id, c.name);
     const partCount = muscleSG.parts.length;
@@ -153,7 +161,7 @@ export function AnatomyModel() {
       data[idx + 3] = config.distance;
     });
     return data;
-  }, [geometries, atlas, brainModeActive]);
+  }, [muscleSG, atlas, brainModeActive]);
 
   if (error || !atlas) return null;
 
@@ -171,11 +179,12 @@ export function AnatomyModel() {
         const color = SYSTEM_COLORS[sysId] ?? "#aebbb8";
         const offset = explodeOffsets.get(sysId) ?? [0, 0, 0];
         // The muscles and the skeleton move part by part in the shader; every other system moves as a block.
+        const dissected = dissection.bySystem.get(sysId);
         const perPart: PerPart | null =
           sysId === "muscular" && muscleExplodeData
-            ? { data: muscleExplodeData, levelRef: explodeLevelRef, versionRef: null }
-            : sysId === "skeletal" && dissection.offsets
-              ? { data: dissection.offsets, levelRef: dissection.levelRef, versionRef: dissection.version }
+            ? { data: muscleExplodeData, levelRef: explodeLevelRef, versionRef: null, identityRef: null }
+            : dissected
+              ? { data: dissected.data, levelRef: dissected.levelRef, versionRef: dissected.versionRef, identityRef: dissected.identityRef }
               : null;
         return (
           <SystemMesh
@@ -209,6 +218,8 @@ interface PerPart {
   levelRef: React.RefObject<{ value: number }>;
   /** Goes up whenever `data` is rewritten in place; null when it never is. */
   versionRef: React.RefObject<number> | null;
+  /** True while every offset is zero (picking then skips the displaced copy). */
+  identityRef: React.RefObject<boolean> | null;
 }
 
 interface SystemMeshProps {
@@ -357,7 +368,7 @@ function SystemMesh({
   // muscles (whose vertex shader reads the per-part explode texture), so other systems read
   // garbage offsets and parts flew apart.
   const programCacheKey = React.useMemo(
-    () => () => (hasPerPartExplode ? "kyp-per-part-explode-v2" : "kyp-standard-v2"),
+    () => () => (hasPerPartExplode ? "kyp-per-part-explode-v3" : "kyp-standard-v3"),
     [hasPerPartExplode]
   );
 
@@ -366,7 +377,7 @@ function SystemMesh({
   React.useEffect(() => {
     const mesh = meshRef.current;
     if (!mesh || !perPart) return;
-    mesh.raycast = createExplodedRaycast(perPart.data, perPart.levelRef, perPart.versionRef ?? undefined);
+    mesh.raycast = createExplodedRaycast(perPart.data, perPart.levelRef, perPart.versionRef ?? undefined, perPart.identityRef ?? undefined);
     return () => {
       mesh.raycast = THREE.Mesh.prototype.raycast;
     };
@@ -433,7 +444,7 @@ function SystemMesh({
         ref={materialRef}
         color={color}
         metalness={0.04}
-        roughness={systemId === "skeletal" ? 0.62 : 0.42}
+        roughness={SYSTEM_ROUGHNESS[systemId] ?? 0.45}
         side={THREE.DoubleSide}
         customProgramCacheKey={programCacheKey}
         transparent={systemId === "integumentary"}
@@ -461,13 +472,14 @@ function SystemMesh({
             "#include <color_fragment>",
             `#include <color_fragment>\n` +
             `float tone = fract(sin(vPartId * 12.9898) * 43758.5453);\n` +
-            `diffuseColor.rgb *= 0.84 + 0.3 * tone;\n` +
+            `diffuseColor.rgb *= 0.92 + 0.16 * tone;\n` +
             `diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.08, 0.58, 0.53), vPartSelected * 0.75);\n` +
             `diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.95, 0.77, 0.36), vPartHovered * 0.4);\n` +
-            // Ghosted parts keep one pixel in four: see-through without sorting transparent meshes.
+            // Ghosted parts keep about 30% of their pixels, chosen by interleaved gradient noise: see-through
+            // without sorting transparent meshes, and without the regular grid a fixed pattern leaves.
             `if (vPartGhost > 0.5) {\n` +
-            `  vec2 cell = floor(gl_FragCoord.xy);\n` +
-            `  if (mod(cell.x, 2.0) > 0.5 || mod(cell.y, 2.0) > 0.5) discard;\n` +
+            `  float ign = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715))));\n` +
+            `  if (ign > 0.3) discard;\n` +
             `}`
           );
         }}

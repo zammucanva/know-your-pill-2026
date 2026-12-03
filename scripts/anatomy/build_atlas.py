@@ -7,6 +7,8 @@ detail, plus the existing BodyParts3D parts for the rest (urinary, sensory organ
 Reads the BodyParts3D parts to keep (urinary, sensory, body surface) from public/models, or from --bp3d (a copy of
 the original BodyParts3D atlas, recoverable from git history), and writes the hybrid atlas to public/models.
 --lite writes atlas-lite.json + body-lite-N.bin.gz for phones; run export_zanatomy.py with BUDGET_SCALE=0.4 for it.
+Chunks are packed by size; run repack_by_system.py afterwards so each chunk holds one system (the page downloads
+only the systems on screen).
 """
 import gzip
 import hashlib

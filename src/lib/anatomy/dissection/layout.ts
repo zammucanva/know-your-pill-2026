@@ -3,16 +3,19 @@
  *
  * Each structure is given a direction that makes anatomical sense (the frontal bone moves forward and
  * up, a left bone moves to the left, and so on) and is slid out along it until its box is clear of every
- * structure placed before it. The result depends only on the catalogue and its order, so the same
- * skull always opens the same way, and nothing can end up overlapping because the solver refuses to
+ * structure placed before it. The result depends only on the catalogue and its spec, so the same
+ * structure always opens the same way, and nothing can end up overlapping because the solver refuses to
  * stop until it is clear (or reports that it ran out of room).
  *
  * Two stages:
- *  - bones (stage 1) separate from each other;
- *  - residents (stage 2: teeth, ossicles, sinuses, air cells) first ride along with the bone that holds
- *    them, then slide out of it.
+ *  - movers (stage 1: the bones of the skull, the chambers of the heart) separate from each other;
+ *  - residents (stage 2: teeth, ossicles, valve leaflets, papillary muscles) first ride along with the
+ *    mover that holds them, then slide out of it.
+ *
+ * What is specific to one structure (which directions, in which order) lives in a DissectionSpec.
  */
 import type { Box, Catalogue, CatalogueNode } from "../catalogue/types";
+import type { DissectionSpec } from "./spec";
 
 export type Vec3 = [number, number, number];
 
@@ -26,9 +29,9 @@ export const MAX_TRAVEL = 0.45;
 export interface PlacedNode {
   nodeId: string;
   stage: 1 | 2;
-  /** Stage 1: the full displacement. Stage 2: displacement relative to where the holding bone ends up. */
+  /** Stage 1: the full displacement. Stage 2: displacement relative to where the holding mover ends up. */
   vector: Vec3;
-  /** The bone a stage 2 resident rides with. */
+  /** The mover a stage 2 resident rides with. */
   holder: string | null;
   /** The structure ran out of room before it was clear of everything. */
   cramped: boolean;
@@ -53,7 +56,7 @@ export function boxesOverlap(a: Box, b: Box, pad = 0): boolean {
   return true;
 }
 
-function normalise(v: Vec3): Vec3 {
+export function normalise(v: Vec3): Vec3 {
   const len = Math.hypot(v[0], v[1], v[2]) || 1;
   return [v[0] / len, v[1] / len, v[2] / len];
 }
@@ -82,85 +85,11 @@ export function slideClear(
   return { vector: add(origin, scale(d, MAX_TRAVEL)), clear: false };
 }
 
-const centre = (b: Box): Vec3 => [
+export const centre = (b: Box): Vec3 => [
   (b[0][0] + b[1][0]) / 2, (b[0][1] + b[1][1]) / 2, (b[0][2] + b[1][2]) / 2,
 ];
 
-/** A direction for a structure and how far to start sliding. Left-hand values; right is mirrored in x. */
-interface Seed {
-  dir: Vec3;
-  start: number;
-}
-
-/**
- * Skull bones: y is up, z is forward (the face), x is the body's left. The order is the placement
- * order: the sphenoid stays put and the rest open around it.
- */
-const BONE_SEEDS: [string, Seed][] = [
-  ["Sphenoid bone", { dir: [0, 0, 0], start: 0 }],
-  ["Occipital bone", { dir: [0, -0.2, -1], start: 0.03 }],
-  ["Frontal bone", { dir: [0, 0.35, 1], start: 0.03 }],
-  ["parietal bone", { dir: [1, 0.8, -0.1], start: 0.03 }],
-  ["temporal bone", { dir: [1, -0.15, -0.2], start: 0.03 }],
-  ["Ethmoid bone", { dir: [0, -0.3, 1], start: 0.03 }],
-  ["zygomatic bone", { dir: [1, 0, 0.6], start: 0.03 }],
-  ["maxilla", { dir: [0.6, -0.3, 1], start: 0.03 }],
-  ["palatine bone", { dir: [0.4, -0.8, 0.3], start: 0.03 }],
-  ["inferior nasal concha bone", { dir: [0.8, -0.6, 0.5], start: 0.03 }],
-  ["Vomer", { dir: [0, -1, 0.4], start: 0.03 }],
-  ["lacrimal bone", { dir: [1, 0.3, 0.7], start: 0.03 }],
-  ["nasal bone", { dir: [0.15, 0.6, 1], start: 0.03 }],
-  ["Mandible", { dir: [0, -1, 0.35], start: 0.06 }],
-  ["Hyoid bone", { dir: [0, -1, -0.1], start: 0.1 }],
-];
-
-const baseName = (n: CatalogueNode) => n.name.replace(/^(Left|Right) /, "");
-
-function seedFor(node: CatalogueNode): Seed | null {
-  const exact = BONE_SEEDS.find(([k]) => k === node.name)?.[1];
-  const sided = BONE_SEEDS.find(([k]) => k === baseName(node))?.[1];
-  const seed = exact ?? sided;
-  if (!seed) return null;
-  // Mirror to the right-hand side; a midline structure never moves sideways.
-  const x = node.side === "right" ? -Math.abs(seed.dir[0]) : node.side === "left" ? Math.abs(seed.dir[0]) : 0;
-  return { dir: [x, seed.dir[1], seed.dir[2]], start: seed.start };
-}
-
-/** The order in which bones are placed. */
-function boneOrder(cat: Catalogue): CatalogueNode[] {
-  const rank = (n: CatalogueNode) => {
-    const i = BONE_SEEDS.findIndex(([k]) => k === n.name || k === baseName(n));
-    return i < 0 ? 999 : i * 2 + (n.side === "right" ? 1 : 0);
-  };
-  return [...cat.nodes.values()]
-    .filter((n) => n.kind === "mesh" && !n.residesIn && seedFor(n))
-    .sort((a, b) => rank(a) - rank(b));
-}
-
-/**
- * Directions for residents, from where they sit relative to what holds them. Teeth fan out from the
- * middle of their arch, ossicles leave sideways, sinuses and air cells leave forward and up.
- */
-function residentSeed(node: CatalogueNode, holder: CatalogueNode, siblings: CatalogueNode[]): Seed {
-  const c = centre(node.bounds!);
-  if (node.classification === "Tooth") {
-    const arch = centre(boundsOfNodes(siblings));
-    const radial = normalise([c[0] - arch[0], 0, c[2] - arch[2]]);
-    const axial = node.name.includes(" upper ") ? -0.45 : 0.45;
-    return { dir: [radial[0], axial, radial[2]], start: 0.02 };
-  }
-  if (node.classification === "Auditory ossicle") {
-    return { dir: [node.side === "right" ? -1 : 1, -0.15, 0], start: 0.02 };
-  }
-  const x = node.side === "right" ? -0.4 : node.side === "left" ? 0.4 : 0;
-  if (/anterior/.test(node.name)) return { dir: [x, 0.4, 1], start: 0.02 };
-  if (/posterior/.test(node.name)) return { dir: [x, 0.4, -1], start: 0.02 };
-  if (/middle/.test(node.name)) return { dir: [x * 2, 1, 0.1], start: 0.02 };
-  void holder;
-  return { dir: [0, 0.6, 1], start: 0.02 };
-}
-
-function boundsOfNodes(nodes: CatalogueNode[]): Box {
+export function boundsOfNodes(nodes: readonly CatalogueNode[]): Box {
   const min: Vec3 = [Infinity, Infinity, Infinity];
   const max: Vec3 = [-Infinity, -Infinity, -Infinity];
   for (const n of nodes) {
@@ -172,16 +101,65 @@ function boundsOfNodes(nodes: CatalogueNode[]): Box {
   return [min, max];
 }
 
-export function planDissection(cat: Catalogue): DissectionPlan {
+/**
+ * Like slideClear, for a block of boxes that move together: slide until none of them overlaps an obstacle.
+ * Testing the member boxes (not one box around them all) matters for nested structures.
+ */
+export function slideClearMany(
+  boxes: readonly Box[],
+  dir: Vec3,
+  start: number,
+  obstacles: readonly Box[]
+): { vector: Vec3; clear: boolean } {
+  const d = normalise(dir);
+  for (let s = start; s <= MAX_TRAVEL; s += STEP) {
+    const v = scale(d, s);
+    if (!boxes.some((box) => obstacles.some((o) => boxesOverlap(shift(box, v), o, PADDING)))) {
+      return { vector: v, clear: true };
+    }
+  }
+  return { vector: scale(d, MAX_TRAVEL), clear: false };
+}
+
+/** Every mesh node at or below a node, in tree order. */
+function meshesUnder(cat: Catalogue, id: string): CatalogueNode[] {
+  const out: CatalogueNode[] = [];
+  const walk = (nid: string) => {
+    const n = cat.nodes.get(nid);
+    if (!n) return;
+    if (n.kind === "mesh") out.push(n);
+    n.childIds.forEach(walk);
+  };
+  walk(id);
+  return out;
+}
+
+export function planDissection(cat: Catalogue, spec: DissectionSpec): DissectionPlan {
   const placed: PlacedNode[] = [];
   const byNode = new Map<string, PlacedNode>();
   const final = new Map<string, Box>(); // boxes of everything placed, where it ends up
   const obstacles = () => [...final.values()];
+  /** Members of group movers: they ride with their group, then slide out at stage 2. */
+  const members: { node: CatalogueNode; holder: CatalogueNode }[] = [];
 
-  // Stage 1: bones open around the anchor.
-  for (const node of boneOrder(cat)) {
-    const seed = seedFor(node)!;
+  // Stage 1: movers open around the anchor (a mover with a zero direction stays put).
+  for (const { node, seed } of spec.movers(cat)) {
     const isAnchor = seed.dir[0] === 0 && seed.dir[1] === 0 && seed.dir[2] === 0;
+    if (node.kind === "group") {
+      const meshes = meshesUnder(cat, node.id);
+      const solid = meshes.filter((m) => !m.shell);
+      const result = isAnchor
+        ? { vector: [0, 0, 0] as Vec3, clear: true }
+        : slideClearMany(solid.map((m) => m.bounds!), seed.dir, seed.start, obstacles());
+      const p: PlacedNode = { nodeId: node.id, stage: 1, vector: result.vector, holder: null, cramped: !result.clear };
+      placed.push(p);
+      byNode.set(node.id, p);
+      for (const m of meshes) {
+        members.push({ node: m, holder: node });
+        if (!m.shell) final.set(m.id, shift(m.bounds!, result.vector));
+      }
+      continue;
+    }
     const result = isAnchor
       ? { vector: [0, 0, 0] as Vec3, clear: true }
       : slideClear(node.bounds!, seed.dir, seed.start, obstacles());
@@ -191,17 +169,30 @@ export function planDissection(cat: Catalogue): DissectionPlan {
     final.set(node.id, shift(node.bounds!, result.vector));
   }
 
-  // Stage 2: residents ride with their holder, then slide out of everything.
-  const residents = [...cat.nodes.values()].filter((n) => n.kind === "mesh" && n.residesIn);
-  const groupsOfHolder = new Map<string, CatalogueNode[]>();
-  for (const r of residents) groupsOfHolder.set(r.parentId ?? "", [...(groupsOfHolder.get(r.parentId ?? "") ?? []), r]);
+  // Stage 2: residents ride with their holder, then slide out of everything placed before them. A group's
+  // members first leave the obstacle list, so none of them is blocked by its own earlier place.
+  for (const m of members) final.delete(m.node.id);
+  const residents: { node: CatalogueNode; holder: CatalogueNode }[] = [
+    ...[...cat.nodes.values()]
+      .filter((n) => n.kind === "mesh" && n.residesIn)
+      .map((node) => ({ node, holder: cat.nodes.get(node.residesIn!)! })),
+    ...members,
+  ];
+  const siblingsOf = new Map<string, CatalogueNode[]>();
+  for (const r of residents) siblingsOf.set(r.node.parentId ?? "", [...(siblingsOf.get(r.node.parentId ?? "") ?? []), r.node]);
 
-  for (const node of residents) {
-    const holder = cat.nodes.get(node.residesIn!)!;
+  for (const { node, holder } of residents) {
     const holderPlan = byNode.get(holder.id);
-    if (!holderPlan) continue; // the holder has no layout: leave the resident with it
+    if (!holderPlan || byNode.has(node.id)) continue; // no layout for the holder, or already a mover
     const ride = holderPlan.vector;
-    const seed = residentSeed(node, holder, groupsOfHolder.get(node.parentId ?? "") ?? [node]);
+    if (node.shell) {
+      // Stays with its group and is not an obstacle to anything.
+      const p: PlacedNode = { nodeId: node.id, stage: 2, vector: [0, 0, 0], holder: holder.id, cramped: false };
+      placed.push(p);
+      byNode.set(node.id, p);
+      continue;
+    }
+    const seed = spec.residentSeed(node, holder, siblingsOf.get(node.parentId ?? "") ?? [node]);
     const result = slideClear(node.bounds!, seed.dir, seed.start, obstacles(), ride);
     const p: PlacedNode = {
       nodeId: node.id, stage: 2,
@@ -245,12 +236,14 @@ export function displacementOf(
   plan: DissectionPlan,
   nodeId: string,
   open1: (nodeId: string) => number,
-  open2: (nodeId: string) => number
+  open2: (nodeId: string) => number,
+  /** How far a resident rides with its holder; by default the holder's own openness. */
+  ride: (nodeId: string) => number = (id) => open1(plan.byNode.get(id)!.holder!)
 ): Vec3 {
   const p = plan.byNode.get(nodeId);
   if (!p) return [0, 0, 0];
   if (p.stage === 1) return scale(p.vector, open1(nodeId));
   const holder = plan.byNode.get(p.holder!);
-  const ride = holder ? scale(holder.vector, open1(p.holder!)) : ([0, 0, 0] as Vec3);
-  return add(ride, scale(p.vector, open2(nodeId)));
+  const carried = holder ? scale(holder.vector, ride(nodeId)) : ([0, 0, 0] as Vec3);
+  return add(carried, scale(p.vector, open2(nodeId)));
 }

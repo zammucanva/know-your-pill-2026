@@ -1,21 +1,20 @@
 import { describe, it, expect, beforeEach } from "bun:test";
 import atlas from "../../public/models/atlas.json";
-import { getSkullCatalogue } from "@/lib/anatomy/catalogue";
-import { planDissection, displacementOf } from "@/lib/anatomy/dissection/layout";
+import { getDissections } from "@/lib/anatomy/dissection/specs";
+import { displacementOf } from "@/lib/anatomy/dissection/layout";
 import { useDissectionStore, stageOpenness, boneOpenTarget, residentOpenTarget } from "@/lib/anatomy/store/dissection-store";
 import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { systems } from "@/lib/anatomy/systems";
 
-const cat = getSkullCatalogue(atlas);
-const plan = planDissection(cat);
+const entries = getDissections(atlas);
+const { catalogue: cat, plan } = entries.find((e) => e.spec.id === "skull")!;
 const part = (name: string) => [...cat.nodes.values()].find((n) => n.name === name)!.partIds[0];
 const node = (name: string) => [...cat.nodes.values()].find((n) => n.name === name)!;
 
 beforeEach(() => {
   useDissectionStore.getState().exit();
   useAnatomyStore.getState().reset();
-  useDissectionStore.setState({ catalogue: null, plan: null });
-  useDissectionStore.getState().setCatalogue(cat, plan);
+  useDissectionStore.getState().setEntries(entries);
 });
 
 describe("dissection store", () => {

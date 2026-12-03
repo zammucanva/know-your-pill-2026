@@ -25,6 +25,7 @@ const PRESET_POSITIONS: Record<ViewPreset, [number, number, number]> = {
 export function CameraRig() {
   const controlsRef = React.useRef<React.ComponentRef<typeof OrbitControls> | null>(null);
   const { camera, invalidate } = useThree();
+  const get = useThree((s) => s.get);
   const viewPreset = useCameraStore((s) => s.viewPreset);
   const focusTarget = useCameraStore((s) => s.focusTarget);
   const resetToken = useCameraStore((s) => s.resetToken);
@@ -65,8 +66,21 @@ export function CameraRig() {
 
   /** Keep the store's distance in sync with the actual camera. */
   const syncDistance = React.useCallback(() => {
-    setDistance(getCameraDistance());
-  }, [setDistance, getCameraDistance]);
+    const distance = getCameraDistance();
+    setDistance(distance);
+    // Keep the depth range tight around the model: surfaces a millimetre apart (a vessel on a muscle)
+    // then resolve cleanly instead of flickering, at any zoom.
+    const cam = get().camera;
+    if (cam instanceof THREE.PerspectiveCamera) {
+      const near = Math.max(0.005, distance * 0.04);
+      const far = Math.max(20, distance * 40);
+      if (Math.abs(near - cam.near) > cam.near * 0.02 || far !== cam.far) {
+        cam.near = near;
+        cam.far = far;
+        cam.updateProjectionMatrix();
+      }
+    }
+  }, [setDistance, getCameraDistance, get]);
 
   /** Set camera distance along the current viewing direction. */
   const zoomToDistance = React.useCallback((distance: number) => {
@@ -217,6 +231,9 @@ export function CameraRig() {
 
   // ── Animate to brain position when Brain Mode is entered/exited ──
   React.useEffect(() => {
+    // A dissection frames its own structure (above). Entering one leaves Brain Mode, and a `?focus=` link
+    // opens one on the first render; neither may be pulled back to the whole-body view here.
+    if (useDissectionStore.getState().active) return;
     const targetPos = brainModeActive
       ? brainCameraPositions["anterior"]
       : PRESET_POSITIONS["anterior"];
