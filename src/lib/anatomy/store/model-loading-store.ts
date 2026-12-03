@@ -33,6 +33,8 @@ interface ModelLoadingState {
   loaded: boolean;
   /** True once at least one system is on screen while the rest is still streaming in. */
   partial: boolean;
+  /** Systems being downloaded after the first view is ready (a system switched on later). Empty otherwise. */
+  loadingSystems: readonly string[];
   /**
    * Bumped by retry(). useAnatomyModel's load effect depends on this value,
    * so every increment re-runs the entire download + geometry pipeline
@@ -43,6 +45,7 @@ interface ModelLoadingState {
   setError: (s: string, category?: ModelErrorCategory) => void;
   setLoaded: (b: boolean) => void;
   setPartial: (b: boolean) => void;
+  setLoadingSystems: (ids: readonly string[]) => void;
   /**
    * Request a full reload: clears the error state, resets progress/loaded
    * and increments retryToken (which re-triggers the loader effect).
@@ -56,11 +59,14 @@ export const useModelLoadingStore = create<ModelLoadingState>((set) => ({
   errorCategory: "",
   loaded: false,
   partial: false,
+  loadingSystems: [],
   retryToken: 0,
   setProgress: (progress) => set({ progress }),
   setError: (error, category = "") => set({ error, errorCategory: category }),
   setLoaded: (loaded) => set({ loaded }),
   setPartial: (partial) => set({ partial }),
+  setLoadingSystems: (ids) =>
+    set((state) => (ids.length === 0 && state.loadingSystems.length === 0 ? state : { loadingSystems: ids })),
   retry: () =>
     set((state) => ({
       retryToken: state.retryToken + 1,
@@ -68,6 +74,7 @@ export const useModelLoadingStore = create<ModelLoadingState>((set) => ({
       errorCategory: "",
       loaded: false,
       partial: false,
+      loadingSystems: [],
       progress: 0,
     })),
 }));

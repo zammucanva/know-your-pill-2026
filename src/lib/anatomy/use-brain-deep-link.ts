@@ -4,6 +4,7 @@ import * as React from "react";
 import { useAtlasData } from "@/lib/hooks/use-atlas-data";
 import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { useCameraStore } from "@/lib/anatomy/store/camera-store";
+import { useDissectionStore } from "@/lib/anatomy/store/dissection-store";
 import { useModelLoadingStore } from "@/lib/anatomy/store/model-loading-store";
 import { brainStructureGroups } from "@/lib/anatomy/brain-registry";
 
@@ -29,6 +30,7 @@ export function useBrainDeepLink() {
       .filter((c): c is NonNullable<typeof c> => !!c)
       .sort((a, b) => b.elements.length - a.elements.length)[0];
     const partId = main?.elements[0];
+    useDissectionStore.getState().exit();
     useAnatomyStore.getState().enterBrainMode();
     if (partId) {
       useAnatomyStore.getState().selectStructure(partId);

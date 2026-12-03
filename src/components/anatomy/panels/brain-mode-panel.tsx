@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Brain, X, ChevronRight, ChevronUp, ChevronDown, Search } from "lucide-react";
 import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { useCameraStore } from "@/lib/anatomy/store/camera-store";
+import { useDissectionStore } from "@/lib/anatomy/store/dissection-store";
 import { useAtlasData } from "@/lib/hooks/use-atlas-data";
 import {
   brainPresets,
@@ -397,7 +398,13 @@ export function BrainModeToggle() {
   return (
     <button
       type="button"
-      onClick={brainModeActive ? exitBrainMode : enterBrainMode}
+      onClick={() => {
+        if (brainModeActive) return exitBrainMode();
+        // Brain Mode and a dissection each take over the viewport: close the dissection first, so its
+        // saved visibility is restored before Brain Mode saves its own.
+        useDissectionStore.getState().exit();
+        enterBrainMode();
+      }}
       aria-pressed={brainModeActive}
       className={cn(
         "inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-all duration-[var(--duration-base)] ease-[var(--ease-out-soft)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)]",

@@ -3,6 +3,7 @@ import full from "../../public/models/atlas.json";
 import lite from "../../public/models/atlas-lite.json";
 import { buildCatalogue, type CatalogueAtlas } from "@/lib/anatomy/catalogue/build";
 import { SKULL_CATALOGUE } from "@/lib/anatomy/catalogue/skull";
+import { SKULL_SPEC } from "@/lib/anatomy/dissection/specs/skull";
 import {
   PADDING, MAX_TRAVEL, boxesOverlap, displacementOf, planDissection, shift, slideClear, type Vec3,
 } from "@/lib/anatomy/dissection/layout";
@@ -27,7 +28,7 @@ describe.each([
   ["atlas-lite", lite],
 ])("skull dissection layout on %s", (_label, atlas) => {
   const cat = buildCatalogue(atlas as CatalogueAtlas, SKULL_CATALOGUE);
-  const plan = planDissection(cat);
+  const plan = planDissection(cat, SKULL_SPEC);
   const nodeOf = (id: string) => cat.nodes.get(id)!;
   const stage = (s: 1 | 2) => plan.placed.filter((p) => p.stage === s);
   const open = (a: number, b: number) => (id: string) => (plan.byNode.get(id)?.stage === 2 ? b : a);
@@ -40,7 +41,7 @@ describe.each([
   });
 
   it("is deterministic", () => {
-    expect(JSON.stringify(planDissection(cat).placed)).toBe(JSON.stringify(plan.placed));
+    expect(JSON.stringify(planDissection(cat, SKULL_SPEC).placed)).toBe(JSON.stringify(plan.placed));
   });
 
   it("leaves everything exactly where it started when closed", () => {

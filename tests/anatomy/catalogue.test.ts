@@ -50,7 +50,7 @@ describe.each([
       const cx = (n.bounds[0][0] + n.bounds[1][0]) / 2;
       if (n.side === "left") expect(cx, n.name).toBeGreaterThan(0);
       else if (n.side === "right") expect(cx, n.name).toBeLessThan(0);
-      else expect(Math.abs(cx), n.name).toBeLessThan(0.01);
+      else if (n.side === "midline") expect(Math.abs(cx), n.name).toBeLessThan(0.01);
     }
   });
 

@@ -14,7 +14,9 @@ export function createExplodedRaycast(
   partOffsets: ArrayLike<number>,
   level: { readonly current: { value: number } },
   /** Bumped whenever `partOffsets` is rewritten in place, so a cached copy is not reused after it changes. */
-  version?: { readonly current: number }
+  version?: { readonly current: number },
+  /** True while every offset is zero: the displaced copy is then skipped (it would copy the whole geometry). */
+  identity?: { readonly current: boolean }
 ) {
   let cache: { source: THREE.BufferGeometry; level: number; version: number; moved: THREE.BufferGeometry } | null = null;
 
@@ -43,7 +45,7 @@ export function createExplodedRaycast(
 
   return function raycast(this: THREE.Mesh, raycaster: THREE.Raycaster, intersects: THREE.Intersection[]) {
     const amount = level.current.value;
-    if (amount === 0) {
+    if (amount === 0 || identity?.current) {
       THREE.Mesh.prototype.raycast.call(this, raycaster, intersects);
       return;
     }

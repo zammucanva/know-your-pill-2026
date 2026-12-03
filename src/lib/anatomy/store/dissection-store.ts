@@ -4,12 +4,14 @@ import { create } from "zustand";
 import type { Catalogue } from "@/lib/anatomy/catalogue/types";
 import { partsUnder } from "@/lib/anatomy/catalogue/build";
 import { displacementOf, shift, type DissectionPlan, type Vec3 } from "@/lib/anatomy/dissection/layout";
+import type { DissectionSpec } from "@/lib/anatomy/dissection/spec";
+import type { DissectionEntry } from "@/lib/anatomy/dissection/specs";
 import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { useCameraStore } from "@/lib/anatomy/store/camera-store";
 import { systems } from "@/lib/anatomy/systems";
 import type { SystemId } from "@/lib/anatomy/types";
 
-/** The dissection slider: 0 assembled, 0.5 bones open, 1 residents (teeth, ossicles, sinuses) open too. */
+/** The dissection slider: 0 assembled, 0.5 parts open, 1 residents (teeth, leaflets, ...) open too. */
 export const LEVEL_STOPS = { assembled: 0, bones: 0.5, components: 1 } as const;
 
 export const stageOpenness = (level: number): { bones: number; residents: number } => ({
@@ -26,6 +28,10 @@ export interface DissectionView {
 }
 
 interface DissectionState {
+  /** Every structure that can be dissected, by its root node id. */
+  entries: ReadonlyMap<string, DissectionEntry>;
+  /** The structure being dissected (kept after exit so the closing animation can finish). */
+  spec: DissectionSpec | null;
   catalogue: Catalogue | null;
   plan: DissectionPlan | null;
   active: boolean;
@@ -49,7 +55,7 @@ interface DissectionState {
   /** Bumped to ask the camera to frame the dissection. */
   frameToken: number;
 
-  setCatalogue: (catalogue: Catalogue, plan: DissectionPlan) => void;
+  setEntries: (entries: readonly DissectionEntry[]) => void;
   enter: (rootId: string) => void;
   exit: () => void;
   setLevel: (level: number) => void;
@@ -81,6 +87,13 @@ export function residentOpenTarget(s: Targets, plan: DissectionPlan, id: string)
   if (s.reassembledNodeIds.has(id) || (holder && s.reassembledNodeIds.has(holder))) return 0;
   return holder && s.expandedNodeIds.has(holder) ? 1 : stageOpenness(s.level).residents;
 }
+/** How far a resident rides with its holder: the holder's openness, unless the resident itself was put back. */
+export function rideOpenTarget(s: Targets, plan: DissectionPlan, id: string): number {
+  const holder = plan.byNode.get(id)?.holder;
+  if (!holder || s.reassembledNodeIds.has(id)) return 0;
+  return boneOpenTarget(s, holder);
+}
+
 const flip = (set: ReadonlySet<string>, id: string): ReadonlySet<string> => {
   const next = new Set(set);
   if (!next.delete(id)) next.add(id);
@@ -110,6 +123,8 @@ export const useDissectionStore = create<DissectionState>((set, get) => {
   };
 
   return {
+    entries: new Map(),
+    spec: null,
     catalogue: null,
     plan: null,
     active: false,
@@ -121,27 +136,36 @@ export const useDissectionStore = create<DissectionState>((set, get) => {
     isolatedNodeId: null,
     reassembledNodeIds: NONE,
     expandedNodeIds: NONE,
-    openRows: new Set(["group:skeleton", "group:skull", "group:neurocranium", "group:viscerocranium"]),
+    openRows: NONE,
     savedVisibility: null,
     view: null,
     frameToken: 0,
 
-    setCatalogue: (catalogue, plan) => {
-      if (get().catalogue === catalogue) return;
-      update({ catalogue, plan });
+    setEntries: (entries) => {
+      const map = new Map(entries.map((e) => [e.spec.rootId, e]));
+      const same = map.size === get().entries.size && [...map].every(([k, v]) => get().entries.get(k) === v);
+      if (!same) set({ entries: map });
     },
 
     enter: (rootId) => {
       const s = get();
-      if (!s.catalogue || s.active) return;
+      const entry = s.entries.get(rootId);
+      if (!entry || s.active) return;
       const anatomy = useAnatomyStore.getState();
       // Brain Mode and dissection each take over the viewport, so only one can run.
       if (anatomy.brainModeActive) anatomy.exitBrainMode();
+      // The whole-body explode would stack on the part-by-part offsets.
+      useCameraStore.getState().setExplodeLevel(0);
+      // Show only the systems this structure is made of.
+      const shown = new Set<string>();
+      for (const n of entry.catalogue.nodes.values()) if (n.kind === "mesh") shown.add(n.system);
       const before = { ...useAnatomyStore.getState().systemVisibility };
-      for (const sys of systems) useAnatomyStore.getState().setSystemVisible(sys.id, sys.id === "skeletal");
+      for (const sys of systems) useAnatomyStore.getState().setSystemVisible(sys.id, shown.has(sys.id));
       useAnatomyStore.getState().selectStructure(null);
       update({
+        spec: entry.spec, catalogue: entry.catalogue, plan: entry.plan,
         active: true, rootId, level: 0, savedVisibility: before, selectedNodeId: rootId,
+        openRows: new Set(entry.spec.openRows),
         hiddenNodeIds: NONE, ghostNodeIds: NONE, isolatedNodeId: null,
         reassembledNodeIds: NONE, expandedNodeIds: NONE, frameToken: s.frameToken + 1,
       });
@@ -195,7 +219,13 @@ export const useDissectionStore = create<DissectionState>((set, get) => {
       const nodeId = s.catalogue.nodeOfPart.get(partId);
       if (!nodeId) return [0, 0, 0];
       const plan = s.plan;
-      return displacementOf(plan, nodeId, (id) => boneOpenTarget(s, id), (id) => residentOpenTarget(s, plan, id));
+      return displacementOf(
+        plan,
+        nodeId,
+        (id) => boneOpenTarget(s, id),
+        (id) => residentOpenTarget(s, plan, id),
+        (id) => rideOpenTarget(s, plan, id)
+      );
     },
   };
 });

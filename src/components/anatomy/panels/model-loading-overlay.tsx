@@ -6,6 +6,7 @@ import {
   useModelLoadingStore,
   type ModelErrorCategory,
 } from "@/lib/anatomy/store/model-loading-store";
+import { systems } from "@/lib/anatomy/systems";
 
 /** Short labels shown in the error card's category badge. */
 const CATEGORY_LABELS: Record<ModelErrorCategory, string> = {
@@ -42,8 +43,21 @@ export function ModelLoadingOverlay() {
   const loaded = useModelLoadingStore((s) => s.loaded);
   const partial = useModelLoadingStore((s) => s.partial);
   const retry = useModelLoadingStore((s) => s.retry);
+  const loadingSystems = useModelLoadingStore((s) => s.loadingSystems);
 
-  if (loaded) return null;
+  // A system switched on after the first view is downloading: a small chip, the model stays usable.
+  if (loaded) {
+    if (loadingSystems.length === 0) return null;
+    const names = loadingSystems.map((id) => systems.find((s) => s.id === id)?.name ?? id);
+    return (
+      <div
+        role="status"
+        className="pointer-events-none absolute left-1/2 top-16 z-20 -translate-x-1/2 rounded-full border border-[var(--border)] bg-[var(--card)]/90 px-3 py-1 text-[11px] font-medium text-[var(--muted-foreground)] shadow-[var(--shadow-soft)] backdrop-blur"
+      >
+        Loading {names.join(", ").toLowerCase()}… {progress}%
+      </div>
+    );
+  }
 
   // Part of the body is already on screen: keep it usable and show a small progress chip.
   if (partial && !error) {

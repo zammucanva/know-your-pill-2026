@@ -51,7 +51,7 @@ export function SystemsPanel({ onStructurePicked }: { onStructurePicked?: () => 
   );
   const searching = query.trim().length > 0;
   const dissecting = useDissectionStore((s) => s.active);
-  const canDissect = useDissectionStore((s) => !!s.catalogue);
+  const dissectionEntries = useDissectionStore((s) => s.entries);
   const enterDissection = useDissectionStore((s) => s.enter);
 
   // A search result may sit in a hidden system, so show that system and fly to it.
@@ -203,17 +203,19 @@ export function SystemsPanel({ onStructurePicked }: { onStructurePicked?: () => 
                 Show all
               </button>
             </div>
-            <button
-              type="button"
-              disabled={!canDissect}
-              onClick={() => {
-                enterDissection("group:skull");
-                onStructurePicked?.();
-              }}
-              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-lg bg-[var(--brand)] px-2 py-2 text-xs font-semibold text-[var(--primary-foreground)] shadow-[var(--shadow-soft)] transition-all hover:shadow-[var(--shadow-glow)] disabled:opacity-40"
-            >
-              Dissect the skull
-            </button>
+            {[...dissectionEntries.values()].map(({ spec }) => (
+              <button
+                key={spec.id}
+                type="button"
+                onClick={() => {
+                  enterDissection(spec.rootId);
+                  onStructurePicked?.();
+                }}
+                className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-lg bg-[var(--brand)] px-2 py-2 text-xs font-semibold text-[var(--primary-foreground)] shadow-[var(--shadow-soft)] transition-all hover:shadow-[var(--shadow-glow)]"
+              >
+                Dissect the {spec.noun}
+              </button>
+            ))}
           </div>
 
           {/* Section: Structures of the selected system */}

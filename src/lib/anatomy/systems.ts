@@ -24,7 +24,8 @@ export const systems: AnatomicalSystem[] = [
     description:
       "Skeletal muscles generate movement by pulling on their attachments. Together with tendons, they move joints and stabilize posture.",
     color: "#a85b50",
-    defaultVisible: true,
+    // Hidden at first: the muscles cover the organs and are about 7.5 MB of the first download. One tap shows them.
+    defaultVisible: false,
     icon: "Dumbbell",
   },
   {
@@ -51,7 +52,7 @@ export const systems: AnatomicalSystem[] = [
     description:
       "Arteries carry blood away from the heart to supply tissues or, in the pulmonary circuit, to the lungs.",
     color: "#c05245",
-    defaultVisible: true,
+    defaultVisible: false,
     icon: "ArrowUpRight",
   },
   {
@@ -60,7 +61,7 @@ export const systems: AnatomicalSystem[] = [
     description:
       "Veins return blood toward the heart. Superficial and deep networks collect blood from the tissues.",
     color: "#527c9f",
-    defaultVisible: true,
+    defaultVisible: false,
     icon: "ArrowDownRight",
   },
   {
@@ -69,7 +70,7 @@ export const systems: AnatomicalSystem[] = [
     description:
       "The brain, spinal cord, and peripheral nerves carry and process signals. They support sensation, movement, coordination, and automatic regulation.",
     color: "#d8b565",
-    defaultVisible: true,
+    defaultVisible: false,
     icon: "Brain",
   },
   {
@@ -105,7 +106,7 @@ export const systems: AnatomicalSystem[] = [
     description:
       "Lymphatic vessels return excess tissue fluid to the circulation. Lymph nodes support immune surveillance.",
     color: "#879f7c",
-    defaultVisible: true,
+    defaultVisible: false,
     icon: "Shield",
   },
   {

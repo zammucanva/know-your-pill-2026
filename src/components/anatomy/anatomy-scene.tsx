@@ -5,6 +5,7 @@ import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { useTheme } from "next-themes";
 import { CameraRig } from "./camera-rig";
 import { AnatomyModel } from "./anatomy-model";
+import { SceneLighting } from "./scene-lighting";
 
 /**
  * Studio backdrop colors per theme — hex approximations of the KYP token
@@ -43,11 +44,8 @@ export function AnatomyScene() {
 
       <CameraRig />
 
-      {/* Lighting — neutral, even, clinical */}
-      <ambientLight intensity={0.6} />
-      <directionalLight position={[3, 5, 4]} intensity={0.8} castShadow />
-      <directionalLight position={[-3, 2, -4]} intensity={0.3} />
-      <hemisphereLight args={["#ffffff", "#a7acb2", 0.5]} />
+      {/* Studio lighting: soft environment plus key, fill and rim (see scene-lighting.tsx) */}
+      <SceneLighting />
 
       {/* The real BodyParts3D anatomical model */}
       <AnatomyModel />

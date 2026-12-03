@@ -51,12 +51,21 @@ export interface CatalogueNode {
   basis: string;
   /** Text here has not been checked by a qualified medical reviewer. */
   reviewed: false;
+  /**
+   * A shell or an overlapping duplicate (white matter around the cortex, a combined nucleus that repeats its
+   * parts). It moves with its group, never slides out on its own, and is left out of overlap checks.
+   */
+  shell: boolean;
 }
 
 /** What a catalogue definition says about one node, before it is matched to the atlas. */
 export interface NodeDefinition {
   /** Exact atlas part name for a mesh node; absent for a group. */
   partName?: string;
+  /** Or the atlas concept id, for a mesh node (its single part is used). */
+  conceptId?: string;
+  /** See CatalogueNode.shell. */
+  shell?: boolean;
   /** Display name, if different from the atlas name. */
   name?: string;
   /** Required for a group; for a mesh node it is taken from the atlas concept. */
@@ -66,7 +75,8 @@ export interface NodeDefinition {
   relation?: Relation;
   classification?: string;
   residesIn?: string;
-  side?: Side;
+  /** A body side, "midline", or null for a structure whose names use its own sides (the heart's). */
+  side?: Side | null;
   region: string;
   basis?: string;
 }
