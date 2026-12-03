@@ -4,7 +4,7 @@ import * as React from "react";
 import dynamic from "next/dynamic";
 import { SystemsPanel } from "@/components/anatomy/panels/systems-panel";
 import { InspectorPanel } from "@/components/anatomy/panels/inspector-panel";
-import { ViewportToolbar } from "@/components/anatomy/panels/viewport-toolbar";
+import { ViewportToolbar, ExplodeControls } from "@/components/anatomy/panels/viewport-toolbar";
 import { ZoomControl } from "@/components/anatomy/panels/zoom-control";
 import { BrainModePanel, BrainModeToggle } from "@/components/anatomy/panels/brain-mode-panel";
 import { ModelStatusBadge } from "@/components/anatomy/panels/model-status-badge";
@@ -52,21 +52,25 @@ export function AnatomyWorkspace() {
         </div>
 
         <div
-          className="relative h-[68dvh] min-h-[26rem] overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--viewport-backdrop)] shadow-[var(--shadow-soft)] lg:h-auto lg:min-h-0"
+          className="flex h-[72dvh] min-h-[28rem] flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--viewport-backdrop)] shadow-[var(--shadow-soft)] lg:h-auto lg:min-h-0"
           role="region"
           aria-label="3D anatomy viewport"
         >
-          <div className="absolute inset-0">
-            <AnatomyCanvas />
+          <div className="relative min-h-0 flex-1">
+            <div className="absolute inset-0">
+              <AnatomyCanvas />
+            </div>
+            {/* Chrome layer: pointer-events-none so hover, click, drag and wheel reach the canvas
+                underneath; each control below opts back in with pointer-events-auto. */}
+            <div className="pointer-events-none absolute inset-0">
+              <ModelLoadingOverlay />
+              <ViewportToolbar />
+              <BrainModePanel />
+              <ZoomControl />
+            </div>
           </div>
-          {/* Chrome layer: pointer-events-none so hover, click, drag and wheel reach the canvas
-              underneath; each control below opts back in with pointer-events-auto. */}
-          <div className="pointer-events-none absolute inset-0">
-            <ModelLoadingOverlay />
-            <ViewportToolbar />
-            <BrainModePanel />
-            <ZoomControl />
-          </div>
+          {/* Below the canvas, not over it: the controls can never cover the model. */}
+          <ExplodeControls />
         </div>
 
         <div className="hidden min-h-0 lg:block">

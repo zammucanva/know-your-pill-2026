@@ -3,6 +3,9 @@
 import { create } from "zustand";
 import type { SystemId } from "@/lib/anatomy/types";
 import { systems } from "@/lib/anatomy/systems";
+import type { SelectionView } from "@/lib/anatomy/occlusion";
+
+const NO_BLOCKERS: ReadonlySet<string> = new Set();
 
 /**
  * Anatomy store — the single source of truth for:
@@ -26,9 +29,15 @@ interface AnatomyState {
   activeBrainPreset: string | null;
   /** Saved visibility state before entering Brain Mode (for restoration) */
   savedVisibility: Record<SystemId, boolean> | null;
+  /** How the surroundings of the selected structure are drawn: ghosted, hidden, or everything else hidden. */
+  selectionView: SelectionView;
+  /** Parts standing between the camera and the selected structure. Drawing state only; empty when nothing is selected. */
+  blockers: ReadonlySet<string>;
 
   selectSystem: (id: SystemId | null) => void;
   selectStructure: (id: string | null) => void;
+  setSelectionView: (view: SelectionView) => void;
+  setBlockers: (ids: ReadonlySet<string>) => void;
   setHovered: (id: string | null) => void;
   toggleSystem: (id: SystemId) => void;
   setSystemVisible: (id: SystemId, visible: boolean) => void;
@@ -57,11 +66,17 @@ export const useAnatomyStore = create<AnatomyState>((set) => ({
   brainModeActive: false,
   activeBrainPreset: null,
   savedVisibility: null,
+  selectionView: "ghost",
+  blockers: NO_BLOCKERS,
 
   selectSystem: (id) =>
-    set({ selectedSystemId: id, selectedStructureId: null }),
+    set({ selectedSystemId: id, selectedStructureId: null, blockers: NO_BLOCKERS }),
 
-  selectStructure: (id) => set({ selectedStructureId: id }),
+  selectStructure: (id) => set({ selectedStructureId: id, blockers: NO_BLOCKERS }),
+
+  setSelectionView: (selectionView) => set({ selectionView }),
+
+  setBlockers: (blockers) => set({ blockers }),
 
   setHovered: (id) => set({ hoveredStructureId: id }),
 
@@ -112,6 +127,7 @@ export const useAnatomyStore = create<AnatomyState>((set) => ({
       brainModeActive: false,
       activeBrainPreset: null,
       savedVisibility: null,
+      blockers: NO_BLOCKERS,
     }),
 
   enterBrainMode: () =>
@@ -141,6 +157,7 @@ export const useAnatomyStore = create<AnatomyState>((set) => ({
       savedVisibility: null,
       selectedSystemId: null,
       selectedStructureId: null,
+      blockers: NO_BLOCKERS,
     })),
 
   setBrainPreset: (presetId) =>

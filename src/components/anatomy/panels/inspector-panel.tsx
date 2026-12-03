@@ -15,6 +15,8 @@ import {
   resolveDrugLinks, resolveDisorderLinks, resolveNeurotransmitterLinks, type LearningLink,
 } from "@/lib/anatomy/kyp-links";
 import { getNormalizedSystem, getNormalizationOverride } from "@/lib/anatomy/kyp-normalization";
+import type { SelectionView } from "@/lib/anatomy/occlusion";
+import { cn } from "@/lib/utils";
 
 /**
  * InspectorPanel — right sidebar (KYP 2026 card styling).
@@ -125,6 +127,7 @@ export function InspectorPanel() {
           <Activity size={12} />
           Focus camera on this structure
         </button>
+        <SurroundingsControl />
       </div>
 
       {/* Body — scrollable */}
@@ -292,6 +295,42 @@ function KypLinkGroup({ label, items }: { label: string; items: LearningLink[] }
           </li>
         ))}
       </ul>
+    </div>
+  );
+}
+
+const SURROUNDINGS: { id: SelectionView; label: string; hint: string }[] = [
+  { id: "ghost", label: "Ghost", hint: "Make what is in front of it see-through" },
+  { id: "hide", label: "Hide", hint: "Hide only what is in front of it" },
+  { id: "isolate", label: "Isolate", hint: "Show only this structure" },
+];
+
+/** How the anatomy around the selected structure is drawn. Reversible: clearing the selection restores it. */
+function SurroundingsControl() {
+  const view = useAnatomyStore((s) => s.selectionView);
+  const setView = useAnatomyStore((s) => s.setSelectionView);
+  return (
+    <div className="mt-2.5" role="group" aria-label="Surroundings of the selected structure">
+      <p className="kyp-label mb-1">Surroundings</p>
+      <div className="flex gap-1 rounded-lg bg-[var(--secondary)] p-0.5">
+        {SURROUNDINGS.map((o) => (
+          <button
+            key={o.id}
+            type="button"
+            onClick={() => setView(o.id)}
+            aria-pressed={view === o.id}
+            title={o.hint}
+            className={cn(
+              "min-h-8 flex-1 rounded-md px-2 py-1 text-xs font-medium transition-colors",
+              view === o.id
+                ? "bg-[var(--card)] text-[var(--brand-ink)] shadow-[var(--shadow-soft)]"
+                : "text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
+            )}
+          >
+            {o.label}
+          </button>
+        ))}
+      </div>
     </div>
   );
 }

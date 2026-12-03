@@ -17,6 +17,8 @@ import {
   DEFAULT_EXPLODE_DISTANCE,
 } from "@/lib/anatomy/explode";
 import { createExplodedRaycast } from "@/lib/anatomy/exploded-raycast";
+import { partPresentation, type SelectionView } from "@/lib/anatomy/occlusion";
+import { useClearViewOfSelection } from "./use-clear-view";
 
 const SYSTEM_COLORS: Record<string, string> = {
   skeletal: "#e8dfc4", muscular: "#9c3f38", cardiac: "#b96760", sensory: "#b0c8ce",
@@ -25,6 +27,25 @@ const SYSTEM_COLORS: Record<string, string> = {
   reproductive: "#bda098", integumentary: "#ba9b7d", connective: "#aec3bb",
   attachments: "#a9705f",
 };
+
+/**
+ * The part under the pointer, ignoring parts that are ghosted or hidden while a structure is selected,
+ * so clicking the see-through blockers selects the structure behind them instead.
+ */
+function pickablePart(e: ThreeEvent<MouseEvent | PointerEvent>): { id: string } | null {
+  const { selectedStructureId, selectionView, blockers } = useAnatomyStore.getState();
+  for (const hit of e.intersections) {
+    const parts = hit.object.userData.kypParts as BP3DAtlas["parts"] | undefined;
+    const partIndex = hit.object.userData.kypPartIndex as THREE.BufferAttribute | undefined;
+    if (!parts || !partIndex || !hit.face) continue;
+    const part = parts[Math.round(partIndex.getX(hit.face.a))];
+    if (!part) continue;
+    const look = partPresentation(part.id, selectedStructureId, selectionView, blockers);
+    if (look.hidden || look.ghost) continue;
+    return part;
+  }
+  return null;
+}
 
 const SYSTEM_ORDER = [
   "integumentary", "connective", "muscular", "skeletal",
@@ -42,6 +63,9 @@ export function AnatomyModel() {
   const setHovered = useAnatomyStore((s) => s.setHovered);
   const brainModeActive = useAnatomyStore((s) => s.brainModeActive);
   const activeBrainPreset = useAnatomyStore((s) => s.activeBrainPreset);
+  const selectionView = useAnatomyStore((s) => s.selectionView);
+  const blockers = useAnatomyStore((s) => s.blockers);
+  useClearViewOfSelection(atlas, geometries);
 
   // Atlas system ids and store ids are the same namespace (see SystemId in lib/anatomy/types.ts).
   const isSystemVisible = React.useCallback(
@@ -152,6 +176,8 @@ export function AnatomyModel() {
             visible={visible}
             selectedPartId={selectedStructureId}
             hoveredPartId={hoveredStructureId}
+            selectionView={selectionView}
+            blockers={blockers}
             explodeOffset={offset}
             explodeLevelRef={explodeLevelRef}
             muscleExplodeData={muscleData}
@@ -174,6 +200,8 @@ interface SystemMeshProps {
   visible: boolean;
   selectedPartId: string | null;
   hoveredPartId: string | null;
+  selectionView: SelectionView;
+  blockers: ReadonlySet<string>;
   explodeOffset: [number, number, number];
   explodeLevelRef: React.RefObject<{ value: number }>;
   muscleExplodeData: Float32Array<ArrayBuffer> | null;
@@ -185,7 +213,7 @@ interface SystemMeshProps {
 
 function SystemMesh({
   systemId, geometry, parts, color, visible,
-  selectedPartId, hoveredPartId, explodeOffset, explodeLevelRef,
+  selectedPartId, hoveredPartId, selectionView, blockers, explodeOffset, explodeLevelRef,
   muscleExplodeData, brainModeActive, brainPreset,
   onSelect, onHover,
 }: SystemMeshProps) {
@@ -256,13 +284,18 @@ function SystemMesh({
         const shown = conceptIdsForPreset(brainPreset) ?? ALL_BRAIN_CONCEPT_IDS;
         isVisible = shown.has(part.conceptId) ? 1 : 0;
       }
+      // While something is selected, the parts in front of it are ghosted or hidden (or, in isolate
+      // view, everything else is hidden). This is drawing state only and is rebuilt from scratch.
+      const look = partPresentation(part.id, selectedPartId, selectionView, blockers);
+      if (look.hidden) isVisible = 0;
       data[idx] = isVisible;
       if (selectedPartId === part.id) data[idx + 1] = 1;
       if (hoveredPartId === part.id) data[idx + 2] = 1;
+      if (look.ghost) data[idx + 3] = 1;
     });
     tex.needsUpdate = true;
     invalidate();
-  }, [stateReady, parts, selectedPartId, hoveredPartId, brainModeActive, brainPreset, systemId, invalidate]);
+  }, [stateReady, parts, selectedPartId, hoveredPartId, selectionView, blockers, brainModeActive, brainPreset, systemId, invalidate]);
 
   // ── Follow the shared eased explode level ────────────────────────
   useFrame(() => {
@@ -282,7 +315,7 @@ function SystemMesh({
   // muscles (whose vertex shader reads the per-part explode texture), so other systems read
   // garbage offsets and parts flew apart.
   const programCacheKey = React.useMemo(
-    () => () => (hasPerPartExplode ? "kyp-per-part-explode-v1" : "kyp-standard-v1"),
+    () => () => (hasPerPartExplode ? "kyp-per-part-explode-v2" : "kyp-standard-v2"),
     [hasPerPartExplode]
   );
 
@@ -300,33 +333,18 @@ function SystemMesh({
   // ── Raycast handlers (typed) ─────────────────────────────────────
   const handleClick = React.useCallback((e: ThreeEvent<MouseEvent>) => {
     e.stopPropagation();
-    const mesh = meshRef.current;
-    if (!mesh) return;
-    // ThreeEvent extends THREE.Intersection — the face/object live directly
-    // on the event (there is no `.intersection` property; the old code
-    // silently never selected anything).
-    const face = e.face;
-    if (!face) return;
-    const partIndexAttr = mesh.geometry.getAttribute("partIndex");
-    if (!partIndexAttr) return;
-    const partIndex = Math.round(partIndexAttr.getX(face.a));
-    if (partIndex >= 0 && partIndex < parts.length) onSelect(parts[partIndex].id);
-  }, [parts, onSelect]);
+    const part = pickablePart(e);
+    if (part) onSelect(part.id);
+  }, [onSelect]);
 
   const handlePointerOver = React.useCallback((e: ThreeEvent<PointerEvent>) => {
     e.stopPropagation();
-    const mesh = meshRef.current;
-    if (!mesh) return;
-    const face = e.face;
-    if (!face) return;
-    const partIndexAttr = mesh.geometry.getAttribute("partIndex");
-    if (!partIndexAttr) return;
-    const partIndex = Math.round(partIndexAttr.getX(face.a));
-    if (partIndex >= 0 && partIndex < parts.length) {
-      onHover(parts[partIndex].id);
+    const part = pickablePart(e);
+    if (part) {
+      onHover(part.id);
       document.body.style.cursor = "pointer";
     }
-  }, [parts, onHover]);
+  }, [onHover]);
 
   const handlePointerOut = React.useCallback(() => {
     onHover(null);
@@ -337,8 +355,8 @@ function SystemMesh({
 
   // ── Shader injection ─────────────────────────────────────────────
   const shaderHeader = hasPerPartExplode
-    ? `attribute float partIndex;\nuniform sampler2D partState;\nuniform float stateWidth;\nuniform sampler2D uExplodeState;\nuniform float uExplodeLevel;\nvarying float vPartVisible;\nvarying float vPartSelected;\nvarying float vPartHovered;\nvarying float vPartId;\n`
-    : `attribute float partIndex;\nuniform sampler2D partState;\nuniform float stateWidth;\nvarying float vPartVisible;\nvarying float vPartSelected;\nvarying float vPartHovered;\nvarying float vPartId;\n`;
+    ? `attribute float partIndex;\nuniform sampler2D partState;\nuniform float stateWidth;\nuniform sampler2D uExplodeState;\nuniform float uExplodeLevel;\nvarying float vPartVisible;\nvarying float vPartSelected;\nvarying float vPartHovered;\nvarying float vPartGhost;\nvarying float vPartId;\n`
+    : `attribute float partIndex;\nuniform sampler2D partState;\nuniform float stateWidth;\nvarying float vPartVisible;\nvarying float vPartSelected;\nvarying float vPartHovered;\nvarying float vPartGhost;\nvarying float vPartId;\n`;
 
   const vertexReplace = hasPerPartExplode
     ? `#include <begin_vertex>
@@ -349,19 +367,22 @@ function SystemMesh({
        vPartId = partIndex;
        vPartVisible = state.x;
        vPartSelected = state.y;
-       vPartHovered = state.z;`
+       vPartHovered = state.z;
+       vPartGhost = state.w;`
     : `#include <begin_vertex>
        vec2 stateUv = vec2((partIndex + 0.5) / stateWidth, 0.5);
        vec4 state = texture2D(partState, stateUv);
        vPartId = partIndex;
        vPartVisible = state.x;
        vPartSelected = state.y;
-       vPartHovered = state.z;`;
+       vPartHovered = state.z;
+       vPartGhost = state.w;`;
 
   return (
     <mesh
       ref={meshRef}
       geometry={geometry}
+      userData={{ kypParts: parts, kypPartIndex: geometry.getAttribute("partIndex") }}
       onClick={handleClick}
       onPointerOver={handlePointerOver}
       onPointerOut={handlePointerOut}
@@ -388,7 +409,7 @@ function SystemMesh({
           shader.vertexShader = shaderHeader + shader.vertexShader;
           shader.vertexShader = shader.vertexShader.replace("#include <begin_vertex>", vertexReplace);
           shader.fragmentShader =
-            `varying float vPartVisible;\nvarying float vPartSelected;\nvarying float vPartHovered;\nvarying float vPartId;\n` +
+            `varying float vPartVisible;\nvarying float vPartSelected;\nvarying float vPartHovered;\nvarying float vPartGhost;\nvarying float vPartId;\n` +
             shader.fragmentShader;
           shader.fragmentShader = shader.fragmentShader.replace(
             "#include <clipping_planes_fragment>",
@@ -400,7 +421,12 @@ function SystemMesh({
             `float tone = fract(sin(vPartId * 12.9898) * 43758.5453);\n` +
             `diffuseColor.rgb *= 0.84 + 0.3 * tone;\n` +
             `diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.08, 0.58, 0.53), vPartSelected * 0.75);\n` +
-            `diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.95, 0.77, 0.36), vPartHovered * 0.4);`
+            `diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.95, 0.77, 0.36), vPartHovered * 0.4);\n` +
+            // Ghosted parts keep one pixel in four: see-through without sorting transparent meshes.
+            `if (vPartGhost > 0.5) {\n` +
+            `  vec2 cell = floor(gl_FragCoord.xy);\n` +
+            `  if (mod(cell.x, 2.0) > 0.5 || mod(cell.y, 2.0) > 0.5) discard;\n` +
+            `}`
           );
         }}
       />
