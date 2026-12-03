@@ -16,6 +16,7 @@ import {
 } from "@/lib/anatomy/kyp-links";
 import { getNormalizedSystem, getNormalizationOverride } from "@/lib/anatomy/kyp-normalization";
 import type { SelectionView } from "@/lib/anatomy/occlusion";
+import { DissectionInfo } from "@/components/anatomy/panels/dissection-ui";
 import { cn } from "@/lib/utils";
 
 /**
@@ -132,6 +133,8 @@ export function InspectorPanel() {
 
       {/* Body — scrollable */}
       <div className="kyp-scroll min-h-0 flex-1 overflow-y-auto p-3.5">
+        <DissectionInfo />
+
         {/* System description */}
         {system?.description && (
           <InspectorSection icon={<Info size={12} />} title="Overview">

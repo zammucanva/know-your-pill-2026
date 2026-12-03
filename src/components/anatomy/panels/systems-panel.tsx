@@ -8,6 +8,8 @@ import * as Icons from "lucide-react";
 import { systems } from "@/lib/anatomy/systems";
 import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { useCameraStore } from "@/lib/anatomy/store/camera-store";
+import { useDissectionStore } from "@/lib/anatomy/store/dissection-store";
+import { DissectionPanel } from "@/components/anatomy/panels/dissection-ui";
 import { useAtlasData } from "@/lib/hooks/use-atlas-data";
 import { buildStructureIndex, searchStructures, type StructureEntry } from "@/lib/anatomy/structure-search";
 import type { SystemId } from "@/lib/anatomy/types";
@@ -48,6 +50,9 @@ export function SystemsPanel({ onStructurePicked }: { onStructurePicked?: () => 
     [index, selectedSystemId]
   );
   const searching = query.trim().length > 0;
+  const dissecting = useDissectionStore((s) => s.active);
+  const canDissect = useDissectionStore((s) => !!s.catalogue);
+  const enterDissection = useDissectionStore((s) => s.enter);
 
   // A search result may sit in a hidden system, so show that system and fly to it.
   const openResult = (entry: StructureEntry) => {
@@ -67,6 +72,9 @@ export function SystemsPanel({ onStructurePicked }: { onStructurePicked?: () => 
     setFocusTarget(entry.partId);
     onStructurePicked?.();
   };
+
+  // While the skull is dissected this panel shows its part-of tree instead.
+  if (dissecting) return <DissectionPanel onStructurePicked={onStructurePicked} />;
 
   return (
     <aside className="flex h-full w-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--card)] shadow-[var(--shadow-soft)]">
@@ -195,6 +203,17 @@ export function SystemsPanel({ onStructurePicked }: { onStructurePicked?: () => 
                 Show all
               </button>
             </div>
+            <button
+              type="button"
+              disabled={!canDissect}
+              onClick={() => {
+                enterDissection("group:skull");
+                onStructurePicked?.();
+              }}
+              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-lg bg-[var(--brand)] px-2 py-2 text-xs font-semibold text-[var(--primary-foreground)] shadow-[var(--shadow-soft)] transition-all hover:shadow-[var(--shadow-glow)] disabled:opacity-40"
+            >
+              Dissect the skull
+            </button>
           </div>
 
           {/* Section: Structures of the selected system */}

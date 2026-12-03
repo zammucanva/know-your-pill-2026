@@ -8,6 +8,7 @@ import { useCameraStore } from "@/lib/anatomy/store/camera-store";
 import { ALL_BRAIN_CONCEPT_IDS, conceptIdsForPreset } from "@/lib/anatomy/brain-registry";
 import { findBlockers, type OcclusionPart } from "@/lib/anatomy/occlusion";
 import { focusFraming } from "@/lib/anatomy/focus";
+import { useDissectionStore } from "@/lib/anatomy/store/dissection-store";
 
 const NO_BLOCKERS: ReadonlySet<string> = new Set();
 
@@ -30,7 +31,9 @@ export function useClearViewOfSelection(
   const systemVisibility = useAnatomyStore((s) => s.systemVisibility);
   const brainModeActive = useAnatomyStore((s) => s.brainModeActive);
   const brainPreset = useAnatomyStore((s) => s.activeBrainPreset);
-  const exploded = useCameraStore((s) => s.explodeLevel > 0.01);
+  // The model is exploded or a structure is being dissected: parts are not where the check looks.
+  const dissectionOpen = useDissectionStore((s) => s.active && s.level > 0.01);
+  const exploded = useCameraStore((s) => s.explodeLevel > 0.01) || dissectionOpen;
   const camera = useThree((s) => s.camera);
   const controls = useThree((s) => s.controls) as unknown as EventTarget | null;
 
