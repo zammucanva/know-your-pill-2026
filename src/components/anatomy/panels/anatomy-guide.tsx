@@ -28,7 +28,7 @@ export function AnatomyGuide() {
         </li>
         <li className="flex gap-2.5">
           <Search size={15} className="mt-0.5 shrink-0 text-[var(--brand)]" aria-hidden />
-          <span>Or search by name in the systems list and select it there.</span>
+          <span>Or search the whole body by name in the box above the systems list.</span>
         </li>
         <li className="flex gap-2.5">
           <Brain size={15} className="mt-0.5 shrink-0 text-[var(--brand)]" aria-hidden />
