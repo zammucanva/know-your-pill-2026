@@ -26,6 +26,10 @@ import {
   MIN_TOPIC_SAMPLE,
 } from "@/lib/kyp/analytics/topic-stats";
 import type { RunRecord } from "@/lib/kyp/progress/progress-store";
+import {
+  ScoreOverTimeChart,
+  ClassAccuracyBars,
+} from "@/components/kyp/sections/study/progress-charts";
 
 /**
  * /study/analytics — Test History Analytics (NEXT-X5).
@@ -167,6 +171,16 @@ export default function AnalyticsPage() {
               </Reveal>
             ) : (
               <>
+                {/* ── Charts: score per run + class accuracy bars ── */}
+                {(data.runs.length > 0 || classes.some((c) => c.enoughData)) && (
+                  <Reveal delay={0.04}>
+                    <div className="mt-12 grid gap-10 lg:grid-cols-2">
+                      <ScoreOverTimeChart runs={data.runs} />
+                      <ClassAccuracyBars classes={classes} />
+                    </div>
+                  </Reveal>
+                )}
+
                 {/* ── Per-class accuracy (the N9 chips, extended) ── */}
                 <Reveal delay={0.06}>
                   <div className="mt-12">
