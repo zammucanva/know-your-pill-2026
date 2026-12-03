@@ -31,4 +31,10 @@ export interface DissectionSpec {
   residentSeed: (node: CatalogueNode, holder: CatalogueNode, siblings: CatalogueNode[]) => Seed;
   /** Tree rows open when the dissection starts. */
   openRows: readonly string[];
+  /**
+   * A detail pack (scripts/anatomy/export_detail.py): the structure's parts at full source detail. The page
+   * downloads it only when this dissection opens and swaps those parts in; until then, and if it fails,
+   * the atlas copies show.
+   */
+  detailPack?: string;
 }

@@ -10,6 +10,8 @@ import { useModelLoadingStore, type ModelErrorCategory } from "@/lib/anatomy/sto
 import { useAnatomyStore } from "@/lib/anatomy/store/anatomy-store";
 import { chunksForSystems, wantedSystemsKey } from "@/lib/anatomy/chunk-plan";
 import { applyFocusLink } from "@/lib/anatomy/focus-link";
+import { useDissectionStore } from "@/lib/anatomy/store/dissection-store";
+import { withDetail, type DetailPack } from "@/lib/anatomy/detail-pack";
 
 /**
  * BodyParts3D atlas data types.
@@ -74,8 +76,10 @@ export interface BP3DAtlas {
 export interface SystemGeometry {
   systemId: string;
   geometry: THREE.BufferGeometry;
-  /** Map of partIndex → part metadata, for picking. */
+  /** Map of partIndex → part metadata, for picking. Counts match this geometry (a detail swap changes them). */
   parts: BP3DPart[];
+  /** Stays the same when the geometry is replaced by a more detailed one; per-part offsets are keyed on it. */
+  identity: object;
 }
 
 /**
@@ -112,6 +116,9 @@ interface LoadSession {
   chunkSystems: Set<string>[];
   /** Built systems. A system is built once and kept: hiding it costs nothing to draw. */
   result: Map<string, SystemGeometry>;
+  /** Detail packs downloaded (or downloading), by path, and the ones already swapped in. */
+  detailPacks: Map<string, Promise<{ pack: DetailPack; buffer: ArrayBuffer }>>;
+  detailApplied: Set<string>;
 }
 
 function createSession(atlas: BP3DAtlas, signal: AbortSignal): LoadSession {
@@ -134,6 +141,8 @@ function createSession(atlas: BP3DAtlas, signal: AbortSignal): LoadSession {
     systemChunks,
     chunkSystems,
     result: new Map(),
+    detailPacks: new Map(),
+    detailApplied: new Set(),
   };
 }
 
@@ -221,7 +230,7 @@ function buildSystems(session: LoadSession, systemIds: readonly string[]): boole
       if (merged) {
         merged.computeBoundingBox();
         merged.computeBoundingSphere();
-        session.result.set(sys, { systemId: sys, geometry: merged, parts });
+        session.result.set(sys, { systemId: sys, geometry: merged, parts, identity: {} });
         added = true;
       }
     } catch (e) {
@@ -283,6 +292,7 @@ export function useAnatomyModel() {
   const error = useModelLoadingStore((s) => s.error);
   const retryToken = useModelLoadingStore((s) => s.retryToken);
   const wantedKey = useAnatomyStore(wantedSystemsKey);
+  const detailPath = useDissectionStore((s) => (s.active ? (s.spec?.detailPack ?? null) : null));
 
   // 1. The manifest. Re-runs on retry.
   React.useEffect(() => {
@@ -384,6 +394,52 @@ export function useAnatomyModel() {
       stale = true;
     };
   }, [session, wantedKey]);
+
+  // 3. A dissection's detail pack: its parts at full detail, downloaded only while it is open and swapped
+  // into the systems already on screen. The swap is kept after the dissection closes (nothing to download
+  // again). A failure leaves the atlas copies, which are already showing.
+  React.useEffect(() => {
+    if (!session || !detailPath || session.detailApplied.has(detailPath)) return;
+    let stale = false;
+    let pending = session.detailPacks.get(detailPath);
+    if (!pending) {
+      pending = (async () => {
+        const res = await fetchWithRetry(imgPath(detailPath), { signal: session.signal });
+        if (!res.ok) throw new Error(`Could not load ${detailPath} (HTTP ${res.status}).`);
+        const pack = (await res.json()) as DetailPack;
+        return { pack, buffer: await downloadChunk(pack.chunk, -1, session.signal) };
+      })();
+      session.detailPacks.set(detailPath, pending);
+    }
+    pending
+      .then(({ pack, buffer }) => {
+        if (stale || session.signal.aborted || session.detailApplied.has(detailPath)) return;
+        const ids = new Set(pack.parts.map((p) => p.id));
+        const targets = new Set(session.atlas.parts.filter((p) => ids.has(p.id)).map((p) => p.system));
+        // Wait until every system the pack touches is built; this effect re-runs as systems arrive.
+        if (![...targets].every((sys) => session.result.has(sys))) return;
+        const replaced: THREE.BufferGeometry[] = [];
+        for (const sys of targets) {
+          const sg = session.result.get(sys)!;
+          const next = withDetail(sg, pack, buffer);
+          if (!next) continue;
+          session.result.set(sys, next);
+          replaced.push(sg.geometry);
+        }
+        session.detailApplied.add(detailPath);
+        setGeometries(new Map(session.result));
+        // Free the old buffers once the new geometry has been drawn.
+        requestAnimationFrame(() => requestAnimationFrame(() => replaced.forEach((g) => g.dispose())));
+      })
+      .catch((e) => {
+        if (session.signal.aborted || isAbortError(e)) return;
+        session.detailPacks.delete(detailPath);
+        console.warn("Anatomy detail pack not loaded; showing the standard model.", e);
+      });
+    return () => {
+      stale = true;
+    };
+  }, [session, detailPath, geometries]);
 
   return { atlas, geometries, progress, error };
 }
