@@ -28,9 +28,10 @@ export interface SystemOffsets {
  * republished while the model streams in, but its entries stay the same objects; the offsets array must
  * stay the same too, because the shader captures its texture once, when the material first compiles.
  */
-const offsetsByGeometry = new WeakMap<SystemGeometry, SystemOffsets>();
+const offsetsByGeometry = new WeakMap<object, SystemOffsets>();
 function offsetsFor(sg: SystemGeometry): SystemOffsets {
-  let out = offsetsByGeometry.get(sg);
+  // Keyed on the system's identity, which a detail swap keeps, not on the geometry object it replaces.
+  let out = offsetsByGeometry.get(sg.identity);
   if (!out) {
     out = {
       data: new Float32Array(THREE.MathUtils.ceilPowerOfTwo(sg.parts.length) * 4),
@@ -38,7 +39,7 @@ function offsetsFor(sg: SystemGeometry): SystemOffsets {
       versionRef: { current: 0 },
       identityRef: { current: true },
     };
-    offsetsByGeometry.set(sg, out);
+    offsetsByGeometry.set(sg.identity, out);
   }
   return out;
 }

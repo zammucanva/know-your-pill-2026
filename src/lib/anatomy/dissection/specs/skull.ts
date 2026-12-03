@@ -79,4 +79,5 @@ export const SKULL_SPEC: DissectionSpec = {
   movers,
   residentSeed,
   openRows: ["group:skeleton", "group:skull", "group:neurocranium", "group:viscerocranium"],
+  detailPack: "/models/detail-skull.json",
 };
